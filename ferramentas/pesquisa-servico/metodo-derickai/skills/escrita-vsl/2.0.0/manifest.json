@@ -1,0 +1,136 @@
+{
+  "id": "escrita-vsl",
+  "name": "escrita-vsl",
+  "version": "2.0.0",
+  "state": "candidate",
+  "mode": "vsl",
+  "description": "Use somente quando existe briefing aprovado do bloco a escrever (a seção dele na ficha-briefing). Escreve Marketing Thesis, Product Build-up, Storyline, Big Offer, Close, Lead, Ads e Micro-lead por etapas. Não redefine mecanismo, Big Idea, naming ou estratégia; não substitui o briefing e não faz a auditoria final contra o briefing, que pertence à revisao-vsl.",
+  "resources": [
+    {
+      "path": "templates/entrega.md",
+      "required": true,
+      "sha256": "18028050464d7a5a513df18f541ee24e3b80ce9f6cc78f7c2743df681cae8978"
+    },
+    {
+      "path": "referencias/metodo-completo.md",
+      "required": false,
+      "sha256": "1056afd20741c7ec0f3c8bb44f06afa6a9891e18eb11acf59d0a52cd066d9262",
+      "when": "A seção do bloco: o Método de Escrita detalhado."
+    },
+    {
+      "path": "referencias/calibracao-canonica.md",
+      "required": false,
+      "sha256": "e51199b93fee80af8999469dba6787c5d71b29983835cb83ceffa48bd855d904",
+      "when": "Dúvida sobre concretude, cadeia causal, escrita acusatória, função dos blocos ou compliance."
+    },
+    {
+      "path": "referencias/fascinations.md",
+      "required": false,
+      "sha256": "8c3beaec225a3a4e1c2e8e383228ac700252ac4651cd15f7373f3dafbef7b340",
+      "when": "Quando o bloco tiver Fascinations ou bullets."
+    },
+    {
+      "path": "exemplos/exemplo-comentado.md",
+      "required": false,
+      "sha256": "ce0e5bb0418eeeb2571fda88cbfdf0b61c687f4bb28cb4770de747a05ce4cf47",
+      "when": "Dúvida de paragrafação, costura, continuidade ou pendência no briefing."
+    },
+    {
+      "path": "integracao/dependencias.md",
+      "required": false,
+      "sha256": "b4b75c89e354896ebefe5199a5e21de8d04d01d61844391afdb761452a4e0e6c",
+      "when": "Ferramentas e fontes."
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "consultar_repertorio",
+      "ler_do_repertorio",
+      "ler_secao_repertorio",
+      "vocabulario_do_nicho",
+      "consultar_metodo",
+      "carregar_skill_v2",
+      "salvar_artefato",
+      "atualizar_tarefa"
+    ]
+  },
+  "metodo": [
+    "app/escrita/como-ler-o-briefing",
+    "app/escrita/guia-de-estilo"
+  ],
+  "metodo_por_operacao": {
+    "tese": [],
+    "storyline": [],
+    "pbu": [],
+    "big-offer": [
+      "app/escrita/big-offer",
+      "app/contexto/banco-de-dores-e-sonhos"
+    ],
+    "close": [
+      "app/escrita/close",
+      "app/contexto/banco-de-dores-e-sonhos"
+    ],
+    "lead": [
+      "app/contexto/banco-de-dores-e-sonhos"
+    ],
+    "anuncios": [],
+    "microlead": []
+  },
+  "metodo_quando_aplicavel": {
+    "tese": [
+      "app/escrita/regras-de-escrita",
+      "app/briefing/pacote-da-tese",
+      "conceitos/022-marketing-thesis",
+      "conceitos/029-argument",
+      "conceitos/001-claim",
+      "conceitos/002-proof",
+      "conceitos/031-contact-point"
+    ],
+    "storyline": [
+      "app/escrita/regras-de-escrita",
+      "app/exemplos/escrita-vsl/background-e-discovery-case002",
+      "conceitos/058-story",
+      "conceitos/019-background-story",
+      "conceitos/020-emotional-story",
+      "conceitos/021-discovery-story"
+    ],
+    "pbu": [
+      "app/escrita/regras-de-escrita",
+      "app/exemplos/escrita-vsl/product-build-up-case002",
+      "conceitos/023-product-build-up"
+    ],
+    "big-offer": [
+      "app/escrita/regras-de-escrita",
+      "conceitos/024-big-offer"
+    ],
+    "close": [
+      "app/escrita/regras-de-escrita",
+      "conceitos/025-close",
+      "conceitos/056-qa"
+    ],
+    "lead": [
+      "app/escrita/regras-de-escrita",
+      "app/contexto/regras-derick~3",
+      "conceitos/017-lead",
+      "conceitos/018-microlead",
+      "conceitos/027-sticky-name",
+      "conceitos/064-statement"
+    ],
+    "anuncios": [
+      "app/escrita/regras-de-escrita",
+      "conceitos/017-lead",
+      "conceitos/027-sticky-name",
+      "conceitos/064-statement"
+    ],
+    "microlead": [
+      "app/escrita/regras-de-escrita",
+      "conceitos/018-microlead"
+    ]
+  },
+  "origin": {
+    "base": "client/skills/escrita-vsl/1.2.0 (a versão dos membros), com o que a 1.2.1 faz melhor sem contrariar a ontologia",
+    "adaptation": "a escrita lê a ficha-briefing (a seção do bloco, a diretriz e as fontes citadas) e escreve no formato de copy; o guia de estilo medido (G-01 a G-22) e as regras E01 a E25; o método vem do servidor por pedaço; Lead, Big Offer e Close pelas skills dedicadas quando estão no catálogo; ver ALINHAMENTO.md"
+  }
+}

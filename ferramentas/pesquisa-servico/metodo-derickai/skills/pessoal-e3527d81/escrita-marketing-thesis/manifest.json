@@ -1,0 +1,108 @@
+{
+  "id": "escrita-marketing-thesis",
+  "name": "escrita-marketing-thesis",
+  "version": "1.0.0",
+  "mode": "vsl",
+  "description": "Escreve o bloco de Marketing Thesis de uma VSL a partir de um briefing de tese — monta a Conclusão Inevitável, deriva os 3 mecanismos e constrói a gradualização completa das Premissas 1 e 2, argumento a argumento, com provas tipadas. Use quando o usuário enviar um briefing de tese e pedir para escrever a tese, a marketing thesis, o bloco de educação/mecanismo da VSL, ou a linha argumentativa. Não use para escrever lead, story, big offer ou close.",
+  "output_schema": "schemas/saida.schema.json",
+  "resources": [
+    {
+      "path": "referencias/marketing-thesis.md",
+      "required": true,
+      "sha256": "780f64f64e5d3fac47d68dc84457dc0e2e934f18a25208ff6f0999bf6330c568"
+    },
+    {
+      "path": "referencias/briefing-tese-template.md",
+      "required": true,
+      "sha256": "33163414872cad5bebe194f1c8f0598037d1c15e676042e73613a5eaa6d87b4b"
+    },
+    {
+      "path": "referencias/30-glossario-conceitos-tecnicas.md",
+      "required": true,
+      "sha256": "6d69df7133d40eee3fa13a1bbab151c08a52349c1d513561ae996ac49d3e9c7f"
+    },
+    {
+      "path": "referencias/contratos-dos-blocos.md",
+      "required": true,
+      "sha256": "8e7d6be0d14e681b5004221c398b543fc6d9a8bf75490334efb5616cda161c1c"
+    },
+    {
+      "path": "referencias/00-visao.md",
+      "required": true,
+      "sha256": "226a4c1ab4a1d9acd75e5a56ed0df0e340dec65e69cf62416d6cd368ff74c7c4"
+    },
+    {
+      "path": "referencias/40-genealogia-do-copywriting.md",
+      "required": true,
+      "sha256": "f36823d4f4d76a824031deff5a6c75e78dbd04a301431fc39067b4c7412a0b25"
+    },
+    {
+      "path": "referencias/metodo-de-escrita.md",
+      "required": true,
+      "sha256": "bb782b64ac67de6a147196e655edf147d1aed40648be4427aae1305f8f85c872"
+    },
+    {
+      "path": "referencias/exemplos/EX-001-tese-criterio-dominante-mmo-cdr.md",
+      "required": true,
+      "sha256": "662dd17eba13dbceb6137a9a3f26b63543491ae0abd6149484f2030d83b1e959"
+    },
+    {
+      "path": "referencias/exemplos/DX-001-neurosalt-t1-neuropatia-us.md",
+      "required": true,
+      "sha256": "9bbf2440fc0f7fb24eb1ee3132b74f9b48ec102536beba5b9d030f84c59f192a"
+    },
+    {
+      "path": "referencias/exemplos/DX-002-jellyburn-t2-weightloss-us.md",
+      "required": true,
+      "sha256": "717f63b78f4fe833d00b744605514cf6628f6fee810ca6782d98294be5a05a13"
+    },
+    {
+      "path": "referencias/21-repertorio/00-protocolo-e-indice-mestre.md",
+      "required": true,
+      "sha256": "d3b8a63fe278f61d1e1a880ab0c1a5b6f9b4f50e5e427ebf7f20e23aa3e9a930"
+    },
+    {
+      "path": "referencias/21-repertorio/10-catalogos-por-componente.md",
+      "required": true,
+      "sha256": "9cb9abcd7b5cbe83a3d0ef3a520f71f4d68ec23c9c7888909ce07e9df1184b04"
+    },
+    {
+      "path": "referencias/21-repertorio/20-diferenciais-por-eixo.md",
+      "required": true,
+      "sha256": "52f3b16d3a7f3afc9edd61da72f148b7fab2e5e111050134b0f83d98f3505d02"
+    },
+    {
+      "path": "referencias/exemplos/COPY_-_Ac_ai__Trick.md",
+      "required": false,
+      "sha256": "7ed1f6df40dfbaef8f1e7610f93c5e4efe9dc6d1490c52b078af0aebbf1de18d",
+      "when": "Mercado de saúde: selecionar em recursos_necessarios e ler integralmente; observar especialmente §05."
+    },
+    {
+      "path": "ADAPTACAO-LOCAL.md",
+      "required": true,
+      "sha256": "491e48088b032b05fab6229d73afa58d8d5bf77946087275d660c431c922baac"
+    },
+    {
+      "path": "schemas/saida.schema.json",
+      "required": true,
+      "sha256": "aa7e1c5e0282d06bde4a9cee573c0bbd6c29679293616f12bf1e255601febf9f"
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "carregar_skill_v2",
+      "consultar_repertorio",
+      "ler_do_repertorio",
+      "salvar_resultado_estruturado",
+      "salvar_artefato",
+      "atualizar_tarefa"
+    ]
+  },
+  "origin": {
+    "source_skill": "skills/escrita-marketing-thesis/SKILL.md",
+    "source_sha256": "e5fb8a54e64d72ac5454c773ed23b79412860931b8a09dfc7cf79654ea70f2a7",
+    "adaptation": "caminhos, recursos, contrato e persistência local"
+  }
+}

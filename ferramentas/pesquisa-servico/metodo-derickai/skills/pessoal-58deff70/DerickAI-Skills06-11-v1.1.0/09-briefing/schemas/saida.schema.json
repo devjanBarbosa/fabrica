@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BriefingVSL",
+  "type": "object",
+  "required": ["tipo", "status", "funcao", "ponto_entrada", "decisoes", "sequencia", "ponto_saida", "handoff"],
+  "properties": {
+    "tipo": {
+      "enum": ["thesis", "storyline", "product_snapshot", "product_buildup", "big_offer", "close", "lead", "ad", "microlead", "consolidado"]
+    },
+    "status": {"type": "string"},
+    "funcao": {"type": "string"},
+    "ponto_entrada": {"type": "string"},
+    "decisoes": {"type": "array", "items": {"type": "string"}},
+    "sequencia": {"type": "array", "items": {"type": "object"}},
+    "elementos": {"type": "array", "items": {"type": "object"}},
+    "modelagem": {"type": "array", "items": {"type": "object"}},
+    "restricoes": {"type": "array", "items": {"type": "string"}},
+    "ponto_saida": {"type": "string"},
+    "handoff": {"type": "string"},
+    "pendencias": {"type": "array", "items": {"type": "string"}},
+    "especifico": {"type": "object"}
+  }
+}

@@ -1,0 +1,138 @@
+> **Exemplo de referência: dois argumentos da tese da Soda Slim** (emagrecimento, EUA, entrevista; traduzida do inglês). Cada
+> argumento é um documento próprio, cujo conteúdo começa direto no primeiro item, sem título: os títulos `##` abaixo só separam os
+> dois exemplos. Copie a forma, a profundidade e o tom; não copie o conteúdo. Neste exemplo, a 03.2 (A7 a A11) foi omitida; por isso
+> a 03.4 começa no A12.
+
+## Documento `03.1-argument-of-problem` (construções C118 a C195)
+
+- **[A pergunta que abre a tese, e a especialista começa a responder: condução, não é argumento]**
+	- Entrevistadora: "Agora, antes de mostrar para nós como preparar a receita com bicarbonato de sódio… … preciso perguntar o que todo mundo que está assistindo está pensando agora. Bicarbonato de sódio, sério? Como isso supera medicamentos pelos quais a Big Pharma cobra milhares de dólares?"
+	- "É sempre um prazer estar aqui. Então, vou contar a mesma coisa que contei à Oprah."
+- **A1.** O que faz o Ozempic e o Mounjaro emagrecerem são o GLP-1 e o GIP, os hormônios que avisam o cérebro que a pessoa está satisfeita e mandam o corpo queimar.
+	- **Afirmação #1:** "Você sabe por que Ozempic e Mounjaro se tornaram os medicamentos para perda de peso mais populares do mundo? GLP-1 e GIP."
+		- **Objetivo:** partir do que a pessoa aceita sem raciocinar (ponto de contato: o Ozempic e o Mounjaro emagrecem) e pôr o mérito deles em dois hormônios que o corpo dela também tem.
+		- **Justificativa:** N/A
+	- **Afirmação #2:** "Quando você come, não é o seu estômago que avisa ao cérebro que você está satisfeita."
+		- **Objetivo:** ressignificar a crença de que a saciedade vem do estômago cheio e fazer a pessoa querer saber quem dá esse aviso.
+		- **Justificativa:** mecanismo
+			- "São o GLP-1 e o GIP que enviam um sinal dizendo: “Estamos satisfeitos. Pare de comer. Comece a queimar.”"
+	- **Conclusão:** "Então, quando esses hormônios estão funcionando corretamente, perder peso se torna quase automático."
+		- **Objetivo:** ligar os dois hormônios ao desejo da pessoa (emagrecer sem esforço) e deixar armada a pergunta seguinte: e quando eles não funcionam?
+		- **Justificativa:** não é necessário.
+- **[A concordância da entrevistadora, entre as afirmações e a conclusão do A1: condução, não é argumento]**
+	- Entrevistadora: "Certo. Faz sentido."
+- **A2.** O estresse, a comida ultraprocessada e a queda hormonal depois dos 40 desligam o GLP-1 e o GIP, e aí o corpo entra em pânico e guarda como gordura tudo o que a pessoa come, por mais que ela se esforce.
+	- **Afirmação #1:** "Mas aqui está o problema: estresse crônico, alimentos ultraprocessados, a queda hormonal que acontece depois dos 40… … tudo isso desativa silenciosamente a produção de GLP-1 e GIP, sem que você perceba."
+		- **Objetivo:** partir do que a pessoa já sabe que faz mal (o estresse, a comida ultraprocessada, a idade depois dos 40: pontos de contato da causa) e ligar isso, sem ela perceber, ao desligamento dos hormônios.
+		- **Justificativa:** N/A
+	- **Afirmação #2:** "E, quando isso acontece, seu corpo entra em pânico."
+		- **Objetivo:** fazer a pessoa ver o próprio corpo reagindo como se passasse fome, e não como se ela comesse demais.
+		- **Justificativa:** reason why
+			- "Ele pensa: “Nunca fico satisfeito. A comida deve estar escassa.”"
+	- **Afirmação #3:** "Então, tudo o que você come, uma salada, um bife, até mesmo um pedaço de fruta, é armazenado como gordura."
+		- **Objetivo:** ressignificar a crença de que comer direito emagrece: com o corpo em pânico, até a salada e a fruta viram gordura.
+		- **Justificativa:** argumento lógico
+			- "Armazene tudo."
+	- **Afirmação #4:** "Não importa se você faz jejum intermitente. Não importa se você segue a dieta cetogênica. Não importa se você passa horas na academia."
+		- **Objetivo:** ressignificar o fracasso do jejum intermitente, da dieta cetogênica e da academia: o esforço da pessoa não chega à causa.
+		- **Justificativa:** experiência vívida
+			- "Você pode comer quase nada… … e seu corpo ainda vai se agarrar a cada libra."
+- **A3.** O peso que não sai, a fome fora de hora e a vontade de doce não são falta de disciplina nem de força de vontade: sem o GLP-1 e o GIP, o corpo luta contra a pessoa.
+	- **Afirmação #1:** Entrevistadora: "Então você está me dizendo que não se trata de disciplina… … porque acho que muitos de nós temos nos culpado por anos."
+		- **Objetivo:** pôr na boca da entrevistadora a conclusão que a pessoa está tirando (não é disciplina) e a culpa que ela carrega há anos, para a especialista só confirmar.
+		- **Justificativa:** apoio de especialista
+			- "Exatamente. E é isso."
+	- **Afirmação #2:** "É aí que você começa a sentir fome em horários estranhos… … a desejar doces do nada, a se sentir cansado, ansioso, com a mente nebulosa… … e, não importa o que você tente, nada funciona."
+		- **Objetivo:** devolver o mecanismo aos sintomas que a pessoa vive (a fome fora de hora, o doce do nada, o cansaço, a ansiedade, a mente nebulosa), para ela se reconhecer neles e ligá-los aos hormônios, e não a si mesma.
+		- **Justificativa:** depoimento e celebridade
+			- *Depoimento e celebridade:* Oprah: "Foi exatamente assim que me senti durante décadas."
+			- Oprah: "Achei que havia algo quebrado dentro de mim."
+	- **Afirmação #3:** "Não porque você seja fraco, nem por falta de força de vontade… … mas porque, sem esses hormônios funcionando, não importa o quanto você se esforce."
+		- **Objetivo:** tirar a culpa da pessoa: o esforço falha porque falta o sinal dos hormônios, e não porque ela é fraca.
+		- **Justificativa:** argumento lógico
+			- "Então, tudo o que você come, uma salada, um bife, até mesmo um pedaço de fruta, é armazenado como gordura." (no A2)
+	- **Conclusão:** "Seu corpo começa a lutar contra você… … agarrando-se a cada libra como se sua vida dependesse disso."
+		- **Objetivo:** fechar com a imagem do corpo como adversário, que a pessoa sente na balança, no lugar da imagem dela como culpada.
+		- **Justificativa:** não é necessário.
+- **A4.** O Ozempic emagreceu a Oprah tão rápido porque, pela primeira vez em décadas, o cérebro dela recebeu o sinal do GLP-1 e do GIP.
+	- **Afirmação #1:** "E foi por isso que Oprah perdeu peso tão rapidamente com Ozempic."
+		- **Objetivo:** usar o resultado que todo mundo viu na Oprah (ponto de contato: o Ozempic emagrece) como prova de que o que faltava a ela era o sinal dos hormônios, e não força de vontade.
+		- **Justificativa:** reason why
+			- "Pela primeira vez em décadas, o cérebro dela finalmente estava recebendo o sinal. “Você está satisfeita. Pare de armazenar. Comece a queimar.”"
+- **A5.** As injeções não ativam o GLP-1 e o GIP, substituem: o corpo para de produzir os próprios, e, quando a pessoa para, o peso volta e emagrecer fica até cinco vezes mais difícil.
+	- **Afirmação #1:** "Mas aqui está o problema. Injeções como Mounjaro e Ozempic não ativam seu GLP-1 e GIP."
+		- **Objetivo:** ressignificar a solução dominante que a pessoa acabou de aceitar: ela emagrece, mas não liga os hormônios dela.
+		- **Justificativa:** mecanismo
+			- "Elas os substituem por versões sintéticas…"
+	- **Afirmação #2:** "Então, seu corpo desliga. Ele para completamente de produzir GLP-1 e GIP."
+		- **Objetivo:** fazer a pessoa temer que a injeção desligue, de vez, o que o corpo dela produz sozinho.
+		- **Justificativa:** reason why
+			- Entrevistadora: "E é exatamente aí que mora o perigo… Porque seu corpo pensa: “Por que eu produziria esses hormônios se eles já estão aparecendo toda semana?”"
+	- **Afirmação #3:** "O resultado? Enquanto você está tomando as injeções, perde peso. Mas, no momento em que para, seu corpo esqueceu como fazer o próprio trabalho."
+		- **Objetivo:** explicar pelo mecanismo o reganho que a pessoa já viu, ou viveu, quando alguém para a injeção.
+		- **Justificativa:** depoimento e celebridade
+			- Oprah: "Eu estava tomando, depois parei de tomar. E então ganhei três libras… … e ganhei cinco libras… … e ganhei 10 libras." (na Emotional Story)
+	- **Afirmação #4:** "Aí vem o efeito rebote."
+		- **Objetivo:** dar nome ao medo que a pessoa já tem das injeções (o peso voltar) e torná-lo maior do que ela imaginava.
+		- **Justificativa:** estudo e estatística
+			- "De acordo com as pesquisas mais recentes, depois que você para… … perder peso fica até cinco vezes mais difícil do que antes de você tomar o medicamento."
+	- **Conclusão:** Entrevistadora: "Espera, cinco vezes mais difícil? Isso é absurdo. Então deixa eu ver se entendi. As injeções substituem seus hormônios, seu corpo desliga e, no momento em que você para, tudo volta."
+		- **Objetivo:** recapitular, na voz de quem assiste, a ressignificação da solução dominante (substitui, desliga, devolve o peso), para a pessoa querer outro jeito.
+		- **Justificativa:** não é necessário.
+- **[A pergunta pelo bicarbonato, e a especialista anuncia a explicação: condução, não é argumento]**
+	- Entrevistadora: "Mas você está dizendo que o bicarbonato de sódio pode realmente reiniciar todo o sistema? Como isso é possível?"
+	- "Isso mesmo. E é aqui que a coisa fica interessante."
+- **A6.** O que desliga o GLP-1 e o GIP é um ácido no intestino: anos de estresse, comida processada, açúcar e remédios deixam o intestino ácido, e as células L, que produzem esses hormônios, adormecem.
+	- **Afirmação #1:** "Veja, o bicarbonato de sódio existe há muito tempo."
+		- **Objetivo:** abrir a linha nova pelo que a pessoa já sabe do bicarbonato (ponto de contato: o remédio caseiro da avó para azia), para ela aceitar o ingrediente sem raciocinar.
+		- **Justificativa:** experiência vívida
+			- "Sua avó provavelmente o usava para azia, indigestão, inchaço… … e sim, tem sido uma boa experiência. Ele funciona para tudo isso."
+	- **Afirmação #2:** "Mas aqui está o que a maioria das pessoas não sabe. O bicarbonato de sódio faz algo único quando chega ao seu intestino. Ele neutraliza o ácido que, desde o início, vem desativando a produção dos seus hormônios."
+		- **Objetivo:** revelar, pelo ingrediente que a pessoa já conhece, o verdadeiro culpado: um ácido no intestino que desliga os hormônios desde o começo.
+		- **Justificativa:** mecanismo e analogia
+			- *Mecanismo:* "Sei que isso parece técnico, mas é realmente muito simples. Porque é o seguinte. GLP-1 e GIP são produzidos no seu intestino."
+			- *Analogia:* "Então, pense no seu sistema digestivo como um jardim. Suas células L, as células intestinais responsáveis pela produção de GLP-1 e GIP, são como sementes esperando para crescer. Nada cresce. As sementes ficam dormentes."
+	- **Afirmação #3:** "E é isso que está acontecendo dentro da maioria das pessoas depois de 40 anos de estresse, alimentos processados, açúcar e medicamentos."
+		- **Objetivo:** ligar o jardim adormecido ao que a pessoa já sabe que faz mal (pontos de contato da causa) e aos anos dela, para ela se ver dentro da imagem.
+		- **Justificativa:** mecanismo
+			- "Tudo isso transforma seu intestino em um ambiente ácido onde nada consegue funcionar direito. Suas células L ainda estão lá, mas adormeceram. Elas pararam de produzir GLP-1 e GIP. E, sem esses hormônios, seu cérebro nunca recebe o sinal para…"
+	- **Conclusão:** "Então, nosso corpo tem as ferramentas. Só não consegue usá-las."
+		- **Objetivo:** fechar o núcleo do mecanismo do problema (o intestino ácido adormece as células L e desliga os hormônios) sem culpar a pessoa: o corpo dela é capaz, só está travado; e deixar a pergunta "como acordar essas células?".
+		- **Justificativa:** não é necessário.
+- **[Condução da especialista, antes da receita: não é argumento]**
+	- "Certo."
+
+## Documento `03.4-argument-of-solution` (construções C286 a C321)
+
+- **A12.** A forma de fazer as três coisas é juntar as três peças: o bicarbonato para acordar a produção, o gingerol para proteger os hormônios e a berberina para virar a chave do metabolismo.
+	- **Afirmação #1:** "Então agora você tem as três peças trabalhando juntas… … bicarbonato de sódio para neutralizar a produção de GIP… … gingerol para bloquear a DPP-4 e proteger esses hormônios de serem destruídos… … e berberina para virar a chave do seu metabolismo, para que seu corpo transforme comida em energia em vez de gordura."
+		- **Objetivo:** fechar a premissa 2: cada peça faz uma das três ações da função, e só as três juntas fazem o corpo transformar comida em energia, e não em gordura.
+		- **Justificativa:** celebridade, estudo e apoio de instituição
+			- *Celebridade:* "Essa é exatamente a combinação que dei à Oprah."
+			- *Estudo e apoio de instituição:* "Fizemos um estudo de 12 semanas em Yale, e o grupo que tomou berberina perdeu até três vezes mais gordura corporal, especialmente na região da barriga." (na Discovery Story Of Solution)
+- **A13.** Algo simples assim, sem injeção e sem efeito colateral, funciona porque o corpo já sabe emagrecer: ele só foi desregulado, e a combinação devolve as ferramentas para ele se reajustar.
+	- **Afirmação #1:** Oprah: "Olhei para ela e disse: “Espera aí, você está me dizendo que algo assim…” “Sem injeções, sem efeitos colaterais, impossível.” Tem que haver alguma pegadinha."
+		- **Objetivo:** dar voz, pela Oprah, à dúvida de quem assiste (é simples demais para funcionar) e, na mesma fala, colar na combinação as vantagens sobre as injeções: sem agulha e sem efeito colateral.
+		- **Justificativa:** estudo e celebridade
+			- Oprah: "Quando a Dra. Ania me mostrou pela primeira vez os estudos por trás de tudo isso, fiquei chocada."
+	- **Afirmação #2:** "— E eu disse a ela: “Oprah, eu entendo. “Eu também estava cética quando vi a pesquisa pela primeira vez… … porque fomos condicionados a acreditar que, se algo funciona, tem que ser caro, tem que vir de um laboratório, tem que ser patenteado.”"
+		- **Objetivo:** acolher a dúvida (a própria especialista desconfiou) e ressignificar a crença de que o que funciona tem de ser caro, vir de laboratório e ter patente, como as injeções.
+		- **Justificativa:** reason why
+			- "Mas a verdade é que seu corpo já sabe como perder peso. Ele faz isso há milhares de anos."
+	- **Afirmação #3:** "O problema não é que você precise de um novo medicamento."
+		- **Objetivo:** tirar da frente a ideia de que falta um remédio novo e devolver a causa ao que a tese já instalou, para a solução natural fazer sentido.
+		- **Justificativa:** reason why
+			- "O problema é que seu sistema foi desregulado pelo estresse, por alimentos processados, pelos produtos químicos em tudo o que comemos."
+	- **Conclusão:** "Tudo o que estamos fazendo é dar ao seu corpo as ferramentas para se reajustar."
+		- **Objetivo:** fechar a premissa 2 pelo lado da simplicidade: a combinação não força nem substitui nada, só devolve ao corpo o que ele já sabe fazer.
+		- **Justificativa:** não é necessário.
+- **[A transformação da Oprah com a combinação: história dentro da tese, não é argumento]**
+	- Oprah: "E foi aí que decidi que precisava experimentar isso.”"
+	- Entrevistadora: "E claramente funcionou. Quer dizer, olha só para você."
+	- Oprah: "Pois é, né? E a parte maluca é que nem foi difícil. Desde que comecei a tomar isso todas as manhãs, já faz, o quê, três meses, perdi 56 libras. E não voltei a ganhar."
+	- Oprah: "Aquela preocupação constante com comida? Sumiu. Não fico mais parada na frente da geladeira, pensando no que vou comer em seguida. Acordo com energia, energia de verdade, não aquela energia falsa da cafeína que acaba ao meio-dia. Meu humor está melhor. Minha mente está mais clara. Sinto que voltei a ser eu mesma."
+	- Oprah: "E sabe o que eu mais adoro? Fui jantar com a Gail na semana passada. Pedi o que eu queria. Comi até os 72 e, pela primeira vez na vida, a comida não é minha inimiga."
+	- Entrevistadora: "Isso é incrível, Oprah."
+	- Oprah: "Isso é liberdade, sem dúvida. Sabe, passei 40 anos em guerra com meu corpo, 40 anos, e agora acordar e… E não ter mais essa luta, simplesmente comer sem pensar nisso, sim, isso é liberdade."
+- **[Ponte para o Product Build-Up: loop, não é argumento]**
+	- Entrevistadora: "— Certo, Dra. Ania, preciso perguntar, porque sei que todo mundo assistindo está pensando a mesma coisa."

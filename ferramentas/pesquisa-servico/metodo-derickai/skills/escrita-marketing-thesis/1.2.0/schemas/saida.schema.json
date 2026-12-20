@@ -1,0 +1,201 @@
+{
+  "type": "object",
+  "required": [
+    "estado",
+    "escopo",
+    "ficha_tecnica",
+    "tese",
+    "fontes",
+    "lacunas",
+    "changelog"
+  ],
+  "properties": {
+    "estado": {
+      "enum": [
+        "completa_no_escopo",
+        "parcial",
+        "aguardando_insumo",
+        "bloqueada_capacidade"
+      ]
+    },
+    "escopo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ficha_tecnica": {
+      "type": "object",
+      "required": [
+        "conclusao_inevitavel",
+        "mecanismos",
+        "mapa_gradualizacao"
+      ],
+      "properties": {
+        "conclusao_inevitavel": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "mecanismos": {
+          "type": "object",
+          "required": [
+            "problema",
+            "funcao",
+            "solucao"
+          ],
+          "properties": {
+            "problema": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "funcao": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "solucao": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "mapa_gradualizacao": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "premissa",
+              "crenca_alvo",
+              "afirmacao",
+              "prova",
+              "familia_prova",
+              "conclusao_beneficio"
+            ],
+            "properties": {
+              "premissa": {
+                "enum": [
+                  1,
+                  2
+                ]
+              },
+              "crenca_alvo": {
+                "type": "string"
+              },
+              "afirmacao": {
+                "type": "string"
+              },
+              "prova": {
+                "type": "string"
+              },
+              "familia_prova": {
+                "type": "string"
+              },
+              "conclusao_beneficio": {
+                "type": "string"
+              },
+              "secao": {
+                "enum": [
+                  "4.1-argument-of-problem",
+                  "4.2-argument-of-function",
+                  "4.3-discovery-story-of-solution",
+                  "4.4-argument-of-solution"
+                ],
+                "description": "1.2.0: a seção da tese (opcional; a 4.3 não é argumento numerado)."
+              }
+            }
+          }
+        }
+      }
+    },
+    "tese": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fontes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "referencia",
+          "uso"
+        ],
+        "properties": {
+          "referencia": {
+            "type": "string"
+          },
+          "uso": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "lacunas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "changelog": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Envelope local de Marketing Thesis (1.2.0)",
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "estado": {
+            "const": "completa_no_escopo"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tese": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ficha_tecnica": {
+            "properties": {
+              "conclusao_inevitavel": {
+                "type": "string",
+                "minLength": 1
+              },
+              "mecanismos": {
+                "properties": {
+                  "problema": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "funcao": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "solucao": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "mapa_gradualizacao": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

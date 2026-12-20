@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BigIdeaVSL",
+  "type": "object",
+  "required": ["mecanismos", "candidatos", "status"],
+  "properties": {
+    "status": {"type": "string"},
+    "provisoria": {"type": "boolean", "description": "true quando a Big Idea foi criada antes da tese e da história, por decisão explícita do usuário (R-BIGIDEA-02)."},
+    "mecanismos": {
+      "type": "object",
+      "required": ["mf", "ms"],
+      "anyOf": [{"required": ["mp"]}, {"required": ["mo"]}],
+      "properties": {
+        "mp": {"type": "string"},
+        "mo": {"type": "string", "description": "Mecanismo da oportunidade, no lugar do MP."},
+        "mf": {"type": "string"},
+        "ms": {"type": "string"}
+      }
+    },
+    "base": {
+      "type": "object",
+      "properties": {
+        "tese": {"type": ["string", "null"]},
+        "historia": {"type": ["string", "null"]},
+        "publico": {"type": ["string", "null"]}
+      }
+    },
+    "direcoes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["elemento_chave", "fonte", "angulo", "posicionamento"],
+        "properties": {
+          "elemento_chave": {"type": "string"},
+          "fonte": {"enum": ["problem-mechanism", "solution-mechanism", "discovery-story"]},
+          "angulo": {"enum": ["comparison", "cause", "curiosity", "paradox", "conspiracy", "revelation", "fear"]},
+          "posicionamento": {"type": "string"}
+        }
+      }
+    },
+    "candidatos": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["elemento_chave", "fonte", "angulo", "posicionamento"],
+        "properties": {
+          "elemento_chave": {"type": "string"},
+          "fonte": {"enum": ["problem-mechanism", "solution-mechanism", "discovery-story"]},
+          "angulo": {"enum": ["comparison", "cause", "curiosity", "paradox", "conspiracy", "revelation", "fear"]},
+          "posicionamento": {"type": "string"},
+          "linha": {"type": "array", "items": {"type": "string"}},
+          "entidades": {"type": "array", "items": {"type": "string"}},
+          "crencas": {"type": "array", "items": {"type": "object"}},
+          "execucoes_de_teste": {"type": "array", "items": {"type": "string"}},
+          "conferencia": {"type": "object"},
+          "elementos": {"type": "array", "items": {"type": "object"}, "description": "Fatos de fora usados, com natureza (fato, hipótese, interpretação, construção criativa), fonte e data."},
+          "lacunas": {"type": "array", "items": {"type": "string"}},
+          "conceito": {"type": "string", "description": "Compatibilidade com a 1.1.0: a ideia em uma frase."},
+          "pergunta": {"type": "string", "description": "Compatibilidade com a 1.1.0."},
+          "destino_mecanismo": {"enum": ["mp", "ms", "ambos"], "description": "Compatibilidade com a 1.1.0."}
+        }
+      }
+    },
+    "recomendado": {"type": ["integer", "null"]},
+    "aprovado": {
+      "type": ["object", "null"],
+      "properties": {
+        "nucleo": {"enum": ["problem-mechanism", "solution-mechanism", "discovery-story"]},
+        "elemento_chave": {"type": "string"},
+        "entidades": {"type": "array", "items": {"type": "string"}},
+        "crencas": {"type": "array", "items": {"type": "object"}},
+        "angulo": {"enum": ["comparison", "cause", "curiosity", "paradox", "conspiracy", "revelation", "fear"]},
+        "linha_da_ideia": {"type": "string"}
+      }
+    },
+    "zona_comunicacao": {"type": ["string", "null"]}
+  }
+}

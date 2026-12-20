@@ -1,0 +1,319 @@
+descricao: 'A gramática fechada das fichas da VSL (etapa 5, fase 1), gerada por system/tools/precisao/gramatica.py: os rótulos que cada seção
+  da 02-ficha-da-vsl.md pode usar. Vêm do modelo da seção (fichas/_modelos/) e dos rótulos usados em 3 ou mais das 19 fichas aprovadas como gabarito
+  pelo Derick (09/10/2026). Rótulo em negrito fora daqui é avisado; rótulo sem negrito fora daqui é lido como texto comum.'
+secoes:
+  '1.1':
+    '# big idea': modelo
+    a headline da pagina nao esta no material: fichas aprovadas (5 VSLs)
+    angulo: modelo
+    crencas: modelo
+    crencas sobre as entidades: modelo
+    headline: modelo
+    linha da ideia: modelo
+    loop principal: modelo
+    nome chiclete: modelo
+    nucleo: modelo
+    todo mundo sabe que emagrece: fichas aprovadas (3 VSLs)
+  '2.1':
+    '# storyline': modelo
+    a relacao com a comida era toxica: fichas aprovadas (3 VSLs)
+    antes de dizer o nome descreve o convidado: fichas aprovadas (3 VSLs)
+    characters: modelo
+    e tambem a avatar transformada: fichas aprovadas (3 VSLs)
+    formato da vsl: modelo
+    na transcricao: modelo
+    papel: modelo
+    so entao diz o nome: fichas aprovadas (5 VSLs)
+  '3.1':
+    ? ''
+    : modelo
+    '# mecanismo': modelo
+    a excecao: 'Derick (10/10/2026, rodada 2, R2-39): tipo de passo da cadeia causal'
+    a forma certa: fichas aprovadas (3 VSLs)
+    a idade: fichas aprovadas (4 VSLs)
+    agravantes: fichas aprovadas (8 VSLs)
+    cadeia causal: modelo
+    como a copy diz: modelo
+    consequencias: fichas aprovadas (3 VSLs)
+    contra a dieta e o exercicio: fichas aprovadas (3 VSLs)
+    contra as dietas: fichas aprovadas (3 VSLs)
+    contra o mounjaro: fichas aprovadas (3 VSLs)
+    contra o ozempic: fichas aprovadas (7 VSLs)
+    contra os remedios: fichas aprovadas (3 VSLs)
+    dito na copy: modelo
+    dominantes: modelo
+    dose: 'Derick (10/10/2026, rodada 2, R2-23): "A dose" e "Dosagem" viram "Dose"'
+    forma da causa: modelo
+    funciona para qualquer pessoa: fichas aprovadas (4 VSLs)
+    logica causal: modelo
+    mecanismo da funcao: modelo
+    mecanismo da solucao: modelo
+    mecanismo do problema: modelo
+    nao pede esforco: fichas aprovadas (5 VSLs)
+    nome: modelo
+    nucleo: modelo
+    nucleo do nome: modelo
+    o intestino e o segundo cerebro: fichas aprovadas (3 VSLs)
+    o normal: 'Derick (10/10/2026, rodada 2, R2-39): tipo de passo da cadeia causal'
+    o ponto cego: 'Derick (10/10/2026, rodada 2, R2-39): tipo de passo da cadeia causal'
+    origem: modelo
+    os tres pontos de contato da causa: modelo
+    outro passo: 'Derick (10/10/2026, rodada 2, R2-39): tipo de passo da cadeia causal (o passo que não cabe nos tipos: vira proposta)'
+    outros rotulos na copy: modelo
+    ponto de contato: modelo
+    pontos falhos das solucoes comuns/dominantes: modelo
+    posicao: modelo
+    problema: modelo
+    prova: 'Derick (10/10/2026, rodada 2, R2-39): tipo de passo da cadeia causal'
+    resultado: fichas aprovadas (19 VSLs)
+    sao crencas que o publico ja tem: fichas aprovadas (3 VSLs)
+    sintomas: 'Derick (10/10/2026, rodada 2, R2-39): tipo de passo da cadeia causal'
+    tema: modelo
+    tipo: modelo
+    transcricao: modelo
+    vantagens sobre as solucoes comuns/dominantes: modelo
+  '3.2':
+    '# conclusao inevitavel': modelo
+    conclusao: modelo
+    desejo necessario: modelo
+    desejo primario: modelo
+    'premissa #': modelo
+  '3.3':
+    '# tese de marketing': modelo
+    'afirmacao ##': modelo
+    conclusao: modelo
+    justificativa: modelo
+    objetivo: modelo
+    'premissa #': modelo
+  '4.2':
+    '# e # matriz de beneficios': modelo
+    '# frasco': fichas aprovadas (8 VSLs)
+    '# pote': fichas aprovadas (3 VSLs)
+    a berberina nao tem uma acao ligada a funcao: fichas aprovadas (4 VSLs)
+    a big offer nao diz o nome de nenhum: fichas aprovadas (4 VSLs)
+    a big offer nao diz o nome de nenhum ingrediente: fichas aprovadas (4 VSLs)
+    a copy nao tem a usp numa frase so: fichas aprovadas (9 VSLs)
+    a favor: fichas aprovadas (18 VSLs)
+    abrangencia: modelo
+    acao: modelo
+    acao dos componentes: modelo
+    alcancabilidade: modelo
+    ancora: modelo
+    'aos # dias': fichas aprovadas (3 VSLs)
+    'aos # meses': fichas aprovadas (6 VSLs)
+    as acoes e o mecanismo da funcao: fichas aprovadas (18 VSLs)
+    beneficio emocional: modelo
+    beneficio funcional: modelo
+    beneficios dimensionais: modelo
+    beneficios funcionais: modelo
+    como a copy chega nele: fichas aprovadas (19 VSLs)
+    componentes: modelo
+    componentes do produto: modelo
+    conforme os dias passam: fichas aprovadas (4 VSLs)
+    contra: fichas aprovadas (18 VSLs)
+    criterios da oferta: modelo
+    definicao do produto: modelo
+    descida de preco: modelo
+    desejo primario: modelo
+    dimensao de valor: modelo
+    e a unica opcao de compra: fichas aprovadas (3 VSLs)
+    'em # dias': fichas aprovadas (3 VSLs)
+    em algumas semanas: fichas aprovadas (3 VSLs)
+    equivalencia: modelo
+    esforco necessario: modelo
+    'estoque de # meses': fichas aprovadas (3 VSLs)
+    falta o preco de um produto popular: fichas aprovadas (5 VSLs)
+    fase interpretada: fichas aprovadas (12 VSLs)
+    formacao: fichas aprovadas (18 VSLs)
+    formato do m u s: modelo
+    formato do produto: modelo
+    grande promessa: modelo
+    justificativa: modelo
+    'kit de # frascos': fichas aprovadas (7 VSLs)
+    m u f: modelo
+    m u s: modelo
+    mecanismo da funcao: modelo
+    mecanismo da solucao: modelo
+    mecanismo do problema: modelo
+    na big offer: fichas aprovadas (11 VSLs)
+    na formula: modelo
+    na lead: fichas aprovadas (3 VSLs)
+    na primeira semana: fichas aprovadas (3 VSLs)
+    nas primeiras semanas: fichas aprovadas (3 VSLs)
+    nivel: fichas aprovadas (19 VSLs)
+    no close: fichas aprovadas (3 VSLs)
+    no q a: fichas aprovadas (4 VSLs)
+    nome do produto: modelo
+    'o kit de # frascos': fichas aprovadas (4 VSLs)
+    'o kit de # potes': fichas aprovadas (3 VSLs)
+    o prazo vem em degraus: fichas aprovadas (15 VSLs)
+    o que segura a percepcao: fichas aprovadas (19 VSLs)
+    o valor da vida sem o problema: fichas aprovadas (13 VSLs)
+    objecao que responde: fichas aprovadas (5 VSLs)
+    os casos: fichas aprovadas (3 VSLs)
+    percepcao da oferta: modelo
+    por que esse formato: modelo
+    por que nao e de graca: fichas aprovadas (6 VSLs)
+    prazo: modelo
+    qualificador declarado: fichas aprovadas (15 VSLs)
+    qualificador embutido num componente: fichas aprovadas (4 VSLs)
+    realiza: modelo
+    'reason why #': modelo
+    referencia: modelo
+    resultado concreto: modelo
+    sem: modelo
+    tipo: modelo
+    transcricao: modelo
+    usp: modelo
+  '5.1':
+    a despedida: fichas aprovadas (14 VSLs)
+    a sexta semana: fichas aprovadas (5 VSLs)
+    alcancabilidade: fichas aprovadas (19 VSLs)
+    antes dela a mesma passagem da escolha: fichas aprovadas (3 VSLs)
+    as citacoes do porque: modelo
+    as primeiras semanas: fichas aprovadas (5 VSLs)
+    aumentar o valor: modelo
+    'bonus #': modelo
+    bullets: modelo
+    cena da entrega: modelo
+    com a entrevistadora: modelo
+    como chega: fichas aprovadas (13 VSLs)
+    como comprar: modelo
+    comparacao com o que ela ja gastou: modelo
+    conclusao: modelo
+    condicao: modelo
+    contraste de conduta: modelo
+    ctas de compra: modelo
+    da fair offer a big offer: modelo
+    dimensao de valor: fichas aprovadas (19 VSLs)
+    duas escolhas: modelo
+    empilhamento express: modelo
+    empurrar a decisao: modelo
+    encolher o preco: modelo
+    entrega: modelo
+    escassez: modelo
+    esforco necessario: fichas aprovadas (19 VSLs)
+    exclusividade: modelo
+    fase interpretada: modelo
+    formas de pagamento: fichas aprovadas (17 VSLs)
+    formato: modelo
+    funcao: modelo
+    future pacing: modelo
+    garantia: modelo
+    limite: modelo
+    motivo: modelo
+    na big offer: fichas aprovadas (4 VSLs)
+    nao ha o drama contrario: fichas aprovadas (11 VSLs)
+    negativo: modelo
+    no q a: fichas aprovadas (5 VSLs)
+    nome: modelo
+    o caminho atual: modelo
+    o caminho da compra: modelo
+    o checkout como prova do estoque: modelo
+    o kit recomendado: modelo
+    o mais perto: modelo
+    o que ela ganha se nao der certo: modelo
+    o que ele nao e: modelo
+    o sexto mes: fichas aprovadas (3 VSLs)
+    onde entra: modelo
+    origem: modelo
+    os dois caminhos: modelo
+    para onde o close empurra: 'Derick (10/10/2026, rodada 2, R2-38): o antigo "eixo do close"'
+    por que ela existe: fichas aprovadas (18 VSLs)
+    por que ela precisa dele: fichas aprovadas (6 VSLs)
+    positivo: fichas aprovadas (10 VSLs)
+    positivo em degraus no tempo: fichas aprovadas (9 VSLs)
+    prazo: modelo
+    preco por dia: modelo
+    presente surpresa: modelo
+    promessa: modelo
+    prova no fim: modelo
+    quem sustenta: modelo
+    seguranca do checkout: modelo
+    texto do botao: modelo
+    tipo: modelo
+    tirar a friccao da compra: modelo
+    tirar o risco: modelo
+    transcricao: modelo
+    uma citacao por item: modelo
+    urgencia: modelo
+    valor: modelo
+    valor declarado: modelo
+  '5.2':
+    abertura: modelo
+    alcancabilidade: fichas aprovadas (3 VSLs)
+    ctas de compra: modelo
+    despedida: modelo
+    duvida que outro bloco ja respondeu: modelo
+    esforco necessario: fichas aprovadas (3 VSLs)
+    forma: modelo
+    loop pago: modelo
+    o que muda depois do q a: modelo
+    objecao que quebra: modelo
+    'pergunta #': modelo
+    perguntas: modelo
+    resposta: modelo
+    retirada de bonus: modelo
+    retoma: modelo
+  '06':
+    a: modelo
+    a lead promete: fichas aprovadas (3 VSLs)
+    afirmacao sem prova: modelo
+    b: modelo
+    fase interpretada: modelo
+    inconsistencia: modelo
+    lacuna: modelo
+    loop sem pagamento: modelo
+    parte: modelo
+    prova unica: modelo
+  '07':
+    big idea e angulo: fichas aprovadas (18 VSLs)
+    evidencia: modelo
+    forca: modelo
+    formato da vsl: modelo
+    gancho e lead: fichas aprovadas (19 VSLs)
+    heroi e personagens: fichas aprovadas (19 VSLs)
+    historia: fichas aprovadas (19 VSLs)
+    mecanismo da funcao: fichas aprovadas (19 VSLs)
+    mecanismo da solucao: fichas aprovadas (19 VSLs)
+    nome chiclete: fichas aprovadas (18 VSLs)
+    nota: fichas aprovadas (11 VSLs)
+    novo: modelo
+    nucleo do mecanismo do problema: modelo
+    o que: modelo
+    oferta e close: fichas aprovadas (19 VSLs)
+    product build up: fichas aprovadas (13 VSLs)
+    produto e veiculo da oferta: modelo
+    tese: fichas aprovadas (19 VSLs)
+    veio de: modelo
+  '1.2':
+    '# background story': modelo
+    '# leads': modelo
+    'lead #': modelo
+    micro lead: fichas aprovadas (5 VSLs)
+  '2.2':
+    '# background story': modelo
+    '# leads': modelo
+    'lead #': modelo
+  '2.3':
+    '# background story': modelo
+    '# leads': modelo
+    'lead #': modelo
+  '2.4':
+    '# background story': modelo
+    '# leads': modelo
+    'lead #': modelo
+    sem bloco proprio: fichas aprovadas (5 VSLs)
+  '2.5':
+    '# background story': modelo
+    '# leads': modelo
+    'lead #': modelo
+  '2.6':
+    '# background story': modelo
+    '# leads': modelo
+    'lead #': modelo
+  '4.1':
+    '# background story': modelo
+    '# leads': modelo
+    'lead #': modelo
+    por que precisa do produto: 'Derick (10/10/2026, rodada 2, R2-39): é PBU, e não tese'

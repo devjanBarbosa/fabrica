@@ -1,0 +1,154 @@
+{
+  "id": "escrever-anuncios",
+  "name": "escrever-anuncios",
+  "version": "1.0.0",
+  "mode": "vsl",
+  "description": "Escreve LOTES de anúncios para funis de VSL pelo processo canônico completo — dissecar a VSL, ler/minerar os anúncios do nicho, extrair variáveis fixas (100%) e de controle (≥60%), minerar orgânico no Instagram, cruzar orgânico × pago e compor 50% recombinação do pago + 50% com UMA variável do orgânico. Use SEMPRE que o usuário pedir para escrever anúncios, ads, criativos, batch/lote de anúncios para uma VSL. Não use para dissecar anúncios isolados (skill extrair-informacoes-anuncios) nem para orgânico puro (skill conteudo-organico).",
+  "output_schema": "schemas/saida.schema.json",
+  "resources": [
+    {
+      "path": "referencias/metodo-de-escrita.md",
+      "required": true,
+      "sha256": "bb782b64ac67de6a147196e655edf147d1aed40648be4427aae1305f8f85c872",
+      "on_unavailable": "block"
+    },
+    {
+      "path": "referencias/metodo-analise-anuncios.md",
+      "required": true,
+      "sha256": "ea9f4b51204f954dfd8101f63bc3b819f743a05a6b7d97b5433680b91a800f0a",
+      "on_unavailable": "block"
+    },
+    {
+      "path": "referencias/operacoes/analise-de-anuncios.md",
+      "required": true,
+      "sha256": "5bf8989e215df6623bde6e5c14d665e01e0ba7bae1db629ea76d4f1971df70d3",
+      "on_unavailable": "block"
+    },
+    {
+      "path": "referencias/operacoes/conteudo-organico.md",
+      "required": true,
+      "sha256": "3f2b02517c72c983a8a394aed8c95d8184142eb750fec8e38b146d5427002df1",
+      "on_unavailable": "block"
+    },
+    {
+      "path": "referencias/operacoes/spy-funis.md",
+      "required": false,
+      "sha256": "2c8b7351ef014918bae0f114fff6ec3b1fc694c8947dc5d0123132ad196c6703",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/nome-chiclete.md",
+      "required": true,
+      "sha256": "4b8a68d3a8c451ec429c074cfe42742aa92b75cc63faad3428e581e883f70e74",
+      "on_unavailable": "block"
+    },
+    {
+      "path": "referencias/operacoes/dissecacao-dx.md",
+      "required": false,
+      "sha256": "6b11adc4d6093fb393d97e02a227c35554d28d3f6e0c8e7ead0f9f195811b59d",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/teoria-do-nome-chiclete.md",
+      "required": false,
+      "sha256": "2a5350e3920d0c2324c398bbe8dce3883c07c56e0c012b75109b048266b46656",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/criacao-de-nomes-chicletes.md",
+      "required": false,
+      "sha256": "88e8a0a55a71e31635bf926156418eaa863aa98598776a17c4d4d10c37772061",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/conhecimento/30-glossario-conceitos-tecnicas.md",
+      "required": false,
+      "sha256": "6d69df7133d40eee3fa13a1bbab151c08a52349c1d513561ae996ac49d3e9c7f",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/conhecimento/00-visao.md",
+      "required": false,
+      "sha256": "226a4c1ab4a1d9acd75e5a56ed0df0e340dec65e69cf62416d6cd368ff74c7c4",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/conhecimento/40-genealogia-do-copywriting.md",
+      "required": false,
+      "sha256": "46b4986325d85e1e255fe0adb2ae9714fea9b9b0567b40aa1750e9851153e2f1",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/conhecimento/contratos-dos-blocos.md",
+      "required": false,
+      "sha256": "8e7d6be0d14e681b5004221c398b543fc6d9a8bf75490334efb5616cda161c1c",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/exemplos/DX-001-neurosalt-t1-neuropatia-us.md",
+      "required": false,
+      "sha256": "9bbf2440fc0f7fb24eb1ee3132b74f9b48ec102536beba5b9d030f84c59f192a",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/processo-ganchos.md",
+      "required": false,
+      "sha256": "e742b64607939818d11ecd42dc72da71b4eadc31e4c8c59004030bf2f788191c",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/formulas.md",
+      "required": false,
+      "sha256": "a6e9a490009169cd6b42cf9c499ca253853e929e41950d52f5a0b93c8f86f4df",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/ganchos-biblioteca.md",
+      "required": false,
+      "sha256": "facc346c0ac91a9a942d42a06a9fe23ee2d673d8d4970cf3038e8737019c63f5",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/repertorio.md",
+      "required": false,
+      "sha256": "0862d42eb9afb724acb342019a7f6591505842fc41b3dfe19aef95cfd53763d7",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/fascinations-ganchos-headlines.md",
+      "required": false,
+      "sha256": "c8dc4d247135fca5d8547e90ccaaf6783f3c3a444a527b9dab9f6f27814ee435",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "ADAPTACAO-LOCAL.md",
+      "required": true,
+      "sha256": "eaf74afa4c12de2d971bd55c30fb3c5c1af8a0830eb64a172746128a7ddc0dfd"
+    },
+    {
+      "path": "schemas/saida.schema.json",
+      "required": true,
+      "sha256": "b38949c3a8702a971b97e799275e8a0b9ed0347ef67e961fd36a3648b690174f"
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "carregar_skill_v2",
+      "consultar_repertorio",
+      "ler_do_repertorio",
+      "ler_secao_repertorio",
+      "salvar_artefato",
+      "salvar_resultado_estruturado",
+      "atualizar_tarefa",
+      "medir_escrita",
+      "vocabulario_do_nicho"
+    ]
+  },
+  "origin": {
+    "source_skill": "skills/escrever-anuncios/SKILL.md",
+    "source_sha256": "df806cd4ae6217fe7ff232feb1824c3796585452840e13c3f10f0a6724f4f15a",
+    "adaptation": "caminhos, contrato de ferramentas e persistência local"
+  }
+}

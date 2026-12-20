@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "id": "escrita-marketing-thesis",
+  "name": "escrita-marketing-thesis",
+  "version": "1.2.0",
+  "mode": "vsl",
+  "state": "candidate",
+  "description": "Escreve o bloco de Marketing Thesis de uma VSL a partir da ficha-briefing (3.1, 3.2 e 3.3) ou de um briefing de tese — monta a Conclusão Inevitável, desenvolve a explicação do mecanismo aprovado e constrói a gradualização das Premissas 1 e 2, argumento a argumento, com provas concretas. Use quando o usuário pedir para escrever a tese, a marketing thesis, o bloco de educação/mecanismo da VSL, ou a linha argumentativa. Não use para escrever lead, story, big offer ou close.",
+  "procedure": {
+    "path": "SKILL.md",
+    "sha256": "b3f0ad0643daa88d97ffcaaaa734428b3de6276bdd2047b249ff4486fc7675ba"
+  },
+  "output_schema": "schemas/saida.schema.json",
+  "resources": [
+    {
+      "path": "referencias/metodo-da-tese.md",
+      "required": true,
+      "sha256": "ed7d477ea18da8d2c92689981ee88913f173017d97380fa34dee50a89f5c1dba"
+    },
+    {
+      "path": "referencias/estilo-da-tese.md",
+      "required": true,
+      "sha256": "c17cf28400cf7b176aef51beffc1488a55f820129687fd420b30bcb742ba8b73"
+    },
+    {
+      "path": "referencias/entrada-da-tese.md",
+      "required": true,
+      "sha256": "9c6f1e123bf92d034b47ec21a8cb5a29622100c6de5cb2f87bdad56589b07fde"
+    },
+    {
+      "path": "referencias/alinhamento-mecanismo.md",
+      "required": true,
+      "sha256": "c7f20690151925e3e86840a65e6efa513de448f999f520f61157e8d96a8483d2"
+    },
+    {
+      "path": "referencias/calibracao-canonica.md",
+      "required": true,
+      "sha256": "e0addaaefa016820f11c97eb620cfe069e1cb4d611284ee8d2d0e861f2213335"
+    },
+    {
+      "path": "schemas/saida.schema.json",
+      "required": true,
+      "sha256": "d408a69ed5b50dd540e6e8ab7ef0aadfb80dd463dce3231eec57ad1032779dfa"
+    },
+    {
+      "path": "ALINHAMENTO.md",
+      "required": false,
+      "sha256": "d46fd39335dd7b6caa955a4e423bcaac69d427a7142da2fb778c68e61b24c91e"
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "carregar_skill_v2",
+      "consultar_repertorio",
+      "ler_do_repertorio",
+      "ler_secao_repertorio",
+      "salvar_resultado_estruturado",
+      "salvar_artefato",
+      "atualizar_tarefa"
+    ],
+    "optional": [
+      {
+        "id": "consultar_metodo",
+        "on_unavailable": "block",
+        "reason": "As peças do método são leitura obrigatória antes de concluir; o app registra a ferramenta quando o recurso skills_alinhadas está ligado."
+      },
+      {
+        "id": "vocabulario_do_nicho",
+        "on_unavailable": "continue",
+        "reason": "Passe do vocabulário do público na revisão."
+      },
+      {
+        "id": "medir_escrita",
+        "on_unavailable": "continue",
+        "reason": "Contagens da lista de estilo."
+      }
+    ]
+  },
+  "metodo": [
+    "conceitos/022-marketing-thesis",
+    "conceitos/029-argument",
+    "conceitos/001-claim",
+    "conceitos/031-contact-point",
+    "modelos/03.3-tese-de-marketing",
+    "modelos/conclusao-inevitavel",
+    "app/escrita/como-ler-o-briefing"
+  ],
+  "metodo_quando_aplicavel": {
+    "prova": [
+      "conceitos/002-proof",
+      "conceitos/030-proof-type"
+    ],
+    "discovery-da-solucao": [
+      "conceitos/021-discovery-story"
+    ],
+    "mecanismo": [
+      "conceitos/032-problem-mechanism",
+      "conceitos/033-opportunity-mechanism",
+      "conceitos/034-function-mechanism",
+      "conceitos/035-solution-mechanism"
+    ],
+    "estilo": [
+      "app/escrita/guia-de-estilo",
+      "app/escrita/regras-de-escrita",
+      "app/briefing/pacote-da-tese"
+    ],
+    "exemplos": [
+      "app/exemplos/escrita-marketing-thesis/tese-case002-aprovada",
+      "app/exemplos/escrita-marketing-thesis/tese-referencia-c"
+    ]
+  },
+  "origin": {
+    "source_skill": "skills/escrita-marketing-thesis/1.1.0/SKILL.md",
+    "source_version": "1.1.0",
+    "source_sha256": "cd417f87d5b493ec23c9f06bde68d7b105b576f09ad97af73ada79d14baf1699",
+    "adaptation": "fusão 1.0.50: base 1.1.0 dos membros; do padrão ouro, a concretude por argumento, a congruência dentro da tese, a estrutura 4.1 a 4.4 (com os nomes do método) e o guia de estilo; entrada pela ficha-briefing (A#); referências com nomes de terceiros reescritas sem nomes; ver ALINHAMENTO.md",
+    "arquivos_alterados": [
+      "SKILL.md",
+      "referencias/alinhamento-mecanismo.md",
+      "referencias/calibracao-canonica.md",
+      "schemas/saida.schema.json"
+    ],
+    "arquivos_novos": [
+      "ALINHAMENTO.md",
+      "manifest.json",
+      "referencias/metodo-da-tese.md",
+      "referencias/estilo-da-tese.md",
+      "referencias/entrada-da-tese.md"
+    ],
+    "arquivos_fora": "docs/release-1.0.50/_fora-da-1.0.50/B7-copias-da-1.1.0-nao-usadas-na-escrita-marketing-thesis-1.2.0/"
+  }
+}

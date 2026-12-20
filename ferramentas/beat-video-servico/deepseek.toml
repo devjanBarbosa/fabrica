@@ -1,0 +1,11 @@
+# Configuração do beat-video para os vídeos que o Mercury barrou (filtro de conteúdo).
+# É a mesma do batch 4 da Good Herb (7516234a L5984): só a etapa de texto [llm] troca para o
+# DeepSeek V4 Pro no OpenRouter; o ASR e a tradução seguem como no padrão.
+# Decisão de Derick (7516234a L5918 e L6043): troca só nos vídeos barrados.
+[llm]
+provider = "openrouter"
+base_url = "https://openrouter.ai/api/v1"
+model = "deepseek/deepseek-v4-pro"
+api_key_env = "OPENROUTER_API_KEY"
+keychain_service = "openrouter-api"
+reasoning_effort = ""

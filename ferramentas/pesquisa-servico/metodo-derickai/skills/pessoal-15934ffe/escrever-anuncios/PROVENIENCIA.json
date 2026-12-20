@@ -1,0 +1,102 @@
+[
+  {
+    "source": "skills/escrever-anuncios/SKILL.md",
+    "package": "escrever-anuncios/originais/skill-fonte.md",
+    "sha256": "df806cd4ae6217fe7ff232feb1824c3796585452840e13c3f10f0a6724f4f15a"
+  },
+  {
+    "source": "conhecimento/02-etapas/metodo-de-escrita.md",
+    "package": "escrever-anuncios/referencias/metodo-de-escrita.md",
+    "sha256": "bb782b64ac67de6a147196e655edf147d1aed40648be4427aae1305f8f85c872"
+  },
+  {
+    "source": "conhecimento/02-etapas/analise-de-anuncios.md",
+    "package": "escrever-anuncios/referencias/metodo-analise-anuncios.md",
+    "sha256": "ea9f4b51204f954dfd8101f63bc3b819f743a05a6b7d97b5433680b91a800f0a"
+  },
+  {
+    "source": "skills/analise-de-anuncios/SKILL.md",
+    "package": "escrever-anuncios/referencias/operacoes/analise-de-anuncios.md",
+    "sha256": "5bf8989e215df6623bde6e5c14d665e01e0ba7bae1db629ea76d4f1971df70d3"
+  },
+  {
+    "source": "skills/conteudo-organico/SKILL.md",
+    "package": "escrever-anuncios/referencias/operacoes/conteudo-organico.md",
+    "sha256": "3f2b02517c72c983a8a394aed8c95d8184142eb750fec8e38b146d5427002df1"
+  },
+  {
+    "source": "skills/spy-funis/SKILL.md",
+    "package": "escrever-anuncios/referencias/operacoes/spy-funis.md",
+    "sha256": "2c8b7351ef014918bae0f114fff6ec3b1fc694c8947dc5d0123132ad196c6703"
+  },
+  {
+    "source": "skills/nome-chiclete/SKILL.md",
+    "package": "escrever-anuncios/referencias/operacoes/nome-chiclete.md",
+    "sha256": "4b8a68d3a8c451ec429c074cfe42742aa92b75cc63faad3428e581e883f70e74"
+  },
+  {
+    "source": "skills/dissecacao-dx/SKILL.md",
+    "package": "escrever-anuncios/referencias/operacoes/dissecacao-dx.md",
+    "sha256": "6b11adc4d6093fb393d97e02a227c35554d28d3f6e0c8e7ead0f9f195811b59d"
+  },
+  {
+    "source": "skills/nome-chiclete/teoria-do-nome-chiclete.md",
+    "package": "escrever-anuncios/referencias/operacoes/teoria-do-nome-chiclete.md",
+    "sha256": "2a5350e3920d0c2324c398bbe8dce3883c07c56e0c012b75109b048266b46656"
+  },
+  {
+    "source": "skills/nome-chiclete/criacao-de-nomes-chicletes.md",
+    "package": "escrever-anuncios/referencias/operacoes/criacao-de-nomes-chicletes.md",
+    "sha256": "88e8a0a55a71e31635bf926156418eaa863aa98598776a17c4d4d10c37772061"
+  },
+  {
+    "source": "conhecimento/30-glossario-conceitos-tecnicas.md",
+    "package": "escrever-anuncios/referencias/conhecimento/30-glossario-conceitos-tecnicas.md",
+    "sha256": "6d69df7133d40eee3fa13a1bbab151c08a52349c1d513561ae996ac49d3e9c7f"
+  },
+  {
+    "source": "conhecimento/00-visao.md",
+    "package": "escrever-anuncios/referencias/conhecimento/00-visao.md",
+    "sha256": "226a4c1ab4a1d9acd75e5a56ed0df0e340dec65e69cf62416d6cd368ff74c7c4"
+  },
+  {
+    "source": "conhecimento/40-genealogia-do-copywriting.md",
+    "package": "escrever-anuncios/referencias/conhecimento/40-genealogia-do-copywriting.md",
+    "sha256": "f36823d4f4d76a824031deff5a6c75e78dbd04a301431fc39067b4c7412a0b25"
+  },
+  {
+    "source": "conhecimento/02-etapas/contratos-dos-blocos.md",
+    "package": "escrever-anuncios/referencias/conhecimento/contratos-dos-blocos.md",
+    "sha256": "8e7d6be0d14e681b5004221c398b543fc6d9a8bf75490334efb5616cda161c1c"
+  },
+  {
+    "source": "corpus/dissecacoes/DX-001-neurosalt-t1-neuropatia-us.md",
+    "package": "escrever-anuncios/referencias/exemplos/DX-001-neurosalt-t1-neuropatia-us.md",
+    "sha256": "9bbf2440fc0f7fb24eb1ee3132b74f9b48ec102536beba5b9d030f84c59f192a"
+  },
+  {
+    "source": "skills/fascinations-ganchos-headlines/processo-ganchos.md",
+    "package": "escrever-anuncios/referencias/operacoes/processo-ganchos.md",
+    "sha256": "e742b64607939818d11ecd42dc72da71b4eadc31e4c8c59004030bf2f788191c"
+  },
+  {
+    "source": "skills/fascinations-ganchos-headlines/formulas.md",
+    "package": "escrever-anuncios/referencias/operacoes/formulas.md",
+    "sha256": "a6e9a490009169cd6b42cf9c499ca253853e929e41950d52f5a0b93c8f86f4df"
+  },
+  {
+    "source": "skills/fascinations-ganchos-headlines/ganchos-biblioteca.md",
+    "package": "escrever-anuncios/referencias/operacoes/ganchos-biblioteca.md",
+    "sha256": "facc346c0ac91a9a942d42a06a9fe23ee2d673d8d4970cf3038e8737019c63f5"
+  },
+  {
+    "source": "skills/repertorio/SKILL.md",
+    "package": "escrever-anuncios/referencias/operacoes/repertorio.md",
+    "sha256": "0862d42eb9afb724acb342019a7f6591505842fc41b3dfe19aef95cfd53763d7"
+  },
+  {
+    "source": "skills/fascinations-ganchos-headlines/SKILL.md",
+    "package": "escrever-anuncios/referencias/operacoes/fascinations-ganchos-headlines.md",
+    "sha256": "c8dc4d247135fca5d8547e90ccaaf6783f3c3a444a527b9dab9f6f27814ee435"
+  }
+]

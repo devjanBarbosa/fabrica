@@ -1,0 +1,965 @@
+{
+ "versao": "5e8dba1551b0-f2b5502e",
+ "indice": [
+  {
+   "peca": "modelos/README",
+   "descricao": "Modelos das fichas",
+   "tamanho": 3969
+  },
+  {
+   "peca": "modelos/00-mapa-da-ficha#1",
+   "descricao": "Mapa da ficha: do Markdown aos objetos (parte 1 de 2: Mapa da ficha: do Markdown aos objetos)",
+   "tamanho": 18641
+  },
+  {
+   "peca": "modelos/00-mapa-da-ficha#2",
+   "descricao": "Mapa da ficha: do Markdown aos objetos (parte 2 de 2: O que a verificação encontrou)",
+   "tamanho": 6802
+  },
+  {
+   "peca": "modelos/01.1-big-idea",
+   "descricao": "Modelo: Big Idea (ficha da VSL, seção 1.1)",
+   "tamanho": 1546
+  },
+  {
+   "peca": "modelos/02.1-storyline",
+   "descricao": "Modelo: Storyline (ficha da VSL, seção 2.1)",
+   "tamanho": 1751
+  },
+  {
+   "peca": "modelos/03.1-mecanismo",
+   "descricao": "Modelo: Mecanismo (ficha da VSL, seção 3.1)",
+   "tamanho": 6423
+  },
+  {
+   "peca": "modelos/conclusao-inevitavel",
+   "descricao": "Modelo: Conclusão Inevitável (ficha da VSL, seção 3.2)",
+   "tamanho": 3202
+  },
+  {
+   "peca": "modelos/03.3-tese-de-marketing",
+   "descricao": "Modelo: Tese de Marketing (ficha da VSL, seção 3.3, e os arquivos 03.1 a 03.4)",
+   "tamanho": 1966
+  },
+  {
+   "peca": "modelos/04.2-big-offer",
+   "descricao": "Modelo: Big Offer (ficha da VSL, seção 4.2)",
+   "tamanho": 4167
+  },
+  {
+   "peca": "modelos/05.1-close",
+   "descricao": "Modelo: Close (ficha da VSL, seção 5.1)",
+   "tamanho": 3475
+  },
+  {
+   "peca": "modelos/05.2-qa",
+   "descricao": "Modelo: Q&A (ficha da VSL, seção 5.2)",
+   "tamanho": 1813
+  },
+  {
+   "peca": "modelos/06-pontos-em-aberto",
+   "descricao": "Modelo: Pontos em Aberto (ficha da VSL, seção 06)",
+   "tamanho": 1021
+  },
+  {
+   "peca": "modelos/07-linhagem",
+   "descricao": "Modelo: Linhagem (ficha da VSL, seção 07)",
+   "tamanho": 2680
+  },
+  {
+   "peca": "modelos/secoes-de-link",
+   "descricao": "Modelo: seções que apontam para a transcrição (1.2, 2.2 a 2.6, 3.3, 4.1)",
+   "tamanho": 3049
+  },
+  {
+   "peca": "modelos/transcricao-blocos",
+   "descricao": "Modelo: arquivo de bloco da transcrição (01.1, 02.x, 03.3, 04.x, 05.1, 06.1)",
+   "tamanho": 2952
+  },
+  {
+   "peca": "modelos/gramatica",
+   "descricao": "Gramática fechada: os rótulos que cada seção da ficha da VSL pode usar.",
+   "tamanho": 11308
+  },
+  {
+   "peca": "conceitos/001-claim",
+   "descricao": "Afirmação: definição, propriedades, 7 regras e o texto do conceito",
+   "tamanho": 6580
+  },
+  {
+   "peca": "conceitos/002-proof",
+   "descricao": "Prova: definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 3761
+  },
+  {
+   "peca": "conceitos/016-cta",
+   "descricao": "CTA: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 3725
+  },
+  {
+   "peca": "conceitos/017-lead",
+   "descricao": "Lead: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 4273
+  },
+  {
+   "peca": "conceitos/018-microlead",
+   "descricao": "Micro-lead: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 3998
+  },
+  {
+   "peca": "conceitos/019-background-story",
+   "descricao": "Background story: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 2031
+  },
+  {
+   "peca": "conceitos/020-emotional-story",
+   "descricao": "Emotional story: definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 3722
+  },
+  {
+   "peca": "conceitos/021-discovery-story",
+   "descricao": "Discovery story: definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 4162
+  },
+  {
+   "peca": "conceitos/022-marketing-thesis",
+   "descricao": "Tese de marketing: definição, propriedades, 10 regras e o texto do conceito",
+   "tamanho": 14216
+  },
+  {
+   "peca": "conceitos/023-product-build-up",
+   "descricao": "Product Build-Up (PBU): definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 11363
+  },
+  {
+   "peca": "conceitos/024-big-offer",
+   "descricao": "Big Offer (bloco): definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 2843
+  },
+  {
+   "peca": "conceitos/025-close",
+   "descricao": "Fechamento: definição, propriedades, 6 regras e o texto do conceito",
+   "tamanho": 5469
+  },
+  {
+   "peca": "conceitos/026-big-idea",
+   "descricao": "Big Idea: definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 4068
+  },
+  {
+   "peca": "conceitos/027-sticky-name#1",
+   "descricao": "Nome chiclete: definição, propriedades, 21 regras e o texto do conceito (parte 1 de 2: Nome chiclete)",
+   "tamanho": 16881
+  },
+  {
+   "peca": "conceitos/027-sticky-name#2",
+   "descricao": "Nome chiclete: definição, propriedades, 21 regras e o texto do conceito (parte 2 de 2: Como julgar um nome: as regras em camadas (v0.6.0))",
+   "tamanho": 8898
+  },
+  {
+   "peca": "conceitos/028-invisible-structure",
+   "descricao": "Estrutura invisível: definição, propriedades, 11 regras e o texto do conceito",
+   "tamanho": 11268
+  },
+  {
+   "peca": "conceitos/029-argument",
+   "descricao": "Argumento: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 5365
+  },
+  {
+   "peca": "conceitos/030-proof-type",
+   "descricao": "Tipo de prova: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 8381
+  },
+  {
+   "peca": "conceitos/031-contact-point",
+   "descricao": "Ponto de contato: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 4070
+  },
+  {
+   "peca": "conceitos/032-problem-mechanism",
+   "descricao": "Mecanismo único do problema: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 8673
+  },
+  {
+   "peca": "conceitos/033-opportunity-mechanism",
+   "descricao": "Mecanismo único da oportunidade: definição, propriedades, 3 regras e o texto do conceito",
+   "tamanho": 2618
+  },
+  {
+   "peca": "conceitos/034-function-mechanism",
+   "descricao": "Mecanismo único da função: definição, propriedades, 6 regras e o texto do conceito",
+   "tamanho": 7077
+  },
+  {
+   "peca": "conceitos/035-solution-mechanism",
+   "descricao": "Mecanismo único da solução: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 4701
+  },
+  {
+   "peca": "conceitos/038-sticky-name-core-type",
+   "descricao": "Tipo de núcleo do nome chiclete: definição, propriedades, 0 regras e o texto do conceito",
+   "tamanho": 2192
+  },
+  {
+   "peca": "conceitos/039-sticky-name-modifier-type",
+   "descricao": "Tipo de modificador do nome chiclete: definição, propriedades, 0 regras e o texto do conceito",
+   "tamanho": 3064
+  },
+  {
+   "peca": "conceitos/041-product",
+   "descricao": "Produto: definição, propriedades, 3 regras e o texto do conceito",
+   "tamanho": 3064
+  },
+  {
+   "peca": "conceitos/042-product-format",
+   "descricao": "Formato do produto: definição, propriedades, 0 regras e o texto do conceito",
+   "tamanho": 2383
+  },
+  {
+   "peca": "conceitos/043-product-component",
+   "descricao": "Componente do produto: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 2216
+  },
+  {
+   "peca": "conceitos/044-unique-selling-proposition",
+   "descricao": "Proposta única de vendas (USP): definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 2119
+  },
+  {
+   "peca": "conceitos/045-big-promise",
+   "descricao": "Grande promessa: definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 4109
+  },
+  {
+   "peca": "conceitos/046-offer-perception",
+   "descricao": "Percepção da oferta: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 1898
+  },
+  {
+   "peca": "conceitos/047-price",
+   "descricao": "Preço: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 1287
+  },
+  {
+   "peca": "conceitos/048-perceived-value",
+   "descricao": "Valor percebido: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 1060
+  },
+  {
+   "peca": "conceitos/049-offer-criterion",
+   "descricao": "Critério da oferta: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 3806
+  },
+  {
+   "peca": "conceitos/050-surprise-gift",
+   "descricao": "Presente surpresa: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 2224
+  },
+  {
+   "peca": "conceitos/051-scarcity",
+   "descricao": "Escassez: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 1330
+  },
+  {
+   "peca": "conceitos/052-urgency",
+   "descricao": "Urgência: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 1455
+  },
+  {
+   "peca": "conceitos/056-qa",
+   "descricao": "Q&A: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 1709
+  },
+  {
+   "peca": "conceitos/057-qualifier",
+   "descricao": "Qualificador: definição, propriedades, 0 regras e o texto do conceito",
+   "tamanho": 1053
+  },
+  {
+   "peca": "conceitos/058-story",
+   "descricao": "História: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 3185
+  },
+  {
+   "peca": "conceitos/064-statement",
+   "descricao": "Declaração: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 1939
+  },
+  {
+   "peca": "conceitos/065-character",
+   "descricao": "Personagem: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 2709
+  },
+  {
+   "peca": "conceitos/066-open-item",
+   "descricao": "Ponto em aberto: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 3227
+  },
+  {
+   "peca": "conceitos/067-purchase-option",
+   "descricao": "Opção de compra: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 1458
+  },
+  {
+   "peca": "conceitos/068-active-ingredient",
+   "descricao": "Ativo: definição, propriedades, 0 regras e o texto do conceito",
+   "tamanho": 1103
+  },
+  {
+   "peca": "conceitos/008-fascinations",
+   "descricao": "Fascination: definição, propriedades, 6 regras e o texto do conceito",
+   "tamanho": 6533
+  },
+  {
+   "peca": "conceitos/010-offer",
+   "descricao": "Oferta: definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 6283
+  },
+  {
+   "peca": "conceitos/011-future-pacing",
+   "descricao": "Future pacing: definição, propriedades, 3 regras e o texto do conceito",
+   "tamanho": 4057
+  },
+  {
+   "peca": "conceitos/012-anchoring",
+   "descricao": "Ancoragem: definição, propriedades, 3 regras e o texto do conceito",
+   "tamanho": 5597
+  },
+  {
+   "peca": "conceitos/013-guarantee",
+   "descricao": "Garantia: definição, propriedades, 3 regras e o texto do conceito",
+   "tamanho": 2952
+  },
+  {
+   "peca": "conceitos/014-bonuses",
+   "descricao": "Bônus: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 7540
+  },
+  {
+   "peca": "conceitos/015-stacking",
+   "descricao": "Empilhamento express: definição, propriedades, 3 regras e o texto do conceito",
+   "tamanho": 2124
+  },
+  {
+   "peca": "conceitos/053-bonus-source",
+   "descricao": "Origem do bônus: definição, propriedades, 0 regras e o texto do conceito",
+   "tamanho": 1419
+  },
+  {
+   "peca": "conceitos/054-bonus-function",
+   "descricao": "Função do bônus: definição, propriedades, 0 regras e o texto do conceito",
+   "tamanho": 1364
+  },
+  {
+   "peca": "conceitos/055-guarantee-type",
+   "descricao": "Tipo de garantia: definição, propriedades, 0 regras e o texto do conceito",
+   "tamanho": 1515
+  },
+  {
+   "peca": "conceitos/003-loop",
+   "descricao": "Loop: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 4962
+  },
+  {
+   "peca": "conceitos/004-angle",
+   "descricao": "Ângulo: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 2770
+  },
+  {
+   "peca": "conceitos/009-unique-mechanism",
+   "descricao": "Mecanismo único: definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 3231
+  },
+  {
+   "peca": "conceitos/002-primary-desire",
+   "descricao": "Desejo primário: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 6615
+  },
+  {
+   "peca": "conceitos/026-culture",
+   "descricao": "Cultura: definição, propriedades, 8 regras e o texto do conceito",
+   "tamanho": 9264
+  },
+  {
+   "peca": "conceitos/027-culture-type",
+   "descricao": "Tipo de cultura: definição, propriedades, 0 regras e o texto do conceito",
+   "tamanho": 11025
+  },
+  {
+   "peca": "conceitos/028-superstructure-type",
+   "descricao": "Tipo de superestrutura: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 4294
+  },
+  {
+   "peca": "conceitos/013-offer-benefit-matrix",
+   "descricao": "Matriz de benefícios: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 2217
+  },
+  {
+   "peca": "conceitos/015-bonus-withdrawal",
+   "descricao": "Retirada de bônus: definição, propriedades, 3 regras e o texto do conceito",
+   "tamanho": 2561
+  },
+  {
+   "peca": "conceitos/016-close-downsell",
+   "descricao": "Downsell do close: definição, propriedades, 3 regras e o texto do conceito",
+   "tamanho": 1407
+  },
+  {
+   "peca": "conceitos/017-samurai-qa",
+   "descricao": "Samurai Q&A: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 1584
+  },
+  {
+   "peca": "conceitos/001-ad",
+   "descricao": "Anúncio: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 2999
+  },
+  {
+   "peca": "app/dissecacao/brief-ficha",
+   "descricao": "Instruções do agente da ficha (a ficha da VSL)",
+   "tamanho": 9963
+  },
+  {
+   "peca": "app/dissecacao/brief-maestro",
+   "descricao": "Instruções do maestro (a estrutura da ficha, versão rápida)",
+   "tamanho": 16353
+  },
+  {
+   "peca": "app/dissecacao/brief-tese",
+   "descricao": "Instruções do agente da tese (os argumentos 03.1, 03.2 e 03.4)",
+   "tamanho": 5401
+  },
+  {
+   "peca": "app/dissecacao/compatibilidade-1.0.49",
+   "descricao": "O apêndice 08 Compatibilidade 1.0.49",
+   "tamanho": 16252
+  },
+  {
+   "peca": "app/dissecacao/exemplo-ficha#1",
+   "descricao": "01 - Venda do Conteúdo (parte 1 de 4: 01 - Venda do Conteúdo)",
+   "tamanho": 11630
+  },
+  {
+   "peca": "app/dissecacao/exemplo-ficha#2",
+   "descricao": "01 - Venda do Conteúdo (parte 2 de 4: 03 - Venda da Esperança)",
+   "tamanho": 20560
+  },
+  {
+   "peca": "app/dissecacao/exemplo-ficha#3",
+   "descricao": "01 - Venda do Conteúdo (parte 3 de 4)",
+   "tamanho": 17415
+  },
+  {
+   "peca": "app/dissecacao/exemplo-ficha#4",
+   "descricao": "01 - Venda do Conteúdo (parte 4 de 4: 05 - Venda do Impulso)",
+   "tamanho": 17284
+  },
+  {
+   "peca": "app/dissecacao/exemplo-tese",
+   "descricao": "Documento 03.1-argument-of-problem (construções C118 a C195)",
+   "tamanho": 16710
+  },
+  {
+   "peca": "app/dissecacao/sem-apendice/brief-ficha",
+   "descricao": "Instruções do agente da ficha (a ficha da VSL, sem apêndice)",
+   "tamanho": 9511
+  },
+  {
+   "peca": "app/dissecacao/sem-apendice/brief-tese",
+   "descricao": "Instruções do agente da tese (os argumentos 03.1, 03.2 e 03.4, sem apêndice)",
+   "tamanho": 5277
+  },
+  {
+   "peca": "app/dissecacao/sem-apendice/exemplo-ficha#1",
+   "descricao": "01 - Venda do Conteúdo (parte 1 de 4: 01 - Venda do Conteúdo)",
+   "tamanho": 11630
+  },
+  {
+   "peca": "app/dissecacao/sem-apendice/exemplo-ficha#2",
+   "descricao": "01 - Venda do Conteúdo (parte 2 de 4: 03 - Venda da Esperança)",
+   "tamanho": 20560
+  },
+  {
+   "peca": "app/dissecacao/sem-apendice/exemplo-ficha#3",
+   "descricao": "01 - Venda do Conteúdo (parte 3 de 4)",
+   "tamanho": 17415
+  },
+  {
+   "peca": "app/dissecacao/sem-apendice/exemplo-ficha#4",
+   "descricao": "01 - Venda do Conteúdo (parte 4 de 4: 05 - Venda do Impulso)",
+   "tamanho": 17189
+  },
+  {
+   "peca": "app/briefing/diretriz-de-escrita",
+   "descricao": "A Diretriz de escrita (o fim de cada seção da ficha-briefing)",
+   "tamanho": 6427
+  },
+  {
+   "peca": "app/briefing/exemplo-tese#1",
+   "descricao": "Exemplo: a operação Tese entregue na ficha-briefing (parte 1 de 2: Exemplo: a operação Tese entregue na ficha-briefing)",
+   "tamanho": 9332
+  },
+  {
+   "peca": "app/briefing/exemplo-tese#2",
+   "descricao": "Exemplo: a operação Tese entregue na ficha-briefing (parte 2 de 2: 3.3.)",
+   "tamanho": 17553
+  },
+  {
+   "peca": "app/briefing/ficha-briefing",
+   "descricao": "Molde: a ficha-briefing (a ficha da VSL que ainda vai ser escrita)",
+   "tamanho": 7017
+  },
+  {
+   "peca": "app/briefing/pacote-da-tese",
+   "descricao": "O pacote da tese (para a escrita-marketing-thesis)",
+   "tamanho": 2638
+  },
+  {
+   "peca": "app/briefing/secao-01",
+   "descricao": "Ficha-briefing, seções 1.1 e 1.2: Lead, Anúncios e Micro-lead",
+   "tamanho": 9407
+  },
+  {
+   "peca": "app/briefing/secao-02",
+   "descricao": "Ficha-briefing, seções 2.1 a 2.6: Storyline e histórias",
+   "tamanho": 5668
+  },
+  {
+   "peca": "app/briefing/secao-03",
+   "descricao": "Ficha-briefing, seções 3.1 a 3.3: Mecanismo, Conclusão Inevitável e Tese",
+   "tamanho": 10269
+  },
+  {
+   "peca": "app/briefing/secao-04",
+   "descricao": "Ficha-briefing, seções 4.1 e 4.2: Product Build-Up e Big Offer",
+   "tamanho": 5737
+  },
+  {
+   "peca": "app/briefing/secao-05",
+   "descricao": "Ficha-briefing, seções 5.1 e 5.2: Close e Q&A",
+   "tamanho": 3135
+  },
+  {
+   "peca": "app/briefing/secao-06-07",
+   "descricao": "Ficha-briefing, 06, 07 e o anexo: o consolidado",
+   "tamanho": 2259
+  },
+  {
+   "peca": "app/escrita/big-offer",
+   "descricao": "Big Offer: as 11 partes da oferta",
+   "tamanho": 14321
+  },
+  {
+   "peca": "app/escrita/close",
+   "descricao": "Close: as cinco funções do fechamento",
+   "tamanho": 12378
+  },
+  {
+   "peca": "app/escrita/como-ler-o-briefing",
+   "descricao": "Como a escrita lê o briefing (a ficha-briefing)",
+   "tamanho": 3119
+  },
+  {
+   "peca": "app/escrita/guia-de-estilo",
+   "descricao": "Guia de estilo de escrita de VSL (regras gerais, para skills)",
+   "tamanho": 16066
+  },
+  {
+   "peca": "app/escrita/regras-de-escrita",
+   "descricao": "As regras de escrita E01 a E25 (adaptação e linguagem)",
+   "tamanho": 6724
+  },
+  {
+   "peca": "app/contexto/banco-de-dores-e-sonhos",
+   "descricao": "Banco de dores e sonhos — passo obrigatório antes de Big Offer, Close, Garantia e Leads",
+   "tamanho": 1645
+  },
+  {
+   "peca": "app/contexto/checklist-entrega",
+   "descricao": "Checklist antes de entregar (vale para toda skill)",
+   "tamanho": 2974
+  },
+  {
+   "peca": "app/contexto/fronteiras-de-bloco",
+   "descricao": "Fronteiras de bloco — regras do Derick (obrigatório)",
+   "tamanho": 3349
+  },
+  {
+   "peca": "app/contexto/guia-de-estilo-derick",
+   "descricao": "Guia de estilo do Derick (obrigatório em toda escrita)",
+   "tamanho": 2537
+  },
+  {
+   "peca": "app/contexto/regras-derick#1",
+   "descricao": "Regras do Derick (íntegra) (parte 1 de 3: Regras do Derick (íntegra))",
+   "tamanho": 19874
+  },
+  {
+   "peca": "app/contexto/regras-derick#2",
+   "descricao": "Regras do Derick (íntegra) (parte 2 de 3: feedback-formato-avatar-lens)",
+   "tamanho": 18726
+  },
+  {
+   "peca": "app/contexto/regras-derick#3",
+   "descricao": "Regras do Derick (íntegra) (parte 3 de 3: feedback-storyline)",
+   "tamanho": 4733
+  },
+  {
+   "peca": "app/exemplos/extrair-informacoes-vsl/referencia-b-01-transcricao-por-blocos",
+   "descricao": "01\\.",
+   "tamanho": 19834
+  },
+  {
+   "peca": "app/exemplos/extrair-informacoes-vsl/referencia-b-02-ficha-da-storyline",
+   "descricao": "Ficha da storyline — O produto da referência (O especialista da referência)",
+   "tamanho": 12713
+  },
+  {
+   "peca": "app/exemplos/extrair-informacoes-vsl/referencia-b-03-ficha-da-tese#1",
+   "descricao": "Ficha — O produto da referência (O especialista da referência) (parte 1 de 2: Ficha — O produto da referência (O especialista da referência))",
+   "tamanho": 19975
+  },
+  {
+   "peca": "app/exemplos/extrair-informacoes-vsl/referencia-b-03-ficha-da-tese#2",
+   "descricao": "Ficha — O produto da referência (O especialista da referência) (parte 2 de 2: 1.6 A espinha da tese)",
+   "tamanho": 3070
+  },
+  {
+   "peca": "app/exemplos/extrair-informacoes-vsl/referencia-a-01-transcricao-por-blocos#1",
+   "descricao": "01\\. (parte 1 de 2: 01.)",
+   "tamanho": 16571
+  },
+  {
+   "peca": "app/exemplos/extrair-informacoes-vsl/referencia-a-01-transcricao-por-blocos#2",
+   "descricao": "01\\. (parte 2 de 2: 06.)",
+   "tamanho": 17495
+  },
+  {
+   "peca": "app/exemplos/extrair-informacoes-vsl/referencia-a-02-ficha-da-storyline",
+   "descricao": "Ficha da storyline — O produto da referência (O especialista da referência)",
+   "tamanho": 12984
+  },
+  {
+   "peca": "app/exemplos/extrair-informacoes-vsl/referencia-a-03-ficha-da-tese",
+   "descricao": "Ficha — O produto da referência (O especialista da referência)",
+   "tamanho": 19603
+  },
+  {
+   "peca": "app/exemplos/briefing-vsl/brief-big-offer-case002",
+   "descricao": "Estrutura da Big Offer — O produto",
+   "tamanho": 13263
+  },
+  {
+   "peca": "app/exemplos/briefing-vsl/brief-close-case002#1",
+   "descricao": "Briefing — Close (O produto) (parte 1 de 2: Briefing — Close (O produto))",
+   "tamanho": 18620
+  },
+  {
+   "peca": "app/exemplos/briefing-vsl/brief-close-case002#2",
+   "descricao": "Briefing — Close (O produto) (parte 2 de 2: 10.)",
+   "tamanho": 18717
+  },
+  {
+   "peca": "app/exemplos/briefing-vsl/brief-marketing-thesis-case002#1",
+   "descricao": "Briefing — Tese de marketing (VSL Fibromialgia, o especialista) (parte 1 de 2: Briefing — Tese de marketing (VSL Fibromialgia, o especialista))",
+   "tamanho": 19478
+  },
+  {
+   "peca": "app/exemplos/briefing-vsl/brief-marketing-thesis-case002#2",
+   "descricao": "Briefing — Tese de marketing (VSL Fibromialgia, o especialista) (parte 2 de 2: Anexo — fontes)",
+   "tamanho": 2428
+  },
+  {
+   "peca": "app/exemplos/escrita-vsl/background-e-discovery-case002",
+   "descricao": "02\\.",
+   "tamanho": 8684
+  },
+  {
+   "peca": "app/exemplos/escrita-vsl/product-build-up-case002",
+   "descricao": "05\\.",
+   "tamanho": 6251
+  },
+  {
+   "peca": "app/exemplos/escrita-marketing-thesis/tese-case002-aprovada#1",
+   "descricao": "04\\. (parte 1 de 2: 04.)",
+   "tamanho": 20316
+  },
+  {
+   "peca": "app/exemplos/escrita-marketing-thesis/tese-case002-aprovada#2",
+   "descricao": "04\\. (parte 2 de 2: 4.4.)",
+   "tamanho": 8262
+  },
+  {
+   "peca": "app/exemplos/escrita-marketing-thesis/tese-referencia-c#1",
+   "descricao": "> Exemplo de um caso; quando contradiz a ontologia, vale a ontologia (veja conceitos/024-big-offer e conceitos/027-sticky-name). (parte 1 de 3)",
+   "tamanho": 20628
+  },
+  {
+   "peca": "app/exemplos/escrita-marketing-thesis/tese-referencia-c#2",
+   "descricao": "> Exemplo de um caso; quando contradiz a ontologia, vale a ontologia (veja conceitos/024-big-offer e conceitos/027-sticky-name). (parte 2 de 3)",
+   "tamanho": 20676
+  },
+  {
+   "peca": "app/exemplos/escrita-marketing-thesis/tese-referencia-c#3",
+   "descricao": "> Exemplo de um caso; quando contradiz a ontologia, vale a ontologia (veja conceitos/024-big-offer e conceitos/027-sticky-name). (parte 3 de 3)",
+   "tamanho": 1394
+  },
+  {
+   "peca": "app/exemplos/nome-chiclete/mesa-mercado-primos-case002#1",
+   "descricao": "Nome chiclete: mesa do mercado (primos) (parte 1 de 3: Nome chiclete: mesa do mercado (primos))",
+   "tamanho": 20049
+  },
+  {
+   "peca": "app/exemplos/nome-chiclete/mesa-mercado-primos-case002#2",
+   "descricao": "Nome chiclete: mesa do mercado (primos) (parte 2 de 3: C) Funis de emagrecimento BR 35+/40+ (J, 3F, R))",
+   "tamanho": 16202
+  },
+  {
+   "peca": "app/exemplos/nome-chiclete/mesa-mercado-primos-case002#3",
+   "descricao": "Nome chiclete: mesa do mercado (primos) (parte 3 de 3: Tabela 2: produtos, protocolos, fases e pilares (não chiclete))",
+   "tamanho": 19283
+  },
+  {
+   "peca": "app/exemplos/nome-chiclete/nomes-aprovados-case002",
+   "descricao": "Nomes chiclete aprovados",
+   "tamanho": 1372
+  },
+  {
+   "peca": "app/exemplos/nome-chiclete/o-que-e-nome-chiclete",
+   "descricao": "> Exemplo de um caso; quando contradiz a ontologia, vale a ontologia (veja conceitos/024-big-offer e conceitos/027-sticky-name).",
+   "tamanho": 19600
+  },
+  {
+   "peca": "app/exemplos/big-offer-vsl/banco-de-dores-e-sonhos-case002",
+   "descricao": "Banco de dores e sonhos — releitura do Avatar Lens",
+   "tamanho": 6018
+  },
+  {
+   "peca": "app/exemplos/big-offer-vsl/banco-de-fascinations-case002",
+   "descricao": "Banco de fascinations — O produto",
+   "tamanho": 6730
+  },
+  {
+   "peca": "app/exemplos/big-offer-vsl/big-offer-case002",
+   "descricao": "06\\.",
+   "tamanho": 15277
+  },
+  {
+   "peca": "app/exemplos/big-offer-vsl/brief-big-offer-case002",
+   "descricao": "Estrutura da Big Offer — O produto",
+   "tamanho": 13263
+  },
+  {
+   "peca": "app/exemplos/close-vsl/banco-de-dores-e-sonhos-case002",
+   "descricao": "Banco de dores e sonhos — releitura do Avatar Lens",
+   "tamanho": 6018
+  },
+  {
+   "peca": "app/exemplos/close-vsl/brief-close-case002#1",
+   "descricao": "Briefing — Close (O produto) (parte 1 de 2: Briefing — Close (O produto))",
+   "tamanho": 18620
+  },
+  {
+   "peca": "app/exemplos/close-vsl/brief-close-case002#2",
+   "descricao": "Briefing — Close (O produto) (parte 2 de 2: 10.)",
+   "tamanho": 18717
+  },
+  {
+   "peca": "app/exemplos/close-vsl/close-case002#1",
+   "descricao": "07\\. (parte 1 de 2: 07.)",
+   "tamanho": 16399
+  },
+  {
+   "peca": "app/exemplos/close-vsl/close-case002#2",
+   "descricao": "07\\. (parte 2 de 2: 08.)",
+   "tamanho": 16239
+  },
+  {
+   "peca": "app/exemplos/lead-vsl/banco-de-dores-e-sonhos-case002",
+   "descricao": "Banco de dores e sonhos — releitura do Avatar Lens",
+   "tamanho": 6018
+  },
+  {
+   "peca": "app/exemplos/lead-vsl/dissecacoes/case-001-ad-antigo",
+   "descricao": "Anúncio da especialista da referência — \"novo formato do Instagram\"",
+   "tamanho": 7451
+  },
+  {
+   "peca": "app/exemplos/lead-vsl/dissecacoes/case-001-ad-novo",
+   "descricao": "Anúncio da especialista da referência — \"combinações de palavras\"",
+   "tamanho": 5879
+  },
+  {
+   "peca": "app/exemplos/lead-vsl/dissecacoes/case-001-lead-shopee",
+   "descricao": "Lead da especialista da referência (O produto da referência) — estrutura invisível",
+   "tamanho": 3845
+  },
+  {
+   "peca": "app/exemplos/lead-vsl/dissecacoes/case-002-01-referencia-intestino-preso",
+   "descricao": "Anúncio o especialista da referência — O produto da referência (intestino preso)",
+   "tamanho": 11297
+  },
+  {
+   "peca": "app/exemplos/lead-vsl/dissecacoes/case-002-02-referencia-a-memoria",
+   "descricao": "Anúncio o especialista da referência — O produto da referência (memória)",
+   "tamanho": 7257
+  },
+  {
+   "peca": "app/exemplos/lead-vsl/dissecacoes/case-002-03-referencia-f-lead",
+   "descricao": "Lead de uma empresa — estrutura invisível",
+   "tamanho": 4603
+  },
+  {
+   "peca": "app/exemplos/lead-vsl/lead-brazilian-mounjaro",
+   "descricao": "Lead do Brazilian Mounjaro (molde de fechamento)",
+   "tamanho": 5451
+  },
+  {
+   "peca": "app/exemplos/lead-vsl/leads-case001-anuncio-premiado",
+   "descricao": "Leads",
+   "tamanho": 17669
+  },
+  {
+   "peca": "app/exemplos/lead-vsl/leads-case002-especialista#1",
+   "descricao": "01\\. (parte 1 de 2: 01.)",
+   "tamanho": 15680
+  },
+  {
+   "peca": "app/exemplos/lead-vsl/leads-case002-especialista#2",
+   "descricao": "01\\. (parte 2 de 2: 1.4.)",
+   "tamanho": 11286
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#1",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 1 de 7: Avatar Lens — CASE-002 (fibromialgia, o especialista))",
+   "tamanho": 19821
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#2",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 2 de 7)",
+   "tamanho": 20782
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#3",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 3 de 7)",
+   "tamanho": 20243
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#4",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 4 de 7)",
+   "tamanho": 5375
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#5",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 5 de 7)",
+   "tamanho": 19134
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#6",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 6 de 7)",
+   "tamanho": 16526
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#7",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 7 de 7)",
+   "tamanho": 12041
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-padrao-case-001",
+   "descricao": "> Exemplo de um caso; quando contradiz a ontologia, vale a ontologia (veja conceitos/024-big-offer e conceitos/027-sticky-name).",
+   "tamanho": 7046
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/definicoes-avatar-lens",
+   "descricao": "Formato e definições do Avatar Lens (Derick)",
+   "tamanho": 4349
+  },
+  {
+   "peca": "app/exemplos/mecanismo/mecanismo-case002-cadeias#1",
+   "descricao": "Soluções caseiras e cadeias de mecanismo — fibromialgia (parte 1 de 2: Soluções caseiras e cadeias de mecanismo — fibromialgia)",
+   "tamanho": 20210
+  },
+  {
+   "peca": "app/exemplos/mecanismo/mecanismo-case002-cadeias#2",
+   "descricao": "Soluções caseiras e cadeias de mecanismo — fibromialgia (parte 2 de 2: Cadeias claras — neuroinflamação)",
+   "tamanho": 19193
+  },
+  {
+   "peca": "app/exemplos/mecanismo/passo-3-mecanismo-derick#1",
+   "descricao": "> Exemplo de um caso; quando contradiz a ontologia, vale a ontologia (veja conceitos/024-big-offer e conceitos/027-sticky-name). (parte 1 de 4)",
+   "tamanho": 20451
+  },
+  {
+   "peca": "app/exemplos/mecanismo/passo-3-mecanismo-derick#2",
+   "descricao": "> Exemplo de um caso; quando contradiz a ontologia, vale a ontologia (veja conceitos/024-big-offer e conceitos/027-sticky-name). (parte 2 de 4)",
+   "tamanho": 17586
+  },
+  {
+   "peca": "app/exemplos/mecanismo/passo-3-mecanismo-derick#3",
+   "descricao": "> Exemplo de um caso; quando contradiz a ontologia, vale a ontologia (veja conceitos/024-big-offer e conceitos/027-sticky-name). (parte 3 de 4)",
+   "tamanho": 20346
+  },
+  {
+   "peca": "app/exemplos/mecanismo/passo-3-mecanismo-derick#4",
+   "descricao": "> Exemplo de um caso; quando contradiz a ontologia, vale a ontologia (veja conceitos/024-big-offer e conceitos/027-sticky-name). (parte 4 de 4)",
+   "tamanho": 3092
+  },
+  {
+   "peca": "app/exemplos/conceito-correlacao/conceito-case002-linha#1",
+   "descricao": "A linha da Neuro Menopausa, ponto por ponto, e a nossa dentro dela (parte 1 de 2: A linha da Neuro Menopausa, ponto por ponto, e a nossa dentro dela)",
+   "tamanho": 20341
+  },
+  {
+   "peca": "app/exemplos/conceito-correlacao/conceito-case002-linha#2",
+   "descricao": "A linha da Neuro Menopausa, ponto por ponto, e a nossa dentro dela (parte 2 de 2: PONTO 11 — A virada de esperança)",
+   "tamanho": 14381
+  },
+  {
+   "peca": "app/exemplos/big-offer-vsl/moldes/big-offer-referencia-c",
+   "descricao": "Molde: a Big Offer da Referência C",
+   "tamanho": 11075
+  },
+  {
+   "peca": "app/exemplos/big-offer-vsl/moldes/big-offer-referencia-d",
+   "descricao": "Molde: a Big Offer da Referência D",
+   "tamanho": 7955
+  },
+  {
+   "peca": "app/exemplos/big-offer-vsl/moldes/big-offer-anuncio-premiado#1",
+   "descricao": "Molde: a Big Offer do Anúncio Premiado (parte 1 de 2: Molde: a Big Offer do Anúncio Premiado)",
+   "tamanho": 20711
+  },
+  {
+   "peca": "app/exemplos/big-offer-vsl/moldes/big-offer-anuncio-premiado#2",
+   "descricao": "Molde: a Big Offer do Anúncio Premiado (parte 2 de 2)",
+   "tamanho": 1313
+  },
+  {
+   "peca": "app/exemplos/close-vsl/moldes/close-referencia-a",
+   "descricao": "Molde: Close e Q&A da Referência A",
+   "tamanho": 6130
+  },
+  {
+   "peca": "app/exemplos/close-vsl/moldes/empilhamento-referencia-d",
+   "descricao": "Molde: o empilhamento express da Referência D",
+   "tamanho": 1307
+  },
+  {
+   "peca": "app/exemplos/close-vsl/moldes/garantia-tripla",
+   "descricao": "Molde: a garantia tripla (VSL de diabetes)",
+   "tamanho": 2925
+  },
+  {
+   "peca": "app/exemplos/close-vsl/moldes/duas-escolhas",
+   "descricao": "Molde: as 2 escolhas (VSL de diabetes)",
+   "tamanho": 3550
+  },
+  {
+   "peca": "app/exemplos/close-vsl/moldes/retirada-de-bonus-e-downsell-anuncio-premiado",
+   "descricao": "Molde: a retirada de bônus no Q&A e o downsell (Anúncio Premiado)",
+   "tamanho": 11639
+  }
+ ]
+}

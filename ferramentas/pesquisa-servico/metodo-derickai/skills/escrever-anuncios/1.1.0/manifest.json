@@ -1,0 +1,130 @@
+{
+  "id": "escrever-anuncios",
+  "name": "escrever-anuncios",
+  "version": "1.1.0",
+  "mode": "vsl",
+  "state": "candidate",
+  "description": "Escreve LOTES de anúncios de vídeo para funis de VSL combinando elementos reais dos anúncios do nicho — disseca os anúncios pagos (a partir dos links da biblioteca de anúncios), extrai as variáveis fixas (100% das operações) e de controle (≥60% das operações), cruza com o orgânico do Instagram e compõe 50% do lote só com recombinação do pago + 50% com UMA variável do orgânico por peça. Cada anúncio é uma combinação diferente. Use SEMPRE que o usuário pedir para escrever anúncios, ads, criativos ou um lote/batch de anúncios para uma VSL. Não use para dissecar anúncios isolados (skill extrair-informacoes-anuncios) nem para orgânico puro.",
+  "output_schema": "schemas/saida.schema.json",
+  "resources": [
+    {
+      "path": "referencias/metodo-de-escrita.md",
+      "required": false,
+      "sha256": "6159afc2f2d639c76a215b5e9be400e458ce508e1075e5e9ab02983ae64fecbf",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/metodo-analise-anuncios.md",
+      "required": false,
+      "sha256": "ea9f4b51204f954dfd8101f63bc3b819f743a05a6b7d97b5433680b91a800f0a",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/analise-de-anuncios.md",
+      "required": false,
+      "sha256": "470fffb9092a899534a94603558f3b07509ea8fcbbb9ce49751464a1c63e46d2",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/conteudo-organico.md",
+      "required": false,
+      "sha256": "8b51e6fed60b163653017f029652c42181e866af25a7895a689ce267b11a132d",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/spy-funis.md",
+      "required": false,
+      "sha256": "5b791750fe67e3c273e509b263c43ba71b15610bf4ab9db99d411240d911e021",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/nome-chiclete.md",
+      "required": false,
+      "sha256": "e11401d4c3ac7e12dcf451d7618c2f49c799ed1f206ebb1848619f76994ffdd7",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/processo-ganchos.md",
+      "required": false,
+      "sha256": "e742b64607939818d11ecd42dc72da71b4eadc31e4c8c59004030bf2f788191c",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/formulas.md",
+      "required": false,
+      "sha256": "a6e9a490009169cd6b42cf9c499ca253853e929e41950d52f5a0b93c8f86f4df",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/ganchos-biblioteca.md",
+      "required": false,
+      "sha256": "facc346c0ac91a9a942d42a06a9fe23ee2d673d8d4970cf3038e8737019c63f5",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "referencias/operacoes/repertorio.md",
+      "required": false,
+      "sha256": "0862d42eb9afb724acb342019a7f6591505842fc41b3dfe19aef95cfd53763d7",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "ALINHAMENTO.md",
+      "required": false,
+      "sha256": "57210441dcf657f5fda80d43a728958bc620dc45c5a37c49006960d6654264bd",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "ADAPTACAO-LOCAL.md",
+      "required": false,
+      "sha256": "32b5cbdc5320a00816f5df707c41e81c09690782106c7312c5a964e20bed8b05",
+      "on_unavailable": "skip"
+    },
+    {
+      "path": "schemas/saida.schema.json",
+      "required": true,
+      "sha256": "b38949c3a8702a971b97e799275e8a0b9ed0347ef67e961fd36a3648b690174f"
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "carregar_skill_v2",
+      "consultar_repertorio",
+      "ler_do_repertorio",
+      "ler_secao_repertorio",
+      "salvar_artefato",
+      "salvar_resultado_estruturado",
+      "atualizar_tarefa",
+      "medir_escrita",
+      "vocabulario_do_nicho",
+      "consultar_metodo"
+    ],
+    "optional": [
+      "coletar_anuncios_lote",
+      "coletar_anuncios_meta",
+      "buscar_anuncios_meta",
+      "inspecionar_funil",
+      "baixar_video",
+      "consultar_hospedagem_video",
+      "transcrever_video",
+      "anexar_funil",
+      "indexar_anuncios",
+      "analisar_anuncio_repertorio",
+      "iniciar_analise_audiovisual",
+      "consultar_analise_audiovisual",
+      "preparar_vsl",
+      "ler_resultado_ferramenta"
+    ]
+  },
+  "origin": {
+    "source_skill": "escrever-anuncios 1.0.0 dos membros",
+    "adaptation": "caminhos, contrato de ferramentas e persistência local",
+    "base_package": "skills/pessoal-15934ffe/escrever-anuncios (1.0.0)",
+    "alignment": "ALINHAMENTO.md: ajustes à ontologia atual do método (1.1.0)",
+    "fusion": "processo da skill escrever-anuncios-combinando e da dissecar-anuncios-meta, com as ferramentas do app (fusão B5)"
+  },
+  "metodo": [
+    "conceitos/026-big-idea"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RevisaoVSL",
+  "type": "object",
+  "required": ["alvo", "versao", "status", "blockers", "majors", "minors"],
+  "properties": {
+    "alvo": {"type": "string"},
+    "versao": {"type": "string"},
+    "status": {"enum": ["aprovado", "ajustes_necessarios", "parcial"]},
+    "blockers": {"type": "array", "items": {"$ref": "#/$defs/finding"}},
+    "majors": {"type": "array", "items": {"$ref": "#/$defs/finding"}},
+    "minors": {"type": "array", "items": {"$ref": "#/$defs/finding"}},
+    "aderencia": {"type": "object"},
+    "continuidade": {"type": "object"},
+    "consistencia": {"type": "object"},
+    "loops": {"type": "object"},
+    "oralidade": {"type": "object"},
+    "modelagem": {"type": ["object", "null"]}
+  },
+  "$defs": {
+    "finding": {
+      "type": "object",
+      "required": ["titulo", "problema", "orientacao"],
+      "properties": {
+        "titulo": {"type": "string"},
+        "trecho": {"type": ["string", "null"]},
+        "regra": {"type": ["string", "null"]},
+        "problema": {"type": "string"},
+        "orientacao": {"type": "string"}
+      }
+    }
+  }
+}

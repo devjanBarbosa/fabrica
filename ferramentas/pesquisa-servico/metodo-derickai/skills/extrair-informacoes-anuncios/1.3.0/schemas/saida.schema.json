@@ -1,0 +1,1124 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "estado": {
+      "enum": [
+        "completa_no_escopo",
+        "parcial",
+        "aguardando_insumo",
+        "aguardando_autorizacao",
+        "bloqueada_capacidade",
+        "revisao_proposta",
+        "encaminhada"
+      ]
+    },
+    "escopo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fontes": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "chave_local": {
+                "type": "string",
+                "minLength": 1
+              },
+              "registro_ref": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "registro_id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "revisao": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "localizador": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      }
+                    },
+                    "required": [
+                      "registro_id",
+                      "revisao"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "origem_fornecida": {
+                "type": "string",
+                "minLength": 1
+              },
+              "arquivo_no_pacote": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "sha256_texto_normalizado": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256_original": {
+                "type": "string",
+                "minLength": 1
+              },
+              "texto_normalizado": {
+                "type": "string",
+                "minLength": 1
+              },
+              "normalizacao": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadados_recebidos": {
+                "type": "object",
+                "properties": {
+                  "duracao_segundos": {
+                    "type": "number"
+                  },
+                  "confianca_asr_informada": {
+                    "type": "number"
+                  },
+                  "marcador_repeticao": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "inicio_informado": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "duracao_segundos",
+                  "confianca_asr_informada",
+                  "marcador_repeticao",
+                  "inicio_informado"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "chave_local",
+              "registro_ref",
+              "origem_fornecida",
+              "arquivo_no_pacote",
+              "sha256_texto_normalizado",
+              "sha256_original",
+              "texto_normalizado",
+              "normalizacao",
+              "metadados_recebidos"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "chave_local": {
+                "type": "string",
+                "minLength": 1
+              },
+              "registro_ref": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "registro_id": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "revisao": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "localizador": {
+                        "anyOf": [
+                          {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ]
+                      }
+                    },
+                    "required": [
+                      "registro_id",
+                      "revisao"
+                    ],
+                    "additionalProperties": false
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "origem_fornecida": {
+                "type": "string",
+                "minLength": 1
+              },
+              "localizador": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "cobertura": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "chave_local",
+              "registro_ref",
+              "origem_fornecida",
+              "cobertura"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    },
+    "fichas": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "chave_local": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fonte_chave": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reuso_copy_de": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "estado": {
+                "enum": [
+                  "completa_no_escopo",
+                  "parcial"
+                ]
+              },
+              "formato": {
+                "type": "object",
+                "properties": {
+                  "categoria": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "ramificacao": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "execucao": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "gancho_visual": {
+                    "type": "object",
+                    "properties": {
+                      "descricao_literal": {
+                        "$ref": "#/$defs/campo_extraido"
+                      },
+                      "caracteristica_formato": {
+                        "$ref": "#/$defs/campo_extraido"
+                      },
+                      "scroll_stopper": {
+                        "$ref": "#/$defs/campo_extraido"
+                      },
+                      "relacao_fala_texto": {
+                        "$ref": "#/$defs/campo_extraido"
+                      }
+                    },
+                    "required": [
+                      "descricao_literal",
+                      "caracteristica_formato",
+                      "scroll_stopper",
+                      "relacao_fala_texto"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "mudanca_gancho_corpo": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ],
+                    "description": "true/false somente quando determinado; null quando desconhecido. Hipóteses por bloco não equivalem a mudança visual observada."
+                  },
+                  "por_bloco": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "bloco": {
+                          "enum": [
+                            "gancho",
+                            "corpo"
+                          ]
+                        },
+                        "categoria": {
+                          "$ref": "#/$defs/campo_extraido"
+                        },
+                        "ramificacao": {
+                          "$ref": "#/$defs/campo_extraido"
+                        }
+                      },
+                      "required": [
+                        "bloco",
+                        "categoria",
+                        "ramificacao"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "categoria",
+                  "ramificacao",
+                  "execucao",
+                  "gancho_visual",
+                  "mudanca_gancho_corpo",
+                  "por_bloco"
+                ],
+                "additionalProperties": false
+              },
+              "avatar_comunicado": {
+                "$ref": "#/$defs/campo_extraido"
+              },
+              "participantes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "descricao": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "participacao": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "base": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "limite": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "descricao",
+                    "participacao",
+                    "base",
+                    "limite"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "comunicacao": {
+                "type": "object",
+                "properties": {
+                  "topico_principal_gancho": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "beneficio_principal_gancho": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "ponto_de_dor": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "outros_beneficios": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "conceito_anuncio": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "motivo_para_acompanhar": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "angulo": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "emocao_dominante": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "promessa_conteudo": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "termos_tecnicos": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "nomes_produtos_solucoes": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "nomes_chiclete_mp": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "nomes_chiclete_ms": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "loops": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "relacoes_explicitas": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "registro_linguagem": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "emocoes_secundarias": {
+                    "$ref": "#/$defs/campo_extraido"
+                  },
+                  "beneficio_expressao": {
+                    "enum": [
+                      "explicito",
+                      "implicito",
+                      "explicito_e_implicito",
+                      "nao_identificavel",
+                      "nao_solicitado"
+                    ]
+                  }
+                },
+                "required": [
+                  "topico_principal_gancho",
+                  "beneficio_principal_gancho",
+                  "ponto_de_dor",
+                  "outros_beneficios",
+                  "conceito_anuncio",
+                  "motivo_para_acompanhar",
+                  "angulo",
+                  "emocao_dominante",
+                  "promessa_conteudo",
+                  "termos_tecnicos",
+                  "nomes_produtos_solucoes",
+                  "nomes_chiclete_mp",
+                  "nomes_chiclete_ms",
+                  "loops",
+                  "relacoes_explicitas",
+                  "registro_linguagem",
+                  "emocoes_secundarias",
+                  "beneficio_expressao"
+                ],
+                "additionalProperties": false
+              },
+              "blocos": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/bloco"
+                }
+              },
+              "construcoes_internas": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "chave_local": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "bloco": {
+                      "enum": [
+                        "gancho",
+                        "corpo",
+                        "CTA"
+                      ]
+                    },
+                    "familia_estrutural": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "microesqueleto": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "verbatim": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "localizador": {
+                      "$ref": "#/$defs/localizador"
+                    },
+                    "condicoes_de_reuso": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "dependencias_visuais": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  },
+                  "required": [
+                    "chave_local",
+                    "bloco",
+                    "familia_estrutural",
+                    "microesqueleto",
+                    "verbatim",
+                    "localizador",
+                    "condicoes_de_reuso",
+                    "dependencias_visuais"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "argumentos_CTA": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "funcao": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "argumento_concreto": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "funcao",
+                    "argumento_concreto"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "roteiro": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "bloco": {
+                      "enum": [
+                        "gancho",
+                        "corpo",
+                        "CTA"
+                      ]
+                    },
+                    "localizador": {
+                      "$ref": "#/$defs/localizador"
+                    },
+                    "fala_original": {
+                      "type": "string"
+                    },
+                    "cena": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "texto_na_tela": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "base_visual": {
+                      "enum": [
+                        "nao_disponivel",
+                        "inferido",
+                        "fornecido",
+                        "observado"
+                      ]
+                    },
+                    "observacao": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "bloco",
+                    "localizador",
+                    "fala_original",
+                    "cena",
+                    "texto_na_tela",
+                    "base_visual",
+                    "observacao"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "vinculos_origem": {
+                "type": "object",
+                "properties": {
+                  "url_vsl_completa": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "paginas_origem": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "arquivo_video_ref": {
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "registro_id": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "revisao": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "localizador": {
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              {
+                                "type": "null"
+                              }
+                            ]
+                          }
+                        },
+                        "required": [
+                          "registro_id",
+                          "revisao"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "limite": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "url_vsl_completa",
+                  "paginas_origem",
+                  "arquivo_video_ref",
+                  "limite"
+                ],
+                "additionalProperties": false
+              },
+              "limites": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "relacoes": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "tipo_ficha": {
+                "const": "integral"
+              },
+              "modalidade": {
+                "$ref": "#/$defs/modalidade"
+              },
+              "blocos_ausentes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "nome": {
+                      "enum": [
+                        "gancho",
+                        "corpo",
+                        "CTA"
+                      ]
+                    },
+                    "motivo": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "nome",
+                    "motivo"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "condicoes_de_reuso": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "chave_local",
+              "fonte_chave",
+              "reuso_copy_de",
+              "estado",
+              "formato",
+              "avatar_comunicado",
+              "participantes",
+              "comunicacao",
+              "blocos",
+              "construcoes_internas",
+              "argumentos_CTA",
+              "roteiro",
+              "vinculos_origem",
+              "limites",
+              "relacoes",
+              "condicoes_de_reuso",
+              "tipo_ficha",
+              "modalidade",
+              "blocos_ausentes"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "chave_local": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fonte_chave": {
+                "type": "string",
+                "minLength": 1
+              },
+              "secoes_solicitadas": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "blocos": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/bloco"
+                }
+              },
+              "construcoes_internas": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "chave_local": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "bloco": {
+                      "enum": [
+                        "gancho",
+                        "corpo",
+                        "CTA"
+                      ]
+                    },
+                    "familia_estrutural": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "microesqueleto": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "verbatim": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "localizador": {
+                      "$ref": "#/$defs/localizador"
+                    },
+                    "condicoes_de_reuso": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "dependencias_visuais": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  },
+                  "required": [
+                    "chave_local",
+                    "bloco",
+                    "familia_estrutural",
+                    "microesqueleto",
+                    "verbatim",
+                    "localizador",
+                    "condicoes_de_reuso",
+                    "dependencias_visuais"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "observacoes": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "tipo_ficha": {
+                "const": "recorte"
+              },
+              "modalidade": {
+                "$ref": "#/$defs/modalidade"
+              }
+            },
+            "required": [
+              "chave_local",
+              "fonte_chave",
+              "secoes_solicitadas",
+              "observacoes",
+              "tipo_ficha",
+              "modalidade"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "chave_local": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fonte_chave": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reuso_copy_de": {
+                "type": "string",
+                "minLength": 1
+              },
+              "estado": {
+                "enum": [
+                  "referencia_a_copy_identica"
+                ]
+              },
+              "limites": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "relacoes": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "tipo_ficha": {
+                "const": "reuso"
+              },
+              "modalidade": {
+                "$ref": "#/$defs/modalidade"
+              }
+            },
+            "required": [
+              "chave_local",
+              "fonte_chave",
+              "reuso_copy_de",
+              "estado",
+              "limites",
+              "relacoes",
+              "tipo_ficha",
+              "modalidade"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      }
+    },
+    "cobertura": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "pendencias": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "perguntas": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "alteracoes_propostas": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "tipo_entrega": {
+      "enum": [
+        "integral",
+        "recorte",
+        "reuso"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "estado",
+    "escopo",
+    "fontes",
+    "fichas",
+    "cobertura",
+    "pendencias",
+    "perguntas",
+    "alteracoes_propostas",
+    "tipo_entrega"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "campo_extraido": {
+      "type": "object",
+      "properties": {
+        "estado": {
+          "type": "string",
+          "enum": [
+            "identificado",
+            "hipotese",
+            "nao_identificavel_na_cobertura",
+            "nao_solicitado",
+            "nao_aplicavel"
+          ]
+        },
+        "descricao": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "base": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/localizador"
+          }
+        }
+      },
+      "required": [
+        "estado",
+        "descricao",
+        "base"
+      ],
+      "additionalProperties": false
+    },
+    "localizador": {
+      "type": "object",
+      "properties": {
+        "fonte_chave": {
+          "type": "string",
+          "minLength": 1
+        },
+        "inicio_caractere": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fim_caractere_exclusivo": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "descricao": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "fonte_chave",
+        "inicio_caractere",
+        "fim_caractere_exclusivo"
+      ],
+      "additionalProperties": false
+    },
+    "bloco": {
+      "type": "object",
+      "properties": {
+        "nome": {
+          "enum": [
+            "gancho",
+            "corpo",
+            "CTA"
+          ]
+        },
+        "verbatim": {
+          "type": "string",
+          "minLength": 1
+        },
+        "localizador": {
+          "$ref": "#/$defs/localizador"
+        },
+        "familia_estrutural": {
+          "type": "string",
+          "minLength": 1
+        },
+        "microesqueleto": {
+          "type": "string",
+          "minLength": 1
+        },
+        "criterio": {
+          "type": "string",
+          "minLength": 1
+        },
+        "microesqueleto_segmentos": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "verbatim": {
+                "type": "string",
+                "minLength": 1
+              },
+              "microesqueleto": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "verbatim",
+              "microesqueleto"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "nome",
+        "verbatim",
+        "localizador",
+        "familia_estrutural",
+        "microesqueleto",
+        "criterio",
+        "microesqueleto_segmentos"
+      ],
+      "additionalProperties": false
+    },
+    "modalidade": {
+      "type": "object",
+      "properties": {
+        "origem": {
+          "enum": [
+            "avulso",
+            "mineracao_propria"
+          ]
+        },
+        "indexar_repertorio": {
+          "type": "boolean"
+        },
+        "visual": {
+          "enum": [
+            "disponivel_integral",
+            "disponivel_parcial",
+            "nao_solicitado",
+            "indisponivel"
+          ]
+        },
+        "fonte_visual": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "origem",
+        "indexar_repertorio",
+        "visual",
+        "fonte_visual"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

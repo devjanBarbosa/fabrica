@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NomeChicleteVSL",
+  "type": "object",
+  "required": [
+    "mecanismos",
+    "candidatos",
+    "status"
+  ],
+  "properties": {
+    "status": {
+      "type": "string"
+    },
+    "mecanismos": {
+      "type": "object"
+    },
+    "candidatos": {
+      "type": "object",
+      "properties": {
+        "mp": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/candidato"
+          }
+        },
+        "ms": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/candidato"
+          }
+        },
+        "oportunidade": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/candidato"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "ancora_recomendada": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "nome",
+        "mecanismo"
+      ],
+      "properties": {
+        "nome": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mecanismo": {
+          "enum": [
+            "mp",
+            "ms",
+            "oportunidade"
+          ]
+        }
+      }
+    },
+    "aprovados": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "mp": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ms": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "oportunidade": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ancora_principal": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "candidato": {
+      "type": "object",
+      "required": [
+        "nome",
+        "referente"
+      ],
+      "properties": {
+        "nome": {
+          "type": "string",
+          "minLength": 1
+        },
+        "referente": {
+          "type": "string",
+          "minLength": 1
+        },
+        "associacao": {
+          "type": "string"
+        },
+        "escopo": {
+          "enum": [
+            "inteiro",
+            "parte"
+          ]
+        },
+        "nucleo": {
+          "type": "string"
+        },
+        "tipo_nucleo": {
+          "type": "string",
+          "description": "elemento popular, solução dominante, grupo ou pessoa específica, vilão, ou tipo novo (candidato)"
+        },
+        "modificador": {
+          "type": "string"
+        },
+        "tipo_modificador": {
+          "type": "string",
+          "description": "formato da informação, associação à pergunta paradoxal, intensificador de benefício, quebra de objeção, intensificador visual do problema, qualificador de período/nacionalidade/local, ou tipo novo (candidato)"
+        },
+        "vetos": {
+          "type": "object",
+          "description": "resultado de cada veto (V1 a V6), sim/não, para o nome sozinho",
+          "additionalProperties": {
+            "type": [
+              "boolean",
+              "string"
+            ]
+          }
+        },
+        "palavra_para_usuario_julgar": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "legado: desde a 1.3.0 o nome com palavra que o público pode não conhecer cai no V4; deixe null"
+        },
+        "saturado": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "saturado_periodo": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

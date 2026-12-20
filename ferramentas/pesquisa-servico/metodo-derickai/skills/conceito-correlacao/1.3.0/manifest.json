@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "conceito-correlacao",
+  "name": "conceito-correlacao",
+  "version": "1.3.0",
+  "mode": "vsl",
+  "state": "candidate",
+  "description": "Use depois de o mecanismo, a tese e a história estarem aprovados, quando o usuário quiser a Big Idea da VSL (elemento-chave + ângulo = posicionamento), comparar direções ou refazer uma Big Idea fraca. Não use para mecanismos, nome chiclete, briefing, escrita ou o conceito de um anúncio.",
+  "procedure": {
+    "path": "SKILL.md",
+    "sha256": "0086ed7e6f0fe6b1586c8bb1f14368e983455eb3b05aaac3b4c8267604bbb00c"
+  },
+  "output_schema": "schemas/saida.schema.json",
+  "resources": [
+    {
+      "path": "referencias/metodo-completo.md",
+      "required": true,
+      "sha256": "430d756ab597f2b3de0ca83749f917277288ebca4459f0f3e9ed2166bbc51adb"
+    },
+    {
+      "path": "schemas/saida.schema.json",
+      "required": false,
+      "sha256": "e9c54a3f69ee2f2ca52456e43b5d4b868f02bff541570cbd0cae68f42d415d02"
+    },
+    {
+      "path": "exemplos/exemplo-comentado.md",
+      "required": false,
+      "sha256": "214a435db16c73e3ddfd249981f60fb07c833434d7a695cb390a298353d4420f"
+    },
+    {
+      "path": "integracao/dependencias.md",
+      "required": false,
+      "sha256": "3ff78424b0ae67609416dbf27bb0258694af07e7c9d14bf39a5865ac40db1e45"
+    },
+    {
+      "path": "ALINHAMENTO.md",
+      "required": false,
+      "sha256": "78f954a77caa241f27d5e43fe2bdbb87268ec72fddc2e36f40a9e77af10102af"
+    }
+  ],
+  "templates": [
+    {
+      "path": "templates/entrega.md",
+      "sha256": "a2111fa502fb76b415bf2cfec3f63e2325676d462ce5c2d865a723644c0c0dd5"
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "buscar_web",
+      "consultar_google_trends",
+      "listar_tendencias_google",
+      "consultar_repertorio",
+      "ler_do_repertorio",
+      "salvar_artefato",
+      "salvar_resultado_estruturado",
+      "atualizar_tarefa"
+    ],
+    "optional": [
+      {
+        "id": "consultar_metodo",
+        "on_unavailable": "block",
+        "reason": "As peças do método (conceitos e o modelo da seção 1.1) são leitura obrigatória antes de concluir; o app registra a ferramenta quando o recurso skills_alinhadas está ligado."
+      }
+    ]
+  },
+  "metodo": [
+    "conceitos/026-big-idea",
+    "conceitos/032-problem-mechanism",
+    "conceitos/033-opportunity-mechanism",
+    "conceitos/035-solution-mechanism",
+    "conceitos/021-discovery-story",
+    "conceitos/002-proof",
+    "conceitos/017-lead",
+    "modelos/01.1-big-idea"
+  ],
+  "metodo_quando_aplicavel": [
+    "conceitos/022-marketing-thesis"
+  ],
+  "origin": {
+    "source_skill": "skills/pessoal-58deff70/DerickAI-Skills06-11-v1.1.0/07-conceito-correlacao/SKILL.md",
+    "source_version": "1.1.0",
+    "source_sha256": "3087f3faa1f9ba2cbd0816c4de1cd9a37e52b046f52e3015344bc307cd3468dc",
+    "adaptation": "Big Idea pela ontologia (026), depois de tese e história, por um caminho curto (ALINHAMENTO.md); objetivo, teste de remoção, portões e ferramentas da 1.1.0 mantidos",
+    "arquivos_alterados": [
+      "SKILL.md",
+      "referencias/metodo-completo.md",
+      "templates/entrega.md",
+      "schemas/saida.schema.json",
+      "exemplos/exemplo-comentado.md",
+      "integracao/dependencias.md"
+    ],
+    "arquivos_novos": [
+      "ALINHAMENTO.md",
+      "manifest.json"
+    ]
+  }
+}

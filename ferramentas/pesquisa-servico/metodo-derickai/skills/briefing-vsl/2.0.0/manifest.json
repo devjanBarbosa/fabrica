@@ -1,0 +1,192 @@
+{
+  "id": "briefing-vsl",
+  "name": "briefing-vsl",
+  "version": "2.0.0",
+  "state": "candidate",
+  "mode": "vsl",
+  "description": "Use quando a estratégia central da campanha já estiver definida e o usuário quiser montar os briefings de Marketing Thesis, Storyline, Product Build-up, Big Offer, Close, Lead, Ads, Micro-lead ou consolidá-los. Não use para escrever copy; a skill decide o que dizer, em que ordem e com quais elementos e referências, e entrega isso na ficha-briefing, que a escrita-vsl lê para transformar em linguagem.",
+  "resources": [
+    {
+      "path": "referencias/alinhamento-mecanismo.md",
+      "required": false,
+      "sha256": "efd8db94b0519e2d46a73be0a3ab052a36f96aaa6c585b2c7cc7baa70af0a1b1",
+      "when": "Na operação Tese: como traduzir a decisão de mecanismo para a 3.1."
+    },
+    {
+      "path": "referencias/calibracao-canonica.md",
+      "required": false,
+      "sha256": "e51199b93fee80af8999469dba6787c5d71b29983835cb83ceffa48bd855d904",
+      "when": "Dúvida sobre concretude, cadeia causal, escrita acusatória, função dos blocos ou compliance."
+    },
+    {
+      "path": "referencias/metodo-completo.md",
+      "required": false,
+      "sha256": "c418a83ba4cc02e676e82da93727f12f8945a8320983df2d4f97df193043de93",
+      "when": "O método por bloco, em resumo."
+    },
+    {
+      "path": "referencias/fascinations.md",
+      "required": false,
+      "sha256": "8c3beaec225a3a4e1c2e8e383228ac700252ac4651cd15f7373f3dafbef7b340",
+      "when": "Quando o bloco tiver Fascinations ou bullets (Lead, Big Offer de infoproduto, bônus do Close)."
+    },
+    {
+      "path": "exemplos/exemplo-comentado.md",
+      "required": false,
+      "sha256": "36518575b869ec0ce0ec2483d05057c1e1d46a1f342f32febba1890dbd3f88cf",
+      "when": "Dúvida entre briefing e escrita ou continuação depois de uma falha."
+    },
+    {
+      "path": "integracao/dependencias.md",
+      "required": false,
+      "sha256": "027642d35fd73ba6b81707d00c74a6865c7d136e0f753c6312df0b81ca771e24",
+      "when": "Ferramentas e repertório."
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "consultar_repertorio",
+      "ler_do_repertorio",
+      "ler_secao_repertorio",
+      "buscar_web",
+      "consultar_metodo",
+      "carregar_skill_v2",
+      "salvar_artefato",
+      "atualizar_tarefa"
+    ]
+  },
+  "metodo": [
+    "app/briefing/ficha-briefing",
+    "app/briefing/diretriz-de-escrita"
+  ],
+  "metodo_por_operacao": {
+    "tese": [
+      "app/briefing/secao-03",
+      "modelos/03.1-mecanismo",
+      "modelos/conclusao-inevitavel",
+      "modelos/03.3-tese-de-marketing"
+    ],
+    "storyline": [
+      "app/briefing/secao-02",
+      "modelos/02.1-storyline"
+    ],
+    "product-snapshot": [
+      "app/briefing/secao-04",
+      "modelos/04.2-big-offer"
+    ],
+    "pbu": [
+      "app/briefing/secao-04"
+    ],
+    "big-offer": [
+      "app/briefing/secao-04",
+      "app/escrita/big-offer",
+      "app/contexto/banco-de-dores-e-sonhos",
+      "modelos/04.2-big-offer"
+    ],
+    "close": [
+      "app/briefing/secao-05",
+      "app/escrita/close",
+      "app/contexto/banco-de-dores-e-sonhos",
+      "modelos/05.1-close",
+      "modelos/05.2-qa"
+    ],
+    "lead": [
+      "app/briefing/secao-01",
+      "app/contexto/banco-de-dores-e-sonhos",
+      "modelos/01.1-big-idea"
+    ],
+    "anuncios": [
+      "app/briefing/secao-01"
+    ],
+    "microlead": [
+      "app/briefing/secao-01"
+    ],
+    "consolidado": [
+      "app/briefing/secao-06-07",
+      "modelos/06-pontos-em-aberto",
+      "modelos/07-linhagem"
+    ]
+  },
+  "metodo_quando_aplicavel": {
+    "tese": [
+      "app/contexto/regras-derick~2",
+      "app/briefing/pacote-da-tese",
+      "app/briefing/exemplo-tese",
+      "app/exemplos/briefing-vsl/brief-marketing-thesis-case002",
+      "conceitos/022-marketing-thesis",
+      "conceitos/032-problem-mechanism",
+      "conceitos/033-opportunity-mechanism",
+      "conceitos/034-function-mechanism",
+      "conceitos/035-solution-mechanism",
+      "conceitos/002-primary-desire",
+      "conceitos/029-argument",
+      "conceitos/001-claim",
+      "conceitos/002-proof",
+      "conceitos/030-proof-type",
+      "conceitos/031-contact-point"
+    ],
+    "storyline": [
+      "app/contexto/regras-derick~3",
+      "app/exemplos/escrita-vsl/background-e-discovery-case002",
+      "conceitos/058-story",
+      "conceitos/019-background-story",
+      "conceitos/020-emotional-story",
+      "conceitos/021-discovery-story",
+      "conceitos/065-character"
+    ],
+    "pbu": [
+      "conceitos/023-product-build-up",
+      "conceitos/041-product",
+      "conceitos/042-product-format",
+      "conceitos/043-product-component"
+    ],
+    "big-offer": [
+      "app/contexto/regras-derick~2",
+      "app/exemplos/briefing-vsl/brief-big-offer-case002",
+      "conceitos/024-big-offer",
+      "conceitos/044-unique-selling-proposition",
+      "conceitos/045-big-promise",
+      "conceitos/046-offer-perception",
+      "conceitos/047-price",
+      "conceitos/049-offer-criterion",
+      "conceitos/057-qualifier",
+      "conceitos/067-purchase-option"
+    ],
+    "close": [
+      "app/contexto/regras-derick~2",
+      "app/contexto/regras-derick~3",
+      "app/exemplos/briefing-vsl/brief-close-case002",
+      "conceitos/025-close",
+      "conceitos/050-surprise-gift",
+      "conceitos/051-scarcity",
+      "conceitos/052-urgency",
+      "conceitos/056-qa"
+    ],
+    "lead": [
+      "app/contexto/regras-derick~3",
+      "app/exemplos/lead-vsl/leads-case002-especialista",
+      "app/exemplos/lead-vsl/lead-brazilian-mounjaro",
+      "conceitos/026-big-idea",
+      "conceitos/017-lead",
+      "conceitos/018-microlead",
+      "conceitos/027-sticky-name",
+      "conceitos/064-statement"
+    ],
+    "anuncios": [
+      "conceitos/026-big-idea",
+      "conceitos/017-lead",
+      "conceitos/027-sticky-name",
+      "conceitos/064-statement"
+    ],
+    "microlead": [
+      "conceitos/018-microlead",
+      "conceitos/026-big-idea"
+    ]
+  },
+  "origin": {
+    "base": "client/skills/briefing-vsl/1.2.0 (a versão dos membros), com o que a 1.2.1 faz melhor sem contrariar a ontologia",
+    "adaptation": "a entrega passa a ser a ficha-briefing (as seções e os rótulos da ficha da VSL, cada decisão com a fonte, diretriz de escrita por seção); o método vem do servidor por pedaço (consultar_metodo), só o do passo; as correções da 1.2.1 e as checagens do caso de referência adaptadas ao membro; alinhamento à ontologia; ver ALINHAMENTO.md"
+  }
+}

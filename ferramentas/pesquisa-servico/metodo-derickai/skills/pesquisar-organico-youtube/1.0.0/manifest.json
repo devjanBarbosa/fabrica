@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "pesquisar-organico-youtube",
+  "name": "pesquisar-organico-youtube",
+  "version": "1.0.0",
+  "state": "draft",
+  "mode": "vsl",
+  "role": "researcher",
+  "description": "Skill04 — pesquisa comentários do YouTube, vinte keywords, seis vídeos únicos por termo, dez comentários úteis por vídeo, fontes e repetições.",
+  "procedure": {
+    "path": "SKILL.md",
+    "sha256": "28a2449c4936ffcc9aba91289f206e66e92a5606ccc660a3c0cdd2b746ab0a16"
+  },
+  "capabilities": {
+    "required": [
+      "pesquisar_organico_youtube",
+      "coletar_comentarios_organicos",
+      "selecionar_videos_organicos",
+      "selecionar_comentarios_organicos",
+      "salvar_artefato",
+      "salvar_resultado_estruturado"
+    ]
+  },
+  "output_schema": {
+    "type": "object",
+    "required": [
+      "estado",
+      "pais",
+      "keywords",
+      "videos",
+      "comentarios",
+      "grupos",
+      "lacunas"
+    ],
+    "properties": {
+      "estado": {
+        "enum": [
+          "concluido",
+          "parcial"
+        ]
+      },
+      "pais": {
+        "type": "string"
+      },
+      "keywords": {
+        "type": "array",
+        "minItems": 20,
+        "maxItems": 20,
+        "uniqueItems": true,
+        "items": {
+          "type": "string"
+        }
+      },
+      "videos": {
+        "type": "array",
+        "maxItems": 120,
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "url",
+            "views",
+            "motivo",
+            "keywords"
+          ]
+        }
+      },
+      "comentarios": {
+        "type": "array",
+        "maxItems": 1200,
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "video_id",
+            "text",
+            "fonte"
+          ]
+        }
+      },
+      "grupos": {
+        "type": "array"
+      },
+      "lacunas": {
+        "type": "array"
+      }
+    }
+  }
+}

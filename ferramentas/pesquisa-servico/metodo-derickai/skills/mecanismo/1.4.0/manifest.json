@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "id": "mecanismo",
+  "name": "mecanismo",
+  "version": "1.4.0",
+  "mode": "vsl",
+  "state": "candidate",
+  "description": "Use para formular, comparar, escolher ou refinar o mecanismo de uma campanha (Mecanismo do Problema ou da Oportunidade, Mecanismo da Função e Mecanismo da Solução), inclusive partindo de MP, MS ou produto incompleto. Recupera o público prioritário da pesquisa. Não escreve VSL, Big Idea ou nome chiclete.",
+  "procedure": {
+    "path": "SKILL.md",
+    "sha256": "af6659daf58dcb75f2120b2fc60bdcba8307c0f03ed28367ac76a05ba5f43aa2"
+  },
+  "output_schema": "schemas/saida.schema.json",
+  "resources": [
+    {
+      "path": "referencias/metodo-completo.md",
+      "required": true,
+      "sha256": "ca202ac57ace4888d9d4230f137b968a66a46f2e28e09df5ebb97c45dd76e624"
+    },
+    {
+      "path": "referencias/calibracao-canonica.md",
+      "required": true,
+      "sha256": "e0addaaefa016820f11c97eb620cfe069e1cb4d611284ee8d2d0e861f2213335"
+    },
+    {
+      "path": "integracao/dependencias.md",
+      "required": true,
+      "sha256": "7b1f26de4e09cc0f6fd749887f985242247bea8726fe74df3b5881cfe04e76e6"
+    },
+    {
+      "path": "schemas/saida.schema.json",
+      "required": false,
+      "sha256": "5ffe3a8d11ddc05c96a3b49bcaa86cd332abc58198377884196efb02e18d37a2"
+    },
+    {
+      "path": "exemplos/exemplo-comentado.md",
+      "required": false,
+      "sha256": "c203ad21d0959b4a15bae269178a985134d54ac30da2e710e3e69eb6e4398452"
+    },
+    {
+      "path": "ALINHAMENTO.md",
+      "required": false,
+      "sha256": "5771e75206bfa3f4e67bef2effd562fe742045418fdb247991fed0380e0d841a"
+    }
+  ],
+  "templates": [
+    {
+      "path": "templates/entrega.md",
+      "sha256": "c30d8a2d139606ca9f7f031c075462cedbebd0d5aea310646ae19213c4667903"
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "buscar_web",
+      "buscar_artefatos",
+      "consultar_google_trends",
+      "listar_tendencias_google",
+      "consultar_repertorio",
+      "ler_do_repertorio",
+      "salvar_artefato",
+      "salvar_resultado_estruturado",
+      "atualizar_tarefa"
+    ],
+    "optional": [
+      {
+        "id": "consultar_metodo",
+        "on_unavailable": "block",
+        "reason": "As peças do método (conceitos e o modelo 03.1) são leitura obrigatória antes de concluir; o app registra a ferramenta quando o recurso skills_alinhadas está ligado."
+      },
+      {
+        "id": "ler_secao_repertorio",
+        "on_unavailable": "continue",
+        "reason": "Ler só a seção do mecanismo (3.1) das fichas de VSL da dissecação nova."
+      }
+    ]
+  },
+  "metodo": [
+    "conceitos/031-contact-point",
+    "conceitos/032-problem-mechanism",
+    "conceitos/033-opportunity-mechanism",
+    "conceitos/034-function-mechanism",
+    "conceitos/035-solution-mechanism",
+    "modelos/03.1-mecanismo"
+  ],
+  "metodo_quando_aplicavel": {
+    "engenharia-reversa": [
+      "app/exemplos/mecanismo/passo-3-mecanismo-derick"
+    ],
+    "tese": [
+      "conceitos/022-marketing-thesis"
+    ],
+    "superestrutura": [
+      "conceitos/026-culture"
+    ]
+  },
+  "origin": {
+    "source_skill": "skills/mecanismo/1.3.0/SKILL.md",
+    "source_version": "1.3.0",
+    "source_sha256": "2b9a8b059bdf244940fb05d6e5ac6289803d5711e1e7771f877a55399ea75464",
+    "adaptation": "fusão 1.0.50: base 1.3.0 dos membros; do padrão ouro, a cadeia simples, a engenharia reversa pelas categorias de solução e a ordem causal; o caminho até o mecanismo da campanha de referência; os campos da ontologia (009, 031 a 035); ver ALINHAMENTO.md",
+    "arquivos_alterados": [
+      "SKILL.md",
+      "referencias/metodo-completo.md",
+      "referencias/calibracao-canonica.md",
+      "templates/entrega.md",
+      "schemas/saida.schema.json",
+      "integracao/dependencias.md",
+      "exemplos/exemplo-comentado.md",
+      "tests/test_method_contracts.py"
+    ],
+    "arquivos_novos": [
+      "ALINHAMENTO.md",
+      "manifest.json"
+    ]
+  }
+}

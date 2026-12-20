@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RevisaoVSL",
+  "type": "object",
+  "required": [
+    "alvo",
+    "versao",
+    "status",
+    "blockers",
+    "majors",
+    "minors"
+  ],
+  "properties": {
+    "alvo": {
+      "type": "string"
+    },
+    "versao": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "aprovado",
+        "ajustes_necessarios",
+        "parcial"
+      ]
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/finding"
+      }
+    },
+    "majors": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/finding"
+      }
+    },
+    "minors": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/finding"
+      }
+    },
+    "aderencia": {
+      "type": "object"
+    },
+    "continuidade": {
+      "type": "object"
+    },
+    "consistencia": {
+      "type": "object"
+    },
+    "loops": {
+      "type": "object"
+    },
+    "oralidade": {
+      "type": "object"
+    },
+    "modelagem": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "congruencia": {
+      "type": "array",
+      "description": "Os 11 itens do passe de congruência.",
+      "items": {
+        "type": "object",
+        "required": [
+          "item",
+          "status"
+        ],
+        "properties": {
+          "item": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 11
+          },
+          "checagem": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "ok",
+              "falha",
+              "nao_se_aplica"
+            ]
+          },
+          "trecho": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "correcao": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "loops_listados": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "abre",
+          "estado"
+        ],
+        "properties": {
+          "abre": {
+            "type": "string"
+          },
+          "aberto_em": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "pago_em": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "trecho_que_paga": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "estado": {
+            "enum": [
+              "pago",
+              "sem_pagamento",
+              "presente_surpresa"
+            ]
+          }
+        }
+      }
+    },
+    "medidas_de_estilo": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "$defs": {
+    "finding": {
+      "type": "object",
+      "required": [
+        "titulo",
+        "problema",
+        "orientacao"
+      ],
+      "properties": {
+        "titulo": {
+          "type": "string"
+        },
+        "trecho": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "regra": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "problema": {
+          "type": "string"
+        },
+        "orientacao": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

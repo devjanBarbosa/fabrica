@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ConceitoCorrelacaoVSL",
+  "type": "object",
+  "required": ["mecanismos", "candidatos", "status"],
+  "properties": {
+    "status": {"type": "string"},
+    "mecanismos": {
+      "type": "object",
+      "required": ["mp", "mf", "ms"],
+      "properties": {
+        "mp": {"type": "string"},
+        "mf": {"type": "string"},
+        "ms": {"type": "string"}
+      }
+    },
+    "candidatos": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["conceito", "elementos", "pergunta", "destino_mecanismo"],
+        "properties": {
+          "conceito": {"type": "string"},
+          "elementos": {"type": "array", "items": {"type": "object"}},
+          "pergunta": {"type": "string"},
+          "destino_mecanismo": {"enum": ["mp", "ms", "ambos"]},
+          "avaliacao": {"type": "object"},
+          "lacunas": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "recomendado": {"type": ["integer", "null"]},
+    "aprovado": {"type": ["object", "null"]},
+    "zona_comunicacao": {"type": ["string", "null"]}
+  }
+}

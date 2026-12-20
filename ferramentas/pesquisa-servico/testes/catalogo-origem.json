@@ -1,0 +1,406 @@
+[
+ {
+  "id": "big-offer-vsl",
+  "id_original": "big-offer-vsl",
+  "nome": "big-offer-vsl",
+  "name": "big-offer-vsl",
+  "description": "Use quando a tese e o PBU já estiverem aprovados e o usuário pedir para estruturar ou escrever a Big Offer (apresentação do produto, como funciona, para quem é, benefícios, fascinations, ancoragem, preço, primeiro CTA). Não use para o que vem depois do preço (garantia, bônus, empilhamento, dois caminhos, Q&A — isso é a skill close-vsl) nem para lead ou tese.",
+  "descricao": "Use quando a tese e o PBU já estiverem aprovados e o usuário pedir para estruturar ou escrever a Big Offer (apresentação do produto, como funciona, para quem é, benefícios, fascinations, ancoragem, preço, primeiro CTA). Não use para o que vem depois do preço (garantia, bônus, empilhamento, dois caminhos, Q&A — isso é a skill close-vsl) nem para lead ou tese.",
+  "version": "1.1.0",
+  "caminho": "skills/big-offer-vsl/1.1.0/SKILL.md",
+  "sha256": "4e63e93ed9e2325cb5a7a2b4577f68c6f4ad28d37790fc4d62cd7ecab4c44da1",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "referencias/estilo-e-checagens.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "briefing-vsl",
+  "id_original": "briefing-vsl",
+  "nome": "briefing-vsl",
+  "name": "briefing-vsl",
+  "description": "Use quando a estratégia central da campanha já estiver definida e o usuário quiser montar os briefings de Marketing Thesis, Storyline, Product Build-up, Big Offer, Close, Lead, Ads, Micro-lead ou consolidá-los. Não use para escrever copy; a skill decide o que dizer, em que ordem e com quais elementos e referências, e entrega isso na ficha-briefing, que a escrita-vsl lê para transformar em linguagem.",
+  "descricao": "Use quando a estratégia central da campanha já estiver definida e o usuário quiser montar os briefings de Marketing Thesis, Storyline, Product Build-up, Big Offer, Close, Lead, Ads, Micro-lead ou consolidá-los. Não use para escrever copy; a skill decide o que dizer, em que ordem e com quais elementos e referências, e entrega isso na ficha-briefing, que a escrita-vsl lê para transformar em linguagem.",
+  "version": "2.0.0",
+  "caminho": "skills/briefing-vsl/2.0.0/SKILL.md",
+  "sha256": "4a1dc8a29b367fe2eb4b3d8f5de9dc29a82e4f567c0e137474ac3515f38f844a",
+  "origem": "canonica",
+  "recursos_do_metodo": []
+ },
+ {
+  "id": "close-vsl",
+  "id_original": "close-vsl",
+  "nome": "close-vsl",
+  "name": "close-vsl",
+  "description": "Use quando a Big Offer (até o preço real e o primeiro CTA) já estiver aprovada e o usuário pedir para estruturar ou escrever o Close, a garantia, os bônus, o empilhamento, os dois caminhos, a urgência, o Q&A/Samurai Q&A ou o downsell. Não use para a Big Offer nem para leads.",
+  "descricao": "Use quando a Big Offer (até o preço real e o primeiro CTA) já estiver aprovada e o usuário pedir para estruturar ou escrever o Close, a garantia, os bônus, o empilhamento, os dois caminhos, a urgência, o Q&A/Samurai Q&A ou o downsell. Não use para a Big Offer nem para leads.",
+  "version": "1.1.0",
+  "caminho": "skills/close-vsl/1.1.0/SKILL.md",
+  "sha256": "d62ff14983f5c97d19d89fa143576026b18f6808a4a51304b47b9ca48d0d2f85",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "referencias/sequencia-e-moldes-do-close.md",
+    "required": true
+   },
+   {
+    "path": "referencias/estilo-e-checagens.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "conceito-correlacao",
+  "id_original": "conceito-correlacao",
+  "nome": "conceito-correlacao",
+  "name": "conceito-correlacao",
+  "description": "Use depois de o mecanismo, a tese e a história estarem aprovados, quando o usuário quiser a Big Idea da VSL, comparar direções de posicionamento ou refazer uma Big Idea fraca. Não use para definir mecanismos (mecanismo), criar nomes chiclete (nome-chiclete), montar briefing (briefing-vsl), escrever lead ou anúncios, nem para o conceito de um anúncio.",
+  "descricao": "Use depois de o mecanismo, a tese e a história estarem aprovados, quando o usuário quiser a Big Idea da VSL, comparar direções de posicionamento ou refazer uma Big Idea fraca. Não use para definir mecanismos (mecanismo), criar nomes chiclete (nome-chiclete), montar briefing (briefing-vsl), escrever lead ou anúncios, nem para o conceito de um anúncio.",
+  "version": "1.3.0",
+  "caminho": "skills/conceito-correlacao/1.3.0/SKILL.md",
+  "sha256": "0086ed7e6f0fe6b1586c8bb1f14368e983455eb3b05aaac3b4c8267604bbb00c",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "referencias/metodo-completo.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "encontrar-qualificar-campanhas",
+  "id_original": "encontrar-qualificar-campanhas",
+  "nome": "encontrar-qualificar-campanhas",
+  "name": "encontrar-qualificar-campanhas",
+  "description": "Minera os funis de VSL de um nicho na biblioteca de anúncios da Meta (cerca de 20 buscas a partir das palavras-chave do avatar, coleta em lote, corte de 6 ou mais anúncios, só VSL e dúvida de VSL) com os dados precisos de cada página (duração, momento do botão, headline, checkout, preço e anúncios ativos de verdade), e depois mede a escala dos funis que o usuário escolher (anúncios, tráfego, Google Trends, Reclame Aqui e o que o usuário sabe) para dar o status W, L ou ?. Não transcreve, não disseca e não escreve.",
+  "descricao": "Minera os funis de VSL de um nicho na biblioteca de anúncios da Meta (cerca de 20 buscas a partir das palavras-chave do avatar, coleta em lote, corte de 6 ou mais anúncios, só VSL e dúvida de VSL) com os dados precisos de cada página (duração, momento do botão, headline, checkout, preço e anúncios ativos de verdade), e depois mede a escala dos funis que o usuário escolher (anúncios, tráfego, Google Trends, Reclame Aqui e o que o usuário sabe) para dar o status W, L ou ?. Não transcreve, não disseca e não escreve.",
+  "version": "1.5.0",
+  "caminho": "skills/encontrar-qualificar-campanhas/1.5.0/SKILL.md",
+  "sha256": "3a3c354766544d45383a8aab652ddc82e29c83606390ec4d0f63ee9da8fe5c56",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "references/metodo-mineracao-e-escala.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "escrever-anuncios",
+  "id_original": "escrever-anuncios",
+  "nome": "escrever-anuncios",
+  "name": "escrever-anuncios",
+  "description": "Escreve LOTES de anúncios de vídeo para funis de VSL combinando elementos reais dos anúncios do nicho — disseca os anúncios pagos (a partir dos links da biblioteca de anúncios), extrai as variáveis fixas (100% das operações) e de controle (≥60% das operações), cruza com o orgânico do Instagram e compõe 50% do lote só com recombinação do pago + 50% com UMA variável do orgânico por peça. Cada anúncio é uma combinação diferente. Use SEMPRE que o usuário pedir para escrever anúncios, ads, criativos ou um lote/batch de anúncios para uma VSL. Não use para dissecar anúncios isolados (skill extrair-informacoes-anuncios) nem para orgânico puro.",
+  "descricao": "Escreve LOTES de anúncios de vídeo para funis de VSL combinando elementos reais dos anúncios do nicho — disseca os anúncios pagos (a partir dos links da biblioteca de anúncios), extrai as variáveis fixas (100% das operações) e de controle (≥60% das operações), cruza com o orgânico do Instagram e compõe 50% do lote só com recombinação do pago + 50% com UMA variável do orgânico por peça. Cada anúncio é uma combinação diferente. Use SEMPRE que o usuário pedir para escrever anúncios, ads, criativos ou um lote/batch de anúncios para uma VSL. Não use para dissecar anúncios isolados (skill extrair-informacoes-anuncios) nem para orgânico puro.",
+  "version": "1.1.0",
+  "caminho": "skills/escrever-anuncios/1.1.0/SKILL.md",
+  "sha256": "df5301733f7d09978b3982b97cbdd2dddc843a051a757f63b5a434b744240b40",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "schemas/saida.schema.json",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "escrita-marketing-thesis",
+  "id_original": "escrita-marketing-thesis",
+  "nome": "escrita-marketing-thesis",
+  "name": "escrita-marketing-thesis",
+  "description": "Escreve o bloco de Marketing Thesis de uma VSL a partir da ficha-briefing (seções 3.1, 3.2 e 3.3) ou de um briefing de tese — monta a Conclusão Inevitável, desenvolve a explicação do mecanismo aprovado e constrói a gradualização das Premissas 1 e 2, argumento a argumento, com provas concretas. Use quando o usuário enviar um briefing de tese e pedir para escrever a tese, a marketing thesis, o bloco de educação/mecanismo da VSL, ou a linha argumentativa. Não use para escrever lead, story, big offer ou close.",
+  "descricao": "Escreve o bloco de Marketing Thesis de uma VSL a partir da ficha-briefing (seções 3.1, 3.2 e 3.3) ou de um briefing de tese — monta a Conclusão Inevitável, desenvolve a explicação do mecanismo aprovado e constrói a gradualização das Premissas 1 e 2, argumento a argumento, com provas concretas. Use quando o usuário enviar um briefing de tese e pedir para escrever a tese, a marketing thesis, o bloco de educação/mecanismo da VSL, ou a linha argumentativa. Não use para escrever lead, story, big offer ou close.",
+  "version": "1.2.0",
+  "caminho": "skills/escrita-marketing-thesis/1.2.0/SKILL.md",
+  "sha256": "b3f0ad0643daa88d97ffcaaaa734428b3de6276bdd2047b249ff4486fc7675ba",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "referencias/metodo-da-tese.md",
+    "required": true
+   },
+   {
+    "path": "referencias/estilo-da-tese.md",
+    "required": true
+   },
+   {
+    "path": "referencias/entrada-da-tese.md",
+    "required": true
+   },
+   {
+    "path": "referencias/alinhamento-mecanismo.md",
+    "required": true
+   },
+   {
+    "path": "referencias/calibracao-canonica.md",
+    "required": true
+   },
+   {
+    "path": "schemas/saida.schema.json",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "escrita-vsl",
+  "id_original": "escrita-vsl",
+  "nome": "escrita-vsl",
+  "name": "escrita-vsl",
+  "description": "Use somente quando existe briefing aprovado do bloco a escrever (a seção dele na ficha-briefing). Escreve Marketing Thesis, Product Build-up, Storyline, Big Offer, Close, Lead, Ads e Micro-lead por etapas. Não redefine mecanismo, Big Idea, naming ou estratégia; não substitui o briefing e não faz a auditoria final contra o briefing, que pertence à revisao-vsl.",
+  "descricao": "Use somente quando existe briefing aprovado do bloco a escrever (a seção dele na ficha-briefing). Escreve Marketing Thesis, Product Build-up, Storyline, Big Offer, Close, Lead, Ads e Micro-lead por etapas. Não redefine mecanismo, Big Idea, naming ou estratégia; não substitui o briefing e não faz a auditoria final contra o briefing, que pertence à revisao-vsl.",
+  "version": "2.0.0",
+  "caminho": "skills/escrita-vsl/2.0.0/SKILL.md",
+  "sha256": "e8fed3a91a2cd0951f0f4e67b9cc4291507d89289a3417322a71dfe075d0ddef",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "templates/entrega.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "extrair-informacoes-anuncios",
+  "id_original": "extrair-informacoes-anuncios",
+  "nome": "extrair-informacoes-anuncios",
+  "name": "extrair-informacoes-anuncios",
+  "description": "Extrai informações da copy de vídeos publicitários para VSL, completos ou no recorte pedido. Reaproveita texto, vídeo e visual existentes; pode receber referências selecionadas da mineração. Organiza gancho, corpo e CTA; identifica comunicação e formas reutilizáveis entre nichos, com fontes e limites. Não analisa texto primário como copy do vídeo, não escreve novos anúncios e não ativa DTC.",
+  "descricao": "Extrai informações da copy de vídeos publicitários para VSL, completos ou no recorte pedido. Reaproveita texto, vídeo e visual existentes; pode receber referências selecionadas da mineração. Organiza gancho, corpo e CTA; identifica comunicação e formas reutilizáveis entre nichos, com fontes e limites. Não analisa texto primário como copy do vídeo, não escreve novos anúncios e não ativa DTC.",
+  "version": "1.3.0",
+  "caminho": "skills/extrair-informacoes-anuncios/1.3.0/SKILL.md",
+  "sha256": "4236587799977d9e63c2a0f365b834d31d1a5d885301f8f2b2cfa9a370ab905a",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "referencias/nucleo.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "extrair-informacoes-vsl",
+  "id_original": "extrair-informacoes-vsl",
+  "nome": "extrair-informacoes-vsl",
+  "name": "extrair-informacoes-vsl",
+  "description": "Extrai uma VSL existente para a pesquisa. Prepara a VSL (download, transcrição, organização e divisão nos blocos), limpa a transcrição no estilo aprovado (1 a 2 frases por parágrafo, trechos reconstruídos entre colchetes, blocos conferidos) e monta as duas fichas da VSL, entregues juntas - Ficha",
+  "descricao": "Extrai uma VSL existente para a pesquisa. Prepara a VSL (download, transcrição, organização e divisão nos blocos), limpa a transcrição no estilo aprovado (1 a 2 frases por parágrafo, trechos reconstruídos entre colchetes, blocos conferidos) e monta as duas fichas da VSL, entregues juntas - Ficha",
+  "version": "2.2.0",
+  "caminho": "skills/extrair-informacoes-vsl/2.2.0/SKILL.md",
+  "sha256": "252425591c5766ce8fd212d0dc350d1c89f640aa22301dae7ebf629926358354",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "references/schema-das-fichas-v2.md",
+    "required": true
+   },
+   {
+    "path": "references/transcricao-e-criterios.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "ficha-de-cruzamento",
+  "id_original": "ficha-de-cruzamento",
+  "nome": "ficha-de-cruzamento",
+  "name": "ficha-de-cruzamento",
+  "description": "Cruza as Fichas",
+  "descricao": "Cruza as Fichas",
+  "version": "1.0.0",
+  "caminho": "skills/ficha-de-cruzamento/1.0.0/SKILL.md",
+  "sha256": "c72ff71883d41f05f21e4b4e46ac6b59bbca7401474e8b1c799e42cceafe72cd",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "references/metodo-do-cruzamento.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "lead-vsl",
+  "id_original": "lead-vsl",
+  "nome": "lead-vsl",
+  "name": "lead-vsl",
+  "description": "Use quando a VSL (pelo menos a tese) já estiver escrita e o usuário pedir para criar leads, adaptar um anúncio/reel/lead de outra VSL para virar lead, escrever uma micro-lead ou revisar uma lead. Transcreve e disseca a referência (gancho, corpo, CTA, estrutura invisível), monta a tabela de troca para o nicho e escreve a lead congruente com a VSL. Não use para anúncios que terminam em \"clique no botão\" (isso é anúncio) nem para Big Offer ou Close.",
+  "descricao": "Use quando a VSL (pelo menos a tese) já estiver escrita e o usuário pedir para criar leads, adaptar um anúncio/reel/lead de outra VSL para virar lead, escrever uma micro-lead ou revisar uma lead. Transcreve e disseca a referência (gancho, corpo, CTA, estrutura invisível), monta a tabela de troca para o nicho e escreve a lead congruente com a VSL. Não use para anúncios que terminam em \"clique no botão\" (isso é anúncio) nem para Big Offer ou Close.",
+  "version": "1.1.0",
+  "caminho": "skills/lead-vsl/1.1.0/SKILL.md",
+  "sha256": "59fb70b9233efca15f66f8bbe4676c212ff8b450e99df91dfe276ddb4738c12b",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "referencias/regras-de-lead.md",
+    "required": true
+   },
+   {
+    "path": "referencias/estilo-e-checagens.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "mecanismo",
+  "id_original": "mecanismo",
+  "nome": "mecanismo",
+  "name": "mecanismo",
+  "description": "Use para formular, comparar, escolher ou refinar o mecanismo de uma campanha (Mecanismo do Problema ou da Oportunidade, Mecanismo da Função e Mecanismo da Solução), inclusive partindo de MP, MS ou produto incompleto. Recupera o público prioritário da pesquisa. Não escreve VSL, Big Idea ou nome chiclete.",
+  "descricao": "Use para formular, comparar, escolher ou refinar o mecanismo de uma campanha (Mecanismo do Problema ou da Oportunidade, Mecanismo da Função e Mecanismo da Solução), inclusive partindo de MP, MS ou produto incompleto. Recupera o público prioritário da pesquisa. Não escreve VSL, Big Idea ou nome chiclete.",
+  "version": "1.4.0",
+  "caminho": "skills/mecanismo/1.4.0/SKILL.md",
+  "sha256": "af6659daf58dcb75f2120b2fc60bdcba8307c0f03ed28367ac76a05ba5f43aa2",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "referencias/metodo-completo.md",
+    "required": true
+   },
+   {
+    "path": "referencias/calibracao-canonica.md",
+    "required": true
+   },
+   {
+    "path": "integracao/dependencias.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "nome-chiclete",
+  "id_original": "nome-chiclete",
+  "nome": "nome-chiclete",
+  "name": "nome-chiclete",
+  "description": "Use quando o usuário pedir nomes chiclete, nomes de mecanismo, batismos curiosos/memoráveis ou quando mecanismos e Big Idea já estiverem aprovados e o próximo passo for naming. Não use antes de o mecanismo existir, não transforme promessa/benefício em nome por conveniência e não aplique regras rígidas antigas como par obrigatório MP+MS ou nome obrigatório em toda VSL.",
+  "descricao": "Use quando o usuário pedir nomes chiclete, nomes de mecanismo, batismos curiosos/memoráveis ou quando mecanismos e Big Idea já estiverem aprovados e o próximo passo for naming. Não use antes de o mecanismo existir, não transforme promessa/benefício em nome por conveniência e não aplique regras rígidas antigas como par obrigatório MP+MS ou nome obrigatório em toda VSL.",
+  "version": "1.3.0",
+  "caminho": "skills/nome-chiclete/1.3.0/SKILL.md",
+  "sha256": "1015e03a45fe137757bf5387465ddc7d1ee1a9632510b101e484d033416675e7",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "referencias/metodo-completo.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "pesquisar-e-consolidar-avatar",
+  "id_original": "pesquisar-e-consolidar-avatar",
+  "nome": "pesquisar-e-consolidar-avatar",
+  "name": "pesquisar-e-consolidar-avatar",
+  "description": "Pesquisa e consolida o avatar para VSL em três documentos, um por vez com a aprovação do usuário - a psicologia do avatar (benefícios, dores, medos, sonhos, crenças, cultura por subtipo e objeções, em objetos com código e força pelas VSLs e pelos comentários), a demografia e perspectiva (dados com fonte, uma coisa por linha) e a Ficha do Avatar (só códigos e ligações, sem duplicar). O Avatar Lens continua disponível quando pedido. Não escreve copy, não formula mecanismo nem briefing.",
+  "descricao": "Pesquisa e consolida o avatar para VSL em três documentos, um por vez com a aprovação do usuário - a psicologia do avatar (benefícios, dores, medos, sonhos, crenças, cultura por subtipo e objeções, em objetos com código e força pelas VSLs e pelos comentários), a demografia e perspectiva (dados com fonte, uma coisa por linha) e a Ficha do Avatar (só códigos e ligações, sem duplicar). O Avatar Lens continua disponível quando pedido. Não escreve copy, não formula mecanismo nem briefing.",
+  "version": "1.6.0",
+  "caminho": "skills/pesquisar-e-consolidar-avatar/1.6.0/SKILL.md",
+  "sha256": "581f2b92b12a2fddf1134d52979a8a80e8c3c33f4a9e8c89eda17db6c18e75eb",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "references/metodo-do-avatar.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "pesquisar-organico-youtube",
+  "id_original": "pesquisar-organico-youtube",
+  "nome": "pesquisar-organico-youtube",
+  "name": "pesquisar-organico-youtube",
+  "description": "Coletar e contextualizar comentários do YouTube para pesquisa de público, agrupando repetições com comentários originais e fontes. Entrega insumos para consolidação do avatar, sem substituir essa etapa.",
+  "descricao": "Coletar e contextualizar comentários do YouTube para pesquisa de público, agrupando repetições com comentários originais e fontes. Entrega insumos para consolidação do avatar, sem substituir essa etapa.",
+  "version": "1.0.0",
+  "caminho": "skills/pesquisar-organico-youtube/1.0.0/SKILL.md",
+  "sha256": "28a2449c4936ffcc9aba91289f206e66e92a5606ccc660a3c0cdd2b746ab0a16",
+  "origem": "canonica",
+  "recursos_do_metodo": []
+ },
+ {
+  "id": "prova-continuidade-local",
+  "id_original": "prova-continuidade-local",
+  "nome": "prova-continuidade-local",
+  "name": "prova-continuidade-local",
+  "description": "Use somente quando o usuário pedir explicitamente a prova sintética de continuidade local. Não é uma skill de copywriting.",
+  "descricao": "Use somente quando o usuário pedir explicitamente a prova sintética de continuidade local. Não é uma skill de copywriting.",
+  "version": "1.0.0",
+  "caminho": "skills/pessoal-02ca4244/SKILL.md",
+  "sha256": "4977ebbd397e3c62bf128d03237c75856552954f0ebe711c321e92517ec645fe",
+  "origem": "canonica",
+  "recursos_do_metodo": []
+ },
+ {
+  "id": "escrever-native-ads",
+  "id_original": "escrever-native-ads",
+  "nome": "escrever-native-ads",
+  "name": "escrever-native-ads",
+  "description": "Escreve anúncios estáticos de native long form para marcas DTC (primary text longo estilo advertorial-dentro-do-anúncio, mercado tipo US saúde/beleza/pet). Use quando o usuário pedir para escrever native ad, long form ad, copy longa de estático, primary text, anúncio de aquisição/retargeting DTC, ou um lote de copies para criativos estáticos. NÃO é para vídeo (roteiro de vídeo tem skills próprias) nem para funil de VSL (essa é a escrever-anuncios).",
+  "descricao": "Escreve anúncios estáticos de native long form para marcas DTC (primary text longo estilo advertorial-dentro-do-anúncio, mercado tipo US saúde/beleza/pet). Use quando o usuário pedir para escrever native ad, long form ad, copy longa de estático, primary text, anúncio de aquisição/retargeting DTC, ou um lote de copies para criativos estáticos. NÃO é para vídeo (roteiro de vídeo tem skills próprias) nem para funil de VSL (essa é a escrever-anuncios).",
+  "version": "1.0.0",
+  "caminho": "skills/pessoal-15934ffe/escrever-native-ads/SKILL.md",
+  "sha256": "d94b6af307117ca86b3aa3b444f5b57a4de2b5ca40ecc478f7ab249124d64823",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "referencias/escrita-long-form-native-ads.md",
+    "required": true
+   },
+   {
+    "path": "referencias/regras-dtc.md",
+    "required": true
+   },
+   {
+    "path": "ADAPTACAO-LOCAL.md",
+    "required": true
+   },
+   {
+    "path": "schemas/saida.schema.json",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "revisao-vsl",
+  "id_original": "revisao-vsl",
+  "nome": "revisao-vsl",
+  "name": "revisao-vsl",
+  "description": "Use depois que um bloco foi escrito ou quando a VSL consolidada precisa ser auditada. Compara texto versus briefing, detecta omissões/invenções, inconsistências, loops, costuras, oralidade e falhas de função. Não redefine estratégia e não produz automaticamente uma nova versão; correções de redação devem voltar à Skill10 quando o usuário autorizar.",
+  "descricao": "Use depois que um bloco foi escrito ou quando a VSL consolidada precisa ser auditada. Compara texto versus briefing, detecta omissões/invenções, inconsistências, loops, costuras, oralidade e falhas de função. Não redefine estratégia e não produz automaticamente uma nova versão; correções de redação devem voltar à Skill10 quando o usuário autorizar.",
+  "version": "1.3.0",
+  "caminho": "skills/revisao-vsl/1.3.0/SKILL.md",
+  "sha256": "58699026fc60999af607dbd1edddeed087c6641ed8adb41eddb79fbf98c73d19",
+  "origem": "canonica",
+  "recursos_do_metodo": [
+   {
+    "path": "referencias/metodo-completo.md",
+    "required": true
+   },
+   {
+    "path": "referencias/calibracao-canonica.md",
+    "required": true
+   },
+   {
+    "path": "passe-de-congruencia.md",
+    "required": true
+   },
+   {
+    "path": "referencias/estilo-medivel.md",
+    "required": true
+   }
+  ]
+ },
+ {
+  "id": "planejar-e-conduzir-pesquisa-vsl",
+  "id_original": "planejar-e-conduzir-pesquisa-vsl",
+  "nome": "planejar-e-conduzir-pesquisa-vsl",
+  "name": "planejar-e-conduzir-pesquisa-vsl",
+  "description": "Planeja e conduz a pesquisa completa para funis de VSL, uma etapa por vez com a aprovação do usuário, na ordem do método validado - palavras-chave e orgânico, minerar os funis, medir a escala (W, L ou ?), transcrever e organizar as VSLs, montar as Fichas",
+  "descricao": "Planeja e conduz a pesquisa completa para funis de VSL, uma etapa por vez com a aprovação do usuário, na ordem do método validado - palavras-chave e orgânico, minerar os funis, medir a escala (W, L ou ?), transcrever e organizar as VSLs, montar as Fichas",
+  "version": "1.6.0",
+  "caminho": "skills/planejar-e-conduzir-pesquisa-vsl/1.6.0/SKILL.md",
+  "sha256": "d433fa1a5943743be71da1dbe642e347f46dfad7fc681c341512052d02ba3e43",
+  "origem": "canonica",
+  "recursos_do_metodo": []
+ }
+]

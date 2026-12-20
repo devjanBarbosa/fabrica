@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "close-vsl",
+  "name": "close-vsl",
+  "version": "1.1.0",
+  "state": "candidate",
+  "mode": "vsl",
+  "description": "Use quando a Big Offer (até o preço real e o primeiro CTA) já estiver aprovada e o usuário pedir para estruturar ou escrever o Close, a garantia, os bônus, o empilhamento, os dois caminhos, a urgência, o Q&A/Samurai Q&A ou o downsell. Não use para a Big Offer nem para leads.",
+  "procedure": {
+    "path": "SKILL.md",
+    "sha256": "d62ff14983f5c97d19d89fa143576026b18f6808a4a51304b47b9ca48d0d2f85"
+  },
+  "resources": [
+    {
+      "path": "referencias/sequencia-e-moldes-do-close.md",
+      "required": true,
+      "sha256": "a016c1e74c39081a30c6dbaabee82e64d6fd546793296715d4a8d32c1f27a07f"
+    },
+    {
+      "path": "referencias/estilo-e-checagens.md",
+      "required": true,
+      "sha256": "f402c90887912c3cdefc629d92fd7da1672fecb33d6378e0fc6dd5115f386c87"
+    },
+    {
+      "path": "ALINHAMENTO.md",
+      "required": false,
+      "sha256": "bb1c8be33c2772e1efb51b29a8ad802a27b35df0a022f2897b613acfacdbfe6a",
+      "on_unavailable": "skip",
+      "when": "Registro das mudanças da 1.1.0, para revisão; não precisa ler na execução."
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "salvar_artefato",
+      "consultar_metodo"
+    ],
+    "optional": [
+      {
+        "id": "consultar_repertorio",
+        "on_unavailable": "skip",
+        "reason": "Buscar no repertório do usuário o molde escolhido."
+      },
+      {
+        "id": "ler_do_repertorio",
+        "on_unavailable": "skip",
+        "reason": "Ler o molde ou a VSL de referência pelo ID do repertório."
+      }
+    ]
+  },
+  "metodo": [],
+  "metodo_por_etapa": {
+    "briefing": [
+      "app/exemplos/close-vsl/brief-close-case002"
+    ],
+    "matematica": [
+      "conceitos/014-bonuses",
+      "conceitos/015-stacking",
+      "conceitos/047-price",
+      "conceitos/067-purchase-option"
+    ],
+    "banco": [
+      "app/contexto/banco-de-dores-e-sonhos",
+      "app/exemplos/close-vsl/banco-de-dores-e-sonhos-case002"
+    ],
+    "escrita": [
+      "app/exemplos/close-vsl/close-case002",
+      "app/escrita/close",
+      "conceitos/025-close",
+      "conceitos/013-guarantee",
+      "conceitos/051-scarcity",
+      "conceitos/052-urgency",
+      "conceitos/050-surprise-gift",
+      "conceitos/056-qa",
+      "conceitos/017-samurai-qa",
+      "conceitos/015-bonus-withdrawal",
+      "conceitos/016-close-downsell"
+    ]
+  },
+  "origin": {
+    "source_skill": "close-vsl 1.0.0 (padrão ouro, não distribuída)",
+    "adaptation": "fusão B3 da 1.0.50: ontologia atual, correções do case, guia de estilo; ver ALINHAMENTO.md"
+  }
+}

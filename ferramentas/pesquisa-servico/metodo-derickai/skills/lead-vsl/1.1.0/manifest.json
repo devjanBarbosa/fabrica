@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "lead-vsl",
+  "name": "lead-vsl",
+  "version": "1.1.0",
+  "state": "candidate",
+  "mode": "vsl",
+  "description": "Use quando a VSL (pelo menos a tese) já estiver escrita e o usuário pedir para criar leads, adaptar um anúncio/reel/lead de outra VSL para virar lead, escrever uma micro-lead ou revisar uma lead. Transcreve e disseca a referência (gancho, corpo, CTA, estrutura invisível), monta a tabela de troca para o nicho e escreve a lead congruente com a VSL. Não use para anúncios que terminam em \"clique no botão\" (isso é anúncio) nem para Big Offer ou Close.",
+  "procedure": {
+    "path": "SKILL.md",
+    "sha256": "59fb70b9233efca15f66f8bbe4676c212ff8b450e99df91dfe276ddb4738c12b"
+  },
+  "resources": [
+    {
+      "path": "referencias/regras-de-lead.md",
+      "required": true,
+      "sha256": "b3ce8347683b52a9fd8775de1f9fcf81aac16262fef47867ef1478032c3ee2cc"
+    },
+    {
+      "path": "referencias/estilo-e-checagens.md",
+      "required": true,
+      "sha256": "e0eabbbb94484dab8d83e8c716f0f64c71f51e2537ea9d1fa21c585d60ee38f0"
+    },
+    {
+      "path": "ALINHAMENTO.md",
+      "required": false,
+      "sha256": "d05e6903990b0b9b5fa84197ae8349b56cb0034d92278eb231745b4c625700b1",
+      "on_unavailable": "skip",
+      "when": "Registro das mudanças da 1.1.0, para revisão; não precisa ler na execução."
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "salvar_artefato",
+      "consultar_metodo",
+      "preparar_vsl"
+    ],
+    "optional": [
+      {
+        "id": "consultar_repertorio",
+        "on_unavailable": "skip",
+        "reason": "Buscar no repertório do usuário o molde escolhido."
+      },
+      {
+        "id": "ver_quadros_video",
+        "on_unavailable": "skip",
+        "reason": "Ver o gancho visual da referência em vídeo."
+      }
+    ]
+  },
+  "metodo": [
+    "conceitos/017-lead"
+  ],
+  "metodo_por_etapa": {
+    "dissecacao": [
+      "app/exemplos/lead-vsl/dissecacoes/case-002-01-referencia-intestino-preso",
+      "app/exemplos/lead-vsl/dissecacoes/case-001-ad-novo",
+      "app/exemplos/lead-vsl/dissecacoes/case-002-03-referencia-f-lead",
+      "conceitos/028-invisible-structure"
+    ],
+    "banco": [
+      "app/contexto/banco-de-dores-e-sonhos",
+      "app/exemplos/lead-vsl/banco-de-dores-e-sonhos-case002"
+    ],
+    "escrita": [
+      "app/exemplos/lead-vsl/leads-case002-especialista",
+      "app/exemplos/lead-vsl/leads-case001-anuncio-premiado",
+      "app/exemplos/lead-vsl/lead-brazilian-mounjaro",
+      "conceitos/045-big-promise",
+      "conceitos/057-qualifier",
+      "conceitos/016-cta",
+      "conceitos/008-fascinations",
+      "conceitos/027-sticky-name",
+      "conceitos/018-microlead"
+    ]
+  },
+  "origin": {
+    "source_skill": "lead-vsl 1.0.0 (padrão ouro, não distribuída)",
+    "adaptation": "fusão B3 da 1.0.50: ontologia atual, correções do case, guia de estilo; ver ALINHAMENTO.md"
+  }
+}

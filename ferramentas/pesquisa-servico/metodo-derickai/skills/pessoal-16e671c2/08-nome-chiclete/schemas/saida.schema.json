@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NomeChicleteVSL",
+  "type": "object",
+  "required": ["mecanismos", "candidatos", "status"],
+  "properties": {
+    "status": {"type": "string"},
+    "mecanismos": {"type": "object"},
+    "candidatos": {
+      "type": "object",
+      "properties": {
+        "mp": {"type": "array", "items": {"type": "object"}},
+        "mf": {"type": "array", "items": {"type": "object"}},
+        "ms": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "ancora_recomendada": {"type": ["object", "null"]},
+    "aprovados": {
+      "type": ["object", "null"],
+      "properties": {
+        "mp": {"type": ["string", "null"]},
+        "mf": {"type": ["string", "null"]},
+        "ms": {"type": ["string", "null"]},
+        "ancora_principal": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

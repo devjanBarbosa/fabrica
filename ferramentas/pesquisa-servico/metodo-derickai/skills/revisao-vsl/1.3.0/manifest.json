@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "id": "revisao-vsl",
+  "name": "revisao-vsl",
+  "version": "1.3.0",
+  "mode": "vsl",
+  "state": "candidate",
+  "description": "Use depois que um bloco foi escrito ou quando a VSL consolidada precisa ser auditada. Compara texto versus briefing (o da 1.2.0 ou a ficha-briefing), detecta omissões/invenções, inconsistências, loops, costuras, oralidade e falhas de função, e roda o passe de congruência de 11 itens em cada bloco e na VSL montada. Não redefine estratégia e não produz automaticamente uma nova versão; correções de redação voltam à escrita quando o usuário autorizar.",
+  "procedure": {
+    "path": "SKILL.md",
+    "sha256": "58699026fc60999af607dbd1edddeed087c6641ed8adb41eddb79fbf98c73d19"
+  },
+  "output_schema": "schemas/saida.schema.json",
+  "resources": [
+    {
+      "path": "referencias/metodo-completo.md",
+      "required": true,
+      "sha256": "594bb4f7d3d117d98774eeefa67c9fc2dbc5b81922d6a1f785654a7f6c332246"
+    },
+    {
+      "path": "referencias/calibracao-canonica.md",
+      "required": true,
+      "sha256": "15a9124e89b180cd751dc0f0e11871daeff5896400de5557bd68172a2762734e"
+    },
+    {
+      "path": "passe-de-congruencia.md",
+      "required": true,
+      "sha256": "013318174d260bd4bf279d68872999e2b33f40e6fa522ae1a8e59e960a10fda7"
+    },
+    {
+      "path": "referencias/estilo-medivel.md",
+      "required": true,
+      "sha256": "4dafa42ad6a8dfe04213349f4ad71bcff0f8453f83ecee7434b63078a09d58ba"
+    },
+    {
+      "path": "referencias/fascinations.md",
+      "required": false,
+      "on_unavailable": "skip",
+      "reason": "Quando a etapa envolve fascinations na lead, na Big Offer ou nos bônus.",
+      "sha256": "8c3beaec225a3a4e1c2e8e383228ac700252ac4651cd15f7373f3dafbef7b340"
+    },
+    {
+      "path": "schemas/saida.schema.json",
+      "required": false,
+      "sha256": "2ad778a16ba6469046aabbe57c7a8a21b4d772d836b910078d981f69bec724b2"
+    },
+    {
+      "path": "exemplos/exemplo-comentado.md",
+      "required": false,
+      "sha256": "7363336e838b1ee79a0ced87aed4d7934c9a9cabcd45448bd89ec99aa2b7e95d"
+    },
+    {
+      "path": "integracao/dependencias.md",
+      "required": false,
+      "sha256": "8e8e6ea6e416b4606aa27a8ab65b9baac24b3b6283ed55820daecf0a035010e8"
+    },
+    {
+      "path": "scripts/conferir_congruencia.py",
+      "required": false,
+      "on_unavailable": "skip",
+      "reason": "Referência da conferência por código; o modelo não lê nem executa.",
+      "sha256": "2e65729ef6d0daacf6e09ee3843fc72eaf661e463bf6c7dc5928d7c240af95db"
+    },
+    {
+      "path": "ALINHAMENTO.md",
+      "required": false,
+      "sha256": "3e2fc20381d7d4ef16593d571f4af53cf3b845766ece8975376a124d13acf0c2"
+    }
+  ],
+  "templates": [
+    {
+      "path": "templates/entrega.md",
+      "sha256": "04fd59ddacf0ad90df61737a0199c8e3dca8c9997294a771284e749a8444e83f"
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "consultar_repertorio",
+      "ler_do_repertorio",
+      "salvar_artefato",
+      "salvar_resultado_estruturado",
+      "atualizar_tarefa"
+    ],
+    "optional": [
+      {
+        "id": "consultar_metodo",
+        "on_unavailable": "block",
+        "reason": "As peças do método (Big Offer e Close) são leitura obrigatória antes de concluir; o app registra a ferramenta quando o recurso skills_alinhadas está ligado."
+      },
+      {
+        "id": "ler_secao_repertorio",
+        "on_unavailable": "skip",
+        "reason": "Abrir só a parte citada de uma Fonte do briefing; sem ela, ler_do_repertorio."
+      },
+      {
+        "id": "medir_escrita",
+        "on_unavailable": "skip",
+        "reason": "Contagens de estilo de um bloco; sem ela, contar lendo o texto."
+      },
+      {
+        "id": "conferir_congruencia_vsl",
+        "on_unavailable": "skip",
+        "reason": "A conferência por código do passe de congruência (scripts/conferir_congruencia.py, com o sha256 deste manifest); o app registra a ferramenta quando o recurso skills_alinhadas está ligado. Sem ela, as mesmas contas lendo o texto."
+      }
+    ]
+  },
+  "metodo": [
+    "conceitos/024-big-offer",
+    "conceitos/025-close"
+  ],
+  "metodo_quando_aplicavel": {
+    "lead": [
+      "conceitos/017-lead",
+      "conceitos/018-microlead",
+      "conceitos/026-big-idea"
+    ],
+    "historias": [
+      "conceitos/058-story",
+      "conceitos/020-emotional-story",
+      "conceitos/021-discovery-story"
+    ],
+    "tese": [
+      "conceitos/022-marketing-thesis",
+      "conceitos/029-argument",
+      "conceitos/001-claim",
+      "conceitos/031-contact-point"
+    ],
+    "pbu": [
+      "conceitos/023-product-build-up"
+    ],
+    "big-offer": [
+      "app/escrita/big-offer",
+      "conceitos/016-cta"
+    ],
+    "close": [
+      "app/escrita/close",
+      "conceitos/056-qa",
+      "conceitos/017-samurai-qa"
+    ],
+    "nome-chiclete": [
+      "conceitos/027-sticky-name"
+    ],
+    "dores": [
+      "app/contexto/banco-de-dores-e-sonhos"
+    ],
+    "ficha-briefing": [
+      "app/escrita/como-ler-o-briefing"
+    ]
+  },
+  "origin": {
+    "source_skill": "skills/revisao-vsl/1.2.0/SKILL.md",
+    "source_version": "1.2.0",
+    "source_sha256": "0caedfc193948f6e2180fb29a2131a27b3c5574a7780174416c4ca515edf80de",
+    "ouro": "1.2.1 do padrão ouro (o passe de congruência, conferido pelo próprio modelo, sem a pasta de contexto)",
+    "adaptation": "passe de congruência de 11 itens com as checagens da campanha de referência, alvos medidos do guia de estilo, briefing nos dois formatos (1.2.0 e ficha-briefing), conferência por código de referência; ver ALINHAMENTO.md",
+    "arquivos_alterados": [
+      "SKILL.md",
+      "referencias/metodo-completo.md",
+      "referencias/calibracao-canonica.md",
+      "templates/entrega.md",
+      "schemas/saida.schema.json",
+      "exemplos/exemplo-comentado.md",
+      "integracao/dependencias.md"
+    ],
+    "arquivos_novos": [
+      "manifest.json",
+      "passe-de-congruencia.md",
+      "referencias/estilo-medivel.md",
+      "scripts/conferir_congruencia.py",
+      "ALINHAMENTO.md"
+    ]
+  }
+}

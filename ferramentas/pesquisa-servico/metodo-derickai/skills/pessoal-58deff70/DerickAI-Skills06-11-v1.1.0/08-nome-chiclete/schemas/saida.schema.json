@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NomeChicleteVSL",
+  "type": "object",
+  "required": [
+    "mecanismos",
+    "candidatos",
+    "status"
+  ],
+  "properties": {
+    "status": {
+      "type": "string"
+    },
+    "mecanismos": {
+      "type": "object"
+    },
+    "candidatos": {
+      "type": "object",
+      "properties": {
+        "mp": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/candidato"
+          }
+        },
+        "ms": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/candidato"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "ancora_recomendada": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "required": [
+        "nome",
+        "mecanismo"
+      ],
+      "properties": {
+        "nome": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mecanismo": {
+          "enum": [
+            "mp",
+            "ms"
+          ]
+        }
+      }
+    },
+    "aprovados": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "mp": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ms": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "ancora_principal": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "candidato": {
+      "type": "object",
+      "required": [
+        "nome",
+        "referente"
+      ],
+      "properties": {
+        "nome": {
+          "type": "string",
+          "minLength": 1
+        },
+        "referente": {
+          "type": "string",
+          "minLength": 1
+        },
+        "associacao": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

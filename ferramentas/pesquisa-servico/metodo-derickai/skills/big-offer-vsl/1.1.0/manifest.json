@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "big-offer-vsl",
+  "name": "big-offer-vsl",
+  "version": "1.1.0",
+  "state": "candidate",
+  "mode": "vsl",
+  "description": "Use quando a tese e o PBU já estiverem aprovados e o usuário pedir para estruturar ou escrever a Big Offer (apresentação do produto, como funciona, para quem é, benefícios, fascinations, ancoragem, preço, primeiro CTA). Não use para o que vem depois do preço (garantia, bônus, empilhamento, dois caminhos, Q&A — isso é a skill close-vsl) nem para lead ou tese.",
+  "procedure": {
+    "path": "SKILL.md",
+    "sha256": "4e63e93ed9e2325cb5a7a2b4577f68c6f4ad28d37790fc4d62cd7ecab4c44da1"
+  },
+  "resources": [
+    {
+      "path": "referencias/estilo-e-checagens.md",
+      "required": true,
+      "sha256": "a332831b3621a008470fb00a935b567430cfb791bad9a6fce78b3ba0f4ed48f8"
+    },
+    {
+      "path": "referencias/explicacao-big-offer-derick.md",
+      "required": false,
+      "sha256": "d5f3da67723df3e4c5b1e9a8b8d1f4726818dd576dbbb05b2f206220638152b3",
+      "on_unavailable": "skip",
+      "when": "Quando o produto ou a oferta ainda estão sendo montados."
+    },
+    {
+      "path": "referencias/fascinations-makepeace.md",
+      "required": false,
+      "sha256": "1736ad3d81e7d1c914a59a0b139010368dc896b2ee81902b68da7d226b40de52",
+      "on_unavailable": "skip",
+      "when": "Quando houver amostra de conteúdo (bullets)."
+    },
+    {
+      "path": "ALINHAMENTO.md",
+      "required": false,
+      "sha256": "9a0e3bcce96d654e7c29c72645724b2e8741e691375c26e40532b789219cee18",
+      "on_unavailable": "skip",
+      "when": "Registro das mudanças da 1.1.0, para revisão; não precisa ler na execução."
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "salvar_artefato",
+      "consultar_metodo"
+    ],
+    "optional": [
+      {
+        "id": "consultar_repertorio",
+        "on_unavailable": "skip",
+        "reason": "Buscar no repertório do usuário o molde escolhido."
+      },
+      {
+        "id": "ler_do_repertorio",
+        "on_unavailable": "skip",
+        "reason": "Ler o molde ou a VSL de referência pelo ID do repertório."
+      }
+    ]
+  },
+  "metodo": [
+    "app/escrita/big-offer"
+  ],
+  "metodo_por_etapa": {
+    "briefing": [
+      "app/exemplos/big-offer-vsl/brief-big-offer-case002"
+    ],
+    "banco": [
+      "app/contexto/banco-de-dores-e-sonhos",
+      "app/exemplos/big-offer-vsl/banco-de-dores-e-sonhos-case002"
+    ],
+    "escrita": [
+      "app/exemplos/big-offer-vsl/big-offer-case002",
+      "app/exemplos/big-offer-vsl/banco-de-fascinations-case002",
+      "conceitos/024-big-offer",
+      "conceitos/010-offer",
+      "conceitos/041-product",
+      "conceitos/045-big-promise",
+      "conceitos/012-anchoring",
+      "conceitos/047-price",
+      "conceitos/057-qualifier",
+      "conceitos/067-purchase-option"
+    ]
+  },
+  "origin": {
+    "source_skill": "big-offer-vsl 1.0.0 (padrão ouro, não distribuída)",
+    "adaptation": "fusão B3 da 1.0.50: ontologia atual, correções do case, guia de estilo; ver ALINHAMENTO.md"
+  }
+}

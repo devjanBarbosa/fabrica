@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Envelope local de escrita dtc",
+  "type": "object",
+  "required": [
+    "estado",
+    "escopo",
+    "modo",
+    "fontes",
+    "pendencias",
+    "pecas",
+    "controle_metodo",
+    "nota_unica_validar_recast"
+  ],
+  "properties": {
+    "estado": {
+      "enum": [
+        "completa_no_escopo",
+        "parcial",
+        "aguardando_insumo",
+        "aguardando_autorizacao",
+        "bloqueada_capacidade"
+      ]
+    },
+    "escopo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "modo": {
+      "const": "dtc"
+    },
+    "fontes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "referencia",
+          "uso"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "referencia": {
+            "type": "string"
+          },
+          "uso": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "pendencias": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pecas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "texto",
+          "idioma",
+          "decisoes",
+          "matriz",
+          "medicoes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "texto": {
+            "type": "string"
+          },
+          "idioma": {
+            "type": "string"
+          },
+          "decisoes": {
+            "type": "object",
+            "required": [
+              "regime",
+              "distancia",
+              "voz",
+              "familia_gancho",
+              "vilao",
+              "analogia",
+              "esqueleto"
+            ],
+            "properties": {
+              "regime": {
+                "enum": [
+                  "vende_dentro",
+                  "entrega_clique"
+                ]
+              },
+              "distancia": {
+                "type": "string"
+              },
+              "voz": {
+                "type": "string"
+              },
+              "familia_gancho": {
+                "type": "string"
+              },
+              "vilao": {
+                "type": "string"
+              },
+              "analogia": {
+                "type": "string"
+              },
+              "esqueleto": {
+                "type": "string"
+              }
+            }
+          },
+          "matriz": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "medicoes": {
+            "type": [
+              "object",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "controle_metodo": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "criterio",
+          "estado",
+          "evidencia"
+        ],
+        "properties": {
+          "criterio": {
+            "type": "string"
+          },
+          "estado": {
+            "enum": [
+              "atendido",
+              "pendente",
+              "nao_aplicavel"
+            ]
+          },
+          "evidencia": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "nota_unica_validar_recast": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "estado": {
+            "const": "completa_no_escopo"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "pecas": {
+            "minItems": 1
+          },
+          "controle_metodo": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "id": "extrair-informacoes-anuncios",
+  "version": "1.3.0",
+  "mode": "vsl",
+  "state": "draft",
+  "role": "analyst",
+  "description": "Extrai benefício real explícito/implícito, assunto concreto, conceito, papéis dos nomes e microesqueletos integrais. Separa formato visual de scroll stopper. Sem notas ou revisão comercial.",
+  "procedure": {
+    "path": "SKILL.md",
+    "sha256": "4236587799977d9e63c2a0f365b834d31d1a5d885301f8f2b2cfa9a370ab905a"
+  },
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "pedido": {
+        "type": "string",
+        "minLength": 1
+      },
+      "operacao": {
+        "enum": [
+          "extrair",
+          "extrair_recorte",
+          "complementar",
+          "revisar",
+          "atualizar"
+        ]
+      },
+      "texto_recebido": {
+        "type": "string"
+      },
+      "materiais": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "chave_local": {
+              "type": "string",
+              "minLength": 1
+            },
+            "registro_ref": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "registro_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "revisao": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "localizador": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "registro_id",
+                    "revisao"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "tipo": {
+              "enum": [
+                "texto",
+                "transcricao",
+                "audio",
+                "video",
+                "descricao_visual",
+                "link",
+                "catalogo",
+                "ficha"
+              ]
+            },
+            "conteudo_ou_origem": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "chave_local",
+            "tipo"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "secoes_solicitadas": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "ficha_existente": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "registro_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revisao": {
+                "type": "string",
+                "minLength": 1
+              },
+              "localizador": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "registro_id",
+              "revisao"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "catalogo_existente": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "registro_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "revisao": {
+                "type": "string",
+                "minLength": 1
+              },
+              "localizador": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "registro_id",
+              "revisao"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "decisoes_disponiveis": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "registro_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "revisao": {
+              "type": "string",
+              "minLength": 1
+            },
+            "localizador": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "registro_id",
+            "revisao"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "tratamento_ficha_existente": {
+        "enum": [
+          "preservar_complementar",
+          "revisar_propor",
+          "corrigir_autorizado"
+        ]
+      },
+      "idioma_entrega": {
+        "type": "string",
+        "minLength": 1
+      },
+      "vinculos_coleta": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "funil_ref": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "registro_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "revisao": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "localizador": {
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "registro_id",
+                    "revisao"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "url_vsl_completa": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "origens": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "origens"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "pedido"
+    ],
+    "additionalProperties": false
+  },
+  "output_schema": "schemas/saida.schema.json",
+  "resources": [
+    {
+      "id": "nucleo",
+      "path": "referencias/nucleo.md",
+      "sha256": "1eedced1083c768012cb8b97cbc0ddfc1936a4f85ff9d927b52ba81e848dced9",
+      "required": true
+    },
+    {
+      "id": "entradas-selecao-e-midia",
+      "path": "referencias/entradas-selecao-e-midia.md",
+      "sha256": "592adb5aaa01cb1f7d2cc3611f1a0ac9370772d00c3c173f985b5df6d1f1c6f6",
+      "required": false
+    },
+    {
+      "id": "segmentacao-e-roteiro",
+      "path": "referencias/segmentacao-e-roteiro.md",
+      "sha256": "79102af40c49ec6176ce372958280b5357a3c5ef4b254a94e0584803a25fc432",
+      "required": false
+    },
+    {
+      "id": "estruturas-reutilizaveis",
+      "path": "referencias/estruturas-reutilizaveis.md",
+      "sha256": "76349d40da1fc838acd28fcb32fa6c7df50b60d965c30376245c46eebb244968",
+      "required": false
+    },
+    {
+      "id": "conceito-angulo-e-exclusoes",
+      "path": "referencias/conceito-angulo-e-exclusoes.md",
+      "sha256": "a83a302ace5f9f904b135de6762649505b630be4b41068ba2dd7b92fb8d5a174",
+      "required": false
+    },
+    {
+      "id": "formato-avatar-e-comunicacao",
+      "path": "referencias/formato-avatar-e-comunicacao.md",
+      "sha256": "49172c13aa7b9ee0405360c5b1e7679683e88017385f96b5d81736b178bba790",
+      "required": false
+    },
+    {
+      "id": "fontes-persistencia-e-recuperacao",
+      "path": "referencias/fontes-persistencia-e-recuperacao.md",
+      "sha256": "5c98c12e020709cce677a53f28c72692797ea867d676b31ed84df101ba1bc1ea",
+      "required": false
+    },
+    {
+      "id": "checklist-fidelidade",
+      "path": "referencias/checklist-fidelidade.md",
+      "sha256": "5a3f449ff72bb5effcb234928bf0effdd5f7f5b1d56c5d08ef9c60ca843f0356",
+      "required": false
+    },
+    {
+      "id": "exemplos-calibrados",
+      "path": "referencias/exemplos-calibrados.md",
+      "sha256": "68875de71dc474a6a475d88c7cdd066fb4b51115a4c340213ae5be0ff74cace2",
+      "required": false
+    },
+    {
+      "id": "saida-schema",
+      "path": "schemas/saida.schema.json",
+      "required": false,
+      "sha256": "88a9876874376e39621879c0e7b4831fb21d4f3cf9c94d31022ac2d47d1f5175"
+    }
+  ],
+  "templates": [
+    {
+      "path": "templates/ficha-anuncio.md",
+      "sha256": "e57e127b4c7a49d84db17dc14f26fb61eb97bdcb8cf4894fa2c9722632fccff9"
+    },
+    {
+      "path": "templates/roteiro.md",
+      "sha256": "70abd4f87a07aeb7f5c28c8172dbc7452284d5dbd4874e71a9b80864c7f21366"
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "ler_arquivo",
+      "salvar_artefato",
+      "salvar_resultado_estruturado"
+    ],
+    "optional": [
+      {
+        "id": "listar_arquivos",
+        "on_unavailable": "skip",
+        "reason": "Referência explícita pode bastar; não alegar listagem inexistente."
+      },
+      {
+        "id": "consultar_repertorio",
+        "on_unavailable": "skip",
+        "reason": "Usar fonte recebida quando suficiente; ramo que exige busca fica pendente."
+      },
+      {
+        "id": "ler_do_repertorio",
+        "on_unavailable": "skip",
+        "reason": "Leitura alternativa autorizada pode bastar; não reconstruir fonte inacessível."
+      },
+      {
+        "id": "indexar_anuncios",
+        "on_unavailable": "skip",
+        "reason": "Sem ferramenta de gravação/leitura, preservar documentos e declarar pendência de vínculo no repertório."
+      },
+      {
+        "id": "analisar_anuncio_repertorio",
+        "on_unavailable": "skip",
+        "reason": "Condicional à análise visual solicitada ou à indexação; ausência mantém esse ramo parcial, sem impedir copy avulsa."
+      },
+      {
+        "id": "iniciar_analise_audiovisual",
+        "on_unavailable": "skip",
+        "reason": "Condicional à análise visual solicitada ou à indexação; ausência mantém esse ramo parcial, sem impedir copy avulsa."
+      },
+      {
+        "id": "consultar_analise_audiovisual",
+        "on_unavailable": "skip",
+        "reason": "Condicional à análise visual solicitada ou à indexação; ausência mantém esse ramo parcial, sem impedir copy avulsa."
+      }
+    ]
+  }
+}

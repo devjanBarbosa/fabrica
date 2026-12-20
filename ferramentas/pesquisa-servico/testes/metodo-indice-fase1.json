@@ -1,0 +1,556 @@
+{
+ "versao": "5e8dba1551b0-f2b5502e",
+ "separador_das_partes": "\n\n",
+ "pecas": [
+  {
+   "peca": "app/dissecacao/brief-maestro",
+   "descricao": "Instruções do maestro (a estrutura da ficha, versão rápida)",
+   "tamanho": 16353,
+   "caracteres": 15969,
+   "sha256": "4b3370b7ec6c05b676851a0df8cc465d35659691d6475b0b93cade1ad0374058"
+  },
+  {
+   "peca": "app/dissecacao/exemplo-tese",
+   "descricao": "Documento 03.1-argument-of-problem (construções C118 a C195)",
+   "tamanho": 16710,
+   "caracteres": 16116,
+   "sha256": "b88f5ebc7985be10516e0e3f126d69769a5fa609be07c4da880760ee28b8c5a2"
+  },
+  {
+   "peca": "app/dissecacao/sem-apendice/brief-ficha",
+   "descricao": "Instruções do agente da ficha (a ficha da VSL, sem apêndice)",
+   "tamanho": 9511,
+   "caracteres": 9251,
+   "sha256": "0062adb78665236dc12e0bb28b3f6c5831a852eb0bb25082957dc15038c465fe"
+  },
+  {
+   "peca": "app/dissecacao/sem-apendice/brief-tese",
+   "descricao": "Instruções do agente da tese (os argumentos 03.1, 03.2 e 03.4, sem apêndice)",
+   "tamanho": 5277,
+   "caracteres": 5134,
+   "sha256": "232a1cb256af509da1c5f3aa8818b29483658c58cc6f6c4aaff98ec93a23dd43"
+  },
+  {
+   "peca": "app/dissecacao/sem-apendice/exemplo-ficha#1",
+   "descricao": "01 - Venda do Conteúdo (parte 1 de 4: 01 - Venda do Conteúdo)",
+   "tamanho": 11630,
+   "caracteres": 11379,
+   "sha256": "2a0df58916743efe89d162b2a29c04c9c17077ccdbc87dbed24fb4e2a1e90043",
+   "peca_inteira": "app/dissecacao/sem-apendice/exemplo-ficha",
+   "parte": 1,
+   "partes": 4
+  },
+  {
+   "peca": "app/dissecacao/sem-apendice/exemplo-ficha#2",
+   "descricao": "01 - Venda do Conteúdo (parte 2 de 4: 03 - Venda da Esperança)",
+   "tamanho": 20560,
+   "caracteres": 19994,
+   "sha256": "7a0479f456330eb438221269ab41a32f6808524b38d1e7efaa56657bcc481486",
+   "peca_inteira": "app/dissecacao/sem-apendice/exemplo-ficha",
+   "parte": 2,
+   "partes": 4
+  },
+  {
+   "peca": "app/dissecacao/sem-apendice/exemplo-ficha#3",
+   "descricao": "01 - Venda do Conteúdo (parte 3 de 4)",
+   "tamanho": 17415,
+   "caracteres": 16872,
+   "sha256": "8d581b350866606e7cea61791e73e6af7d5f0222cad8348fc713637d0b810b35",
+   "peca_inteira": "app/dissecacao/sem-apendice/exemplo-ficha",
+   "parte": 3,
+   "partes": 4
+  },
+  {
+   "peca": "app/dissecacao/sem-apendice/exemplo-ficha#4",
+   "descricao": "01 - Venda do Conteúdo (parte 4 de 4: 05 - Venda do Impulso)",
+   "tamanho": 17189,
+   "caracteres": 16747,
+   "sha256": "906b0f7bd6e6a78c3e53618561ea1e50d7a741e601a48a8369da5e2561d52aff",
+   "peca_inteira": "app/dissecacao/sem-apendice/exemplo-ficha",
+   "parte": 4,
+   "partes": 4
+  },
+  {
+   "peca": "app/exemplos/extrair-informacoes-vsl/referencia-a-02-ficha-da-storyline",
+   "descricao": "Ficha da storyline — O produto da referência (O especialista da referência)",
+   "tamanho": 12984,
+   "caracteres": 12583,
+   "sha256": "0d4a479a86628190b7a2e890c558713ac74c391a8895989954c0f7b4725ff68a"
+  },
+  {
+   "peca": "app/exemplos/extrair-informacoes-vsl/referencia-a-03-ficha-da-tese",
+   "descricao": "Ficha — O produto da referência (O especialista da referência)",
+   "tamanho": 19603,
+   "caracteres": 18905,
+   "sha256": "a2df2bc8cd70e028c78a6e5fe424aee9c8ce913551cf96cdc5d0780e860badef"
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#1",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 1 de 7: Avatar Lens — CASE-002 (fibromialgia, o especialista))",
+   "tamanho": 19821,
+   "caracteres": 19097,
+   "sha256": "3beeac0bb65d07ca94b0ae93cb470a2978070333bc4c15c816914688c1635bb6",
+   "peca_inteira": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002",
+   "parte": 1,
+   "partes": 7
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#2",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 2 de 7)",
+   "tamanho": 20782,
+   "caracteres": 19954,
+   "sha256": "ebc02ff57f9cea373f26d63da35cce0235764505af36214861d99befebeb55a6",
+   "peca_inteira": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002",
+   "parte": 2,
+   "partes": 7
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#3",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 3 de 7)",
+   "tamanho": 20243,
+   "caracteres": 19546,
+   "sha256": "669094edf7b2f537f9f25d3fd7f78c438a6e72d49ea799990ebd2f8ef50041bf",
+   "peca_inteira": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002",
+   "parte": 3,
+   "partes": 7
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#4",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 4 de 7)",
+   "tamanho": 5375,
+   "caracteres": 5191,
+   "sha256": "23a452a3631d3e4246b2aec895ed600f31b376ec056a99924ade6fd5d4d8a119",
+   "peca_inteira": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002",
+   "parte": 4,
+   "partes": 7
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#5",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 5 de 7)",
+   "tamanho": 19134,
+   "caracteres": 18478,
+   "sha256": "e7343e4a06011398d352b2c50f5bdd67aa43634622dc89b11ad0d78816af0f51",
+   "peca_inteira": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002",
+   "parte": 5,
+   "partes": 7
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#6",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 6 de 7)",
+   "tamanho": 16526,
+   "caracteres": 15860,
+   "sha256": "89d201278578d0b1826685b0516a6c50630d46ff9be66024377ac139b94da312",
+   "peca_inteira": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002",
+   "parte": 6,
+   "partes": 7
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002#7",
+   "descricao": "Avatar Lens — CASE-002 (fibromialgia, o especialista) (parte 7 de 7)",
+   "tamanho": 12041,
+   "caracteres": 11492,
+   "sha256": "dafd9e2863071b7c414fe82a319223aa92f9a5ec74f4372a31cc8587dc702d9c",
+   "peca_inteira": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-case002",
+   "parte": 7,
+   "partes": 7
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/avatar-lens-padrao-case-001",
+   "descricao": "> Exemplo de um caso; quando contradiz a ontologia, vale a ontologia (veja conceitos/024-big-offer e conceitos/027-sticky-name).",
+   "tamanho": 7046,
+   "caracteres": 6950,
+   "sha256": "761a89c72470238f2a6db6174b96a0a9f2e8ec9641b58cfbd42bf42f36d6d89c"
+  },
+  {
+   "peca": "app/exemplos/pesquisar-e-consolidar-avatar/definicoes-avatar-lens",
+   "descricao": "Formato e definições do Avatar Lens (Derick)",
+   "tamanho": 4349,
+   "caracteres": 4231,
+   "sha256": "d58a4fa4a96ee8cada196a2949737f9f92781ed4adc52957bd9d7142cf93bf04"
+  },
+  {
+   "peca": "conceitos/001-claim",
+   "descricao": "Afirmação: definição, propriedades, 7 regras e o texto do conceito",
+   "tamanho": 6580,
+   "caracteres": 6339,
+   "sha256": "55e3df15aece201da4b8d80eb424fa50e42c3d9da100634e45dd9c94d261dec4"
+  },
+  {
+   "peca": "conceitos/002-primary-desire",
+   "descricao": "Desejo primário: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 6615,
+   "caracteres": 6470,
+   "sha256": "f5c8a52ae3431563d5455737c13e05fcea1d6e4f2b0befce38677ea55974396e"
+  },
+  {
+   "peca": "conceitos/002-proof",
+   "descricao": "Prova: definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 3761,
+   "caracteres": 3627,
+   "sha256": "2103225fb641be077aa6ecbd6fbf5264587af1f2c308bff3b3d47b307010e92e"
+  },
+  {
+   "peca": "conceitos/017-lead",
+   "descricao": "Lead: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 4273,
+   "caracteres": 4182,
+   "sha256": "00c74b4e3419e8ac9567180e36015d94d17b0c8d5535debb885dfbce7f7c3e5b"
+  },
+  {
+   "peca": "conceitos/018-microlead",
+   "descricao": "Micro-lead: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 3998,
+   "caracteres": 3877,
+   "sha256": "4c03dbc90a03d2ebeb48da3ca939f244e070ffdc9244efcbfe45d3cea91b2248"
+  },
+  {
+   "peca": "conceitos/019-background-story",
+   "descricao": "Background story: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 2031,
+   "caracteres": 1981,
+   "sha256": "aedfb0426f47c91fced91861187ba9af6650ae8d545e8d3d39c6c704c59704a0"
+  },
+  {
+   "peca": "conceitos/020-emotional-story",
+   "descricao": "Emotional story: definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 3722,
+   "caracteres": 3629,
+   "sha256": "61357b18982980d924b1990ab907e02ec5c366b0cda6334a79e0e7ae489e2c4a"
+  },
+  {
+   "peca": "conceitos/021-discovery-story",
+   "descricao": "Discovery story: definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 4162,
+   "caracteres": 4042,
+   "sha256": "9679e58ed063443043621643ad9b999d5650cb6300b81e04b40f0efb4fb064a7"
+  },
+  {
+   "peca": "conceitos/022-marketing-thesis",
+   "descricao": "Tese de marketing: definição, propriedades, 10 regras e o texto do conceito",
+   "tamanho": 14216,
+   "caracteres": 13671,
+   "sha256": "f505ac888d6176566fa39208104f6b7ad6833e55694ee5f1c5f92579884b1213"
+  },
+  {
+   "peca": "conceitos/023-product-build-up",
+   "descricao": "Product Build-Up (PBU): definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 11363,
+   "caracteres": 11050,
+   "sha256": "317f6f5b9842ca02e91677043ae2ca12acfba8fc64dc529d36d8a3179dc3a453"
+  },
+  {
+   "peca": "conceitos/024-big-offer",
+   "descricao": "Big Offer (bloco): definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 2843,
+   "caracteres": 2758,
+   "sha256": "97144bd16c690ae99daa52a33c1dea14e07e71d045d397fe9de1507940be2396"
+  },
+  {
+   "peca": "conceitos/025-close",
+   "descricao": "Fechamento: definição, propriedades, 6 regras e o texto do conceito",
+   "tamanho": 5469,
+   "caracteres": 5338,
+   "sha256": "55a2d1a06999c64aba06ca749fff5c97254b073a2cdb04feb064d2f912cc99b9"
+  },
+  {
+   "peca": "conceitos/026-big-idea",
+   "descricao": "Big Idea: definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 4068,
+   "caracteres": 3986,
+   "sha256": "a25c51f96a86665cdb9a562fcdddcded565c31c543c854e70eb9d02bb7af2d12"
+  },
+  {
+   "peca": "conceitos/026-culture",
+   "descricao": "Cultura: definição, propriedades, 8 regras e o texto do conceito",
+   "tamanho": 9264,
+   "caracteres": 9022,
+   "sha256": "43c9cf0fe17962fa818be52ede875570e372c749cfa8ecc0219cd5d8d621cd77"
+  },
+  {
+   "peca": "conceitos/027-sticky-name#1",
+   "descricao": "Nome chiclete: definição, propriedades, 21 regras e o texto do conceito (parte 1 de 2: Nome chiclete)",
+   "tamanho": 16881,
+   "caracteres": 16418,
+   "sha256": "2d8ee4fd47e05a5f5a392170efe4367f38039664745fe243cb07c9ce8a977706",
+   "peca_inteira": "conceitos/027-sticky-name",
+   "parte": 1,
+   "partes": 2
+  },
+  {
+   "peca": "conceitos/027-sticky-name#2",
+   "descricao": "Nome chiclete: definição, propriedades, 21 regras e o texto do conceito (parte 2 de 2: Como julgar um nome: as regras em camadas (v0.6.0))",
+   "tamanho": 8898,
+   "caracteres": 8665,
+   "sha256": "dc58e2f48eb1300f2034a5ded69922bf91820aaf2727b159ca136177fec363c7",
+   "peca_inteira": "conceitos/027-sticky-name",
+   "parte": 2,
+   "partes": 2
+  },
+  {
+   "peca": "conceitos/029-argument",
+   "descricao": "Argumento: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 5365,
+   "caracteres": 5200,
+   "sha256": "989bcbb70e06b162900ef5569a59568bf65af95ddbc6437e6c4c0d7f5b758443"
+  },
+  {
+   "peca": "conceitos/030-proof-type",
+   "descricao": "Tipo de prova: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 8381,
+   "caracteres": 8177,
+   "sha256": "2794771f473b8a6b53fc4ea2485520d26b020071a4124f7b54bb5875824d78af"
+  },
+  {
+   "peca": "conceitos/031-contact-point",
+   "descricao": "Ponto de contato: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 4070,
+   "caracteres": 3978,
+   "sha256": "9c7a120d83b40a200f8e0331189058e2acace51a8d8f8d65fe71c8515d72e105"
+  },
+  {
+   "peca": "conceitos/032-problem-mechanism",
+   "descricao": "Mecanismo único do problema: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 8673,
+   "caracteres": 8323,
+   "sha256": "b9db81ba8ddcfd59432c94e37a7257a011982db6ffa1318796ebca890cbf0f6a"
+  },
+  {
+   "peca": "conceitos/033-opportunity-mechanism",
+   "descricao": "Mecanismo único da oportunidade: definição, propriedades, 3 regras e o texto do conceito",
+   "tamanho": 2618,
+   "caracteres": 2561,
+   "sha256": "ac222cb3b517af841136feeb5772bc4eeb8cb8537007b9d0fcc51f87864c7b01"
+  },
+  {
+   "peca": "conceitos/034-function-mechanism",
+   "descricao": "Mecanismo único da função: definição, propriedades, 6 regras e o texto do conceito",
+   "tamanho": 7077,
+   "caracteres": 6755,
+   "sha256": "0918f853769092de0afac838409c136dd97d23176f4c420a7170c9206d4b5f5a"
+  },
+  {
+   "peca": "conceitos/035-solution-mechanism",
+   "descricao": "Mecanismo único da solução: definição, propriedades, 5 regras e o texto do conceito",
+   "tamanho": 4701,
+   "caracteres": 4558,
+   "sha256": "12b9a7b6abe9e2a21cb985a6ec9c350931118d6a7472c3c33468b0adb6a053cd"
+  },
+  {
+   "peca": "conceitos/041-product",
+   "descricao": "Produto: definição, propriedades, 3 regras e o texto do conceito",
+   "tamanho": 3064,
+   "caracteres": 2954,
+   "sha256": "7026da1190370960b736bbe25e4cf136f89d2880a74f71c013f4049cad455722"
+  },
+  {
+   "peca": "conceitos/042-product-format",
+   "descricao": "Formato do produto: definição, propriedades, 0 regras e o texto do conceito",
+   "tamanho": 2383,
+   "caracteres": 2351,
+   "sha256": "85ed1aa152cbce86706c978cee81ab442dea20c23f3407f4e94bca7c244ecd98"
+  },
+  {
+   "peca": "conceitos/043-product-component",
+   "descricao": "Componente do produto: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 2216,
+   "caracteres": 2149,
+   "sha256": "5ac73d986bf8745557645fedda64c7520342b6643df9c4e23aaf62300a48bb2e"
+  },
+  {
+   "peca": "conceitos/044-unique-selling-proposition",
+   "descricao": "Proposta única de vendas (USP): definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 2119,
+   "caracteres": 2064,
+   "sha256": "eb97b9fb1aec5d9e4dfb0a1a97dbf8b1026b6c1cf453160add98c88b8c9a24cf"
+  },
+  {
+   "peca": "conceitos/045-big-promise",
+   "descricao": "Grande promessa: definição, propriedades, 4 regras e o texto do conceito",
+   "tamanho": 4109,
+   "caracteres": 4019,
+   "sha256": "d02c28c8ffaa23acd5e9be0f95455dde0e2b597278fb9b56f2192fea7af74894"
+  },
+  {
+   "peca": "conceitos/046-offer-perception",
+   "descricao": "Percepção da oferta: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 1898,
+   "caracteres": 1868,
+   "sha256": "ec202dfab67fda2110d3204f08175e6aacbe986bd1cd0aebcf8a25d3292e5fc3"
+  },
+  {
+   "peca": "conceitos/047-price",
+   "descricao": "Preço: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 1287,
+   "caracteres": 1262,
+   "sha256": "aa761f429491d21599443dcd2d3b719916cca10e80c719fef195359bc17ee148"
+  },
+  {
+   "peca": "conceitos/048-perceived-value",
+   "descricao": "Valor percebido: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 1060,
+   "caracteres": 1033,
+   "sha256": "0d381900197665a93e974dd31671c35987f563307ce70b27cd79a035554be2fd"
+  },
+  {
+   "peca": "conceitos/049-offer-criterion",
+   "descricao": "Critério da oferta: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 3806,
+   "caracteres": 3694,
+   "sha256": "ccfdf6995d64b2a3a7bb784e5a8e7d3728fdce11852d8a25b8daacc55ef4870e"
+  },
+  {
+   "peca": "conceitos/050-surprise-gift",
+   "descricao": "Presente surpresa: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 2224,
+   "caracteres": 2150,
+   "sha256": "cae77e06270ba42a354aa1d73bc4bbd425783ca4018ef78aff3e5aa6d0774631"
+  },
+  {
+   "peca": "conceitos/051-scarcity",
+   "descricao": "Escassez: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 1330,
+   "caracteres": 1314,
+   "sha256": "f19a950c090f20d45341cc2d58ad09f73d66cee51b58b0b1a1e83b67aeb201c8"
+  },
+  {
+   "peca": "conceitos/052-urgency",
+   "descricao": "Urgência: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 1455,
+   "caracteres": 1431,
+   "sha256": "99b5daad47c766776ffe7120262cc5ad152f0dac9e8652ef1c31638fbbe3d4c2"
+  },
+  {
+   "peca": "conceitos/056-qa",
+   "descricao": "Q&A: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 1709,
+   "caracteres": 1671,
+   "sha256": "d184330e0268e5364ff13abce69a54dba9a9541ad9005715a2e73790173c3dab"
+  },
+  {
+   "peca": "conceitos/057-qualifier",
+   "descricao": "Qualificador: definição, propriedades, 0 regras e o texto do conceito",
+   "tamanho": 1053,
+   "caracteres": 1034,
+   "sha256": "0d15606a28b9033f9e0eb058c21037cf9a4b06676470ff19a2e755413ed0df88"
+  },
+  {
+   "peca": "conceitos/058-story",
+   "descricao": "História: definição, propriedades, 2 regras e o texto do conceito",
+   "tamanho": 3185,
+   "caracteres": 3100,
+   "sha256": "05523c760e29d33ad87d8c305ff56a431ffdfd03664736c7ed7f20eda5fb76a2"
+  },
+  {
+   "peca": "conceitos/065-character",
+   "descricao": "Personagem: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 2709,
+   "caracteres": 2657,
+   "sha256": "d46023d954bf38cc90ae4fb80c8a70c020bd97593c8ab8c5e41980ace27aad51"
+  },
+  {
+   "peca": "conceitos/066-open-item",
+   "descricao": "Ponto em aberto: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 3227,
+   "caracteres": 3146,
+   "sha256": "20a2c173a7e4b7ed1303d939f8878828af636d68a9bf9c3335059f52b3c928f7"
+  },
+  {
+   "peca": "conceitos/067-purchase-option",
+   "descricao": "Opção de compra: definição, propriedades, 1 regra e o texto do conceito",
+   "tamanho": 1458,
+   "caracteres": 1427,
+   "sha256": "189c0db3fe59b686a624588070913affe4e8b93be91db391b932c2c322d773d2"
+  },
+  {
+   "peca": "conceitos/068-active-ingredient",
+   "descricao": "Ativo: definição, propriedades, 0 regras e o texto do conceito",
+   "tamanho": 1103,
+   "caracteres": 1078,
+   "sha256": "61e25a5615df49356611442b8fae7f9b0c9488922af577a69672a025c9919ce6"
+  },
+  {
+   "peca": "modelos/01.1-big-idea",
+   "descricao": "Modelo: Big Idea (ficha da VSL, seção 1.1)",
+   "tamanho": 1546,
+   "caracteres": 1503,
+   "sha256": "e631d5576c9d75f9c12016258e8783cc12f95005075e47325672b1bfe8b1519c"
+  },
+  {
+   "peca": "modelos/02.1-storyline",
+   "descricao": "Modelo: Storyline (ficha da VSL, seção 2.1)",
+   "tamanho": 1751,
+   "caracteres": 1709,
+   "sha256": "3df843c4f63ff24893acde20ff13c60652a0219b408645c96efb98ae4a3c1f66"
+  },
+  {
+   "peca": "modelos/03.1-mecanismo",
+   "descricao": "Modelo: Mecanismo (ficha da VSL, seção 3.1)",
+   "tamanho": 6423,
+   "caracteres": 6203,
+   "sha256": "2a59668d7efbd6643fcce630ad37446649263b0d8f96f55c983e8c50d8faadf2"
+  },
+  {
+   "peca": "modelos/03.3-tese-de-marketing",
+   "descricao": "Modelo: Tese de Marketing (ficha da VSL, seção 3.3, e os arquivos 03.1 a 03.4)",
+   "tamanho": 1966,
+   "caracteres": 1918,
+   "sha256": "75befa2954a4d15346e7b463cd488ae44df42c0d2047a8f7b3b91afdea658787"
+  },
+  {
+   "peca": "modelos/04.2-big-offer",
+   "descricao": "Modelo: Big Offer (ficha da VSL, seção 4.2)",
+   "tamanho": 4167,
+   "caracteres": 4015,
+   "sha256": "7eb8b594777e6e0b150b3135b0bc2e262eade6765146c59429a243332f58e46a"
+  },
+  {
+   "peca": "modelos/05.1-close",
+   "descricao": "Modelo: Close (ficha da VSL, seção 5.1)",
+   "tamanho": 3475,
+   "caracteres": 3347,
+   "sha256": "5f8c11a1a318d9a7cdf72c0bfcbe5784919b207aa88239af17202a1a16fef808"
+  },
+  {
+   "peca": "modelos/05.2-qa",
+   "descricao": "Modelo: Q&A (ficha da VSL, seção 5.2)",
+   "tamanho": 1813,
+   "caracteres": 1765,
+   "sha256": "dc3a7f21b9d8f703e7e4b35db15f491968d2a7b27e1b3cc55004e23c385cf60f"
+  },
+  {
+   "peca": "modelos/06-pontos-em-aberto",
+   "descricao": "Modelo: Pontos em Aberto (ficha da VSL, seção 06)",
+   "tamanho": 1021,
+   "caracteres": 992,
+   "sha256": "2cf3ab9bfc0c0da76873878c301b41644e266f16f93fb4c50ebf0f9816f7f918"
+  },
+  {
+   "peca": "modelos/README",
+   "descricao": "Modelos das fichas",
+   "tamanho": 3969,
+   "caracteres": 3886,
+   "sha256": "0661f46c096e2b193da608618f971ee3debe35af4ed1b292f3aef66e88cdaa33"
+  },
+  {
+   "peca": "modelos/conclusao-inevitavel",
+   "descricao": "Modelo: Conclusão Inevitável (ficha da VSL, seção 3.2)",
+   "tamanho": 3202,
+   "caracteres": 3073,
+   "sha256": "5ee2f1e403843b326a1656aacc574883dd9cb776880d2b361d9ab6a0ea4a176e"
+  },
+  {
+   "peca": "modelos/gramatica",
+   "descricao": "Gramática fechada: os rótulos que cada seção da ficha da VSL pode usar.",
+   "tamanho": 11308,
+   "caracteres": 11293,
+   "sha256": "87b74b35e46d55dd6a0f52b0a25f4230a1b9df9b4b806cee996f06e4a8a30f5d"
+  },
+  {
+   "peca": "modelos/secoes-de-link",
+   "descricao": "Modelo: seções que apontam para a transcrição (1.2, 2.2 a 2.6, 3.3, 4.1)",
+   "tamanho": 3049,
+   "caracteres": 2976,
+   "sha256": "a093727b8affa558b9e6101d420092118e1619669ef6be620496ac131bee009b"
+  }
+ ]
+}

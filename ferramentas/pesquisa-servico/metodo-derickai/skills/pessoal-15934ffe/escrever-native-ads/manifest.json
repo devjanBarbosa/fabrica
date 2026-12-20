@@ -1,0 +1,50 @@
+{
+  "id": "escrever-native-ads",
+  "name": "escrever-native-ads",
+  "version": "1.0.0",
+  "mode": "dtc",
+  "description": "Escreve anúncios estáticos de native long form para marcas DTC (primary text longo estilo advertorial-dentro-do-anúncio, mercado tipo US saúde/beleza/pet). Use quando o usuário pedir para escrever native ad, long form ad, copy longa de estático, primary text, anúncio de aquisição/retargeting DTC, ou um lote de copies para criativos estáticos. NÃO é para vídeo (roteiro de vídeo tem skills próprias) nem para funil de VSL (essa é a escrever-anuncios).",
+  "output_schema": "schemas/saida.schema.json",
+  "resources": [
+    {
+      "path": "referencias/escrita-long-form-native-ads.md",
+      "required": true,
+      "sha256": "ecd1f89a0d8e49612c370bd3c0c08e4b4ea05abb3805580cd47d754e4a9cba68",
+      "on_unavailable": "block"
+    },
+    {
+      "path": "referencias/regras-dtc.md",
+      "required": true,
+      "sha256": "6a76933e40351ab75fc3d704b79350a972acd4b7e5e8f44363802fdd44926a31",
+      "on_unavailable": "block"
+    },
+    {
+      "path": "ADAPTACAO-LOCAL.md",
+      "required": true,
+      "sha256": "88f9afc2cd5be31458c2cf594334a907f41f881be010e68b6e1de57fd076e47b"
+    },
+    {
+      "path": "schemas/saida.schema.json",
+      "required": true,
+      "sha256": "2ba6e1713a3e8b04646b17d42a9d90464993bd2a6edb437550f6756217cc49e0"
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "carregar_skill_v2",
+      "consultar_repertorio",
+      "ler_do_repertorio",
+      "ler_secao_repertorio",
+      "salvar_artefato",
+      "salvar_resultado_estruturado",
+      "atualizar_tarefa"
+    ]
+  },
+  "origin": {
+    "source_skill": "skills/escrever-native-ads/SKILL.md",
+    "source_sha256": "cad22bda94af3d9defcf8e724d44cd4d29bffbea014c7dc42b2ed2e6b83f4e25",
+    "adaptation": "caminhos, contrato de ferramentas e persistência local"
+  }
+}

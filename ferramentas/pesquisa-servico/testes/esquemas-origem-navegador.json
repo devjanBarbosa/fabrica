@@ -1,0 +1,154 @@
+{
+ "abrir_pagina_pesquisa": {
+  "descricao": "Abre sessão isolada por conversa para inspecionar página/quiz. Retorna captura, ações visíveis e frames. Mantém cookies durante o percurso. Falha/403 não prova ausência de VSL.",
+  "parametros": {
+   "properties": {
+    "idioma": {
+     "default": "pt-BR",
+     "title": "Idioma",
+     "type": "string"
+    },
+    "url": {
+     "title": "Url",
+     "type": "string"
+    }
+   },
+   "required": [
+    "url"
+   ],
+   "title": "abrir_pagina_pesquisaArguments",
+   "type": "object"
+  }
+ },
+ "atualizar_captura_pesquisa": {
+  "descricao": "Atualiza a captura na mesma sessão após carregamento, sem clicar nem reabrir quiz. Não confundir estado posterior à reprodução com estado inicial.",
+  "parametros": {
+   "properties": {
+    "sessao_id": {
+     "title": "Sessao Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "sessao_id"
+   ],
+   "title": "atualizar_captura_pesquisaArguments",
+   "type": "object"
+  }
+ },
+ "avancar_quiz_pesquisa": {
+  "descricao": "Executa uma ação visível do quiz e captura o estado seguinte na mesma sessão. Para campos de contato só aceita valores da identidade de pesquisa configurada. Não executa pagamento, CAPTCHA ou autenticação. Escolha as respostas pelo avatar do nicho. Para vários passos, use percorrer_quiz_pesquisa.",
+  "parametros": {
+   "properties": {
+    "acao_id": {
+     "title": "Acao Id",
+     "type": "string"
+    },
+    "sessao_id": {
+     "title": "Sessao Id",
+     "type": "string"
+    },
+    "valor": {
+     "default": "",
+     "title": "Valor",
+     "type": "string"
+    }
+   },
+   "required": [
+    "sessao_id",
+    "acao_id"
+   ],
+   "title": "avancar_quiz_pesquisaArguments",
+   "type": "object"
+  }
+ },
+ "fechar_pagina_pesquisa": {
+  "descricao": "Fecha o navegador desta referência e libera a sessão; resultados anteriores ficam preservados.",
+  "parametros": {
+   "properties": {
+    "sessao_id": {
+     "title": "Sessao Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "sessao_id"
+   ],
+   "title": "fechar_pagina_pesquisaArguments",
+   "type": "object"
+  }
+ },
+ "percorrer_quiz_pesquisa": {
+  "descricao": "Percorre o quiz aberto em abrir_pagina_pesquisa numa chamada só: um passo por vez, em código, na mesma sessão, reinspecionando cada estado. respostas = o perfil inteiro do avatar do nicho (textos das opções que fazem sentido para ele, como \"40-49\", \"Sim\", \"barriga\"; campo numérico como \"peso=92\"); cada tela usa a que casar. Tela sem resposta que case recebe a primeira opção, marcada como automática. Com escolha_automatica=false, para nessa tela e devolve a pergunta e as opções, para você escolher e chamar de novo. Contato só com a identidade de pesquisa configurada. Para sozinho na VSL (player ou vídeo), em pagamento, documento, autenticação ou CAPTCHA, em dado ausente, em página travada ou no limite de passos (máximo 40). Devolve o percurso (escolhas e URLs), o motivo da parada e o estado final com a captura e as ações, para seguir à mão com avancar_quiz_pesquisa se precisar.",
+  "parametros": {
+   "properties": {
+    "escolha_automatica": {
+     "default": true,
+     "title": "Escolha Automatica",
+     "type": "boolean"
+    },
+    "max_passos": {
+     "default": 25,
+     "title": "Max Passos",
+     "type": "integer"
+    },
+    "respostas": {
+     "anyOf": [
+      {
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      },
+      {
+       "type": "null"
+      }
+     ],
+     "default": null,
+     "title": "Respostas"
+    },
+    "sessao_id": {
+     "title": "Sessao Id",
+     "type": "string"
+    }
+   },
+   "required": [
+    "sessao_id"
+   ],
+   "title": "percorrer_quiz_pesquisaArguments",
+   "type": "object"
+  }
+ },
+ "ver_captura_pesquisa": {
+  "descricao": "Entrega pixels da captura de pesquisa desta conversa ao modelo, inclusive headlines em imagem. Ler apenas texto da página não substitui esta conferência.",
+  "parametros": {
+   "properties": {
+    "caminho": {
+     "title": "Caminho",
+     "type": "string"
+    }
+   },
+   "required": [
+    "caminho"
+   ],
+   "title": "ver_captura_pesquisaArguments",
+   "type": "object"
+  }
+ },
+ "verificar_visibilidade_vsl": {
+  "descricao": "Verifica CTA renderizado: servidor primeiro, navegador local se inconclusivo. Salva captura. HTML não prova visibilidade.",
+  "parametros": {
+   "properties": {
+    "url": {
+     "title": "Url",
+     "type": "string"
+    }
+   },
+   "required": [
+    "url"
+   ],
+   "title": "verificar_visibilidade_vslArguments",
+   "type": "object"
+  }
+ }
+}

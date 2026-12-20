@@ -1,0 +1,20 @@
+{
+ "commit_do_vault": "a8a5262af54cb75e01704c49abf1d0155cf52c30",
+ "vault_com_mudancas_nao_commitadas": false,
+ "copiado_em": "2026-10-14T17:16:31-0300",
+ "arquivos": {
+  "06-vsl/001-vsl.md": "b51b9de0494a946049c73a87d6eec0937424c7143c79ea43ea6781c3d46a0f67",
+  "03-copywriting/016-cta.md": "d3f90579c20d576199a46905185e61055166e6a187c5f59006d5d940248dd2b1",
+  "03-copywriting/017-lead.md": "bfa1b67922a4644d93662e806ad7f57168e91b62e303af923f74ce49fd840f57",
+  "03-copywriting/018-microlead.md": "ddc9521aecbd21e0b2d5cb75d9ebcbbda9d9b0720895ab39669ba417be55c8fd",
+  "03-copywriting/019-background-story.md": "740f17c8e2ff9d4d242b5f69c5e641fff7e32c6f3bf09b7ae2434b2b12d53bc5",
+  "03-copywriting/020-emotional-story.md": "fb08d32b0f7a7017d11824df54e15efd3a584cec18bd8243ebe635a5a67da1df",
+  "03-copywriting/021-discovery-story.md": "581966a456ad1bdfc7f743bf27c07b14ddf2630bd43b02af14ebee479440c49c",
+  "03-copywriting/022-marketing-thesis.md": "8678c9c2c615de250b5116bdc8e0eca28f477be8914731da8a4cd36bcabbdf22",
+  "03-copywriting/023-product-build-up.md": "8f812c47d7c288da500772b5339f381abe25a6cd8bab21928dc67d357b10008c",
+  "03-copywriting/024-big-offer.md": "9f30553b6217cd3a57e1fffc7870759d3f4756fd63c8de438457391e2a4cdcf7",
+  "03-copywriting/025-close.md": "fe9e709e43f40a091893323b6cf4c268891b3af20048175feb7023495fdbfb83",
+  "03-copywriting/047-price.md": "ad18e6f4a359ce189c675e287efdd2263b3073c8abb68e7f0ff2670002063c4c",
+  "03-copywriting/056-qa.md": "89871b43e11021e4e4bd21028168f4cdb64aef20a581259b1d54f219332e5be6"
+ }
+}

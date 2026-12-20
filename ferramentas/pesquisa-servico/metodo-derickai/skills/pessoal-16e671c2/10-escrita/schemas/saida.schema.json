@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BlocoEscritoVSL",
+  "type": "object",
+  "required": ["bloco", "versao", "briefing_fonte", "copy", "status"],
+  "properties": {
+    "bloco": {"type": "string"},
+    "versao": {"type": "string"},
+    "briefing_fonte": {"type": "string"},
+    "copy": {"type": "string"},
+    "status": {"type": "string"},
+    "ancora_proximo_bloco": {"type": ["string", "null"]},
+    "referencias": {"type": "array", "items": {"type": "string"}},
+    "pendencias_validacao": {"type": "array", "items": {"type": "string"}}
+  }
+}

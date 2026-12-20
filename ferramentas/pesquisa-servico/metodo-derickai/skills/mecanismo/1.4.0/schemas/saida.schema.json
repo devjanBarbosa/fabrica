@@ -1,0 +1,1282 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "estado": {
+      "enum": [
+        "completa_no_escopo",
+        "parcial",
+        "aguardando_insumo"
+      ]
+    },
+    "escopo": {
+      "enum": [
+        "formulacao",
+        "revisao"
+      ]
+    },
+    "publico": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "definida",
+            "pendente",
+            "nao_solicitada"
+          ]
+        },
+        "origem": {
+          "enum": [
+            "usuario",
+            "delegada",
+            "nao_definida"
+          ]
+        },
+        "clusters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "tipo_desejo": {
+          "enum": [
+            "resolucao",
+            "realizacao",
+            "indeterminado"
+          ]
+        },
+        "justificativa": {
+          "type": "string",
+          "minLength": 1
+        },
+        "referencias": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "base_comercial": {
+          "enum": [
+            "qualificada",
+            "insuficiente",
+            "nao_se_aplica"
+          ]
+        }
+      },
+      "required": [
+        "status",
+        "origem",
+        "clusters",
+        "tipo_desejo",
+        "justificativa",
+        "referencias",
+        "base_comercial"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "definida"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "clusters": {
+                "minItems": 1
+              },
+              "origem": {
+                "enum": [
+                  "usuario",
+                  "delegada"
+                ]
+              },
+              "tipo_desejo": {
+                "enum": [
+                  "resolucao",
+                  "realizacao"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "definida"
+              },
+              "origem": {
+                "const": "delegada"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "referencias": {
+                "minItems": 1
+              },
+              "base_comercial": {
+                "const": "qualificada"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "entradas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "polo": {
+            "enum": [
+              "mp",
+              "ms",
+              "produto"
+            ]
+          },
+          "informado": {
+            "type": "string",
+            "minLength": 1
+          },
+          "completude": {
+            "enum": [
+              "assunto",
+              "em_desenvolvimento",
+              "completa"
+            ]
+          },
+          "fixado_usuario": {
+            "type": "boolean"
+          },
+          "relacoes_faltantes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "explicacao_desenvolvida": {
+            "type": "string"
+          },
+          "aprovacao": {
+            "enum": [
+              "existente",
+              "pendente",
+              "nao_se_aplica"
+            ]
+          }
+        },
+        "required": [
+          "polo",
+          "informado",
+          "completude",
+          "fixado_usuario",
+          "relacoes_faltantes",
+          "explicacao_desenvolvida",
+          "aprovacao"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "funcoes_exploradas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "componente": {
+            "type": "string",
+            "minLength": 1
+          },
+          "funcao": {
+            "type": "string",
+            "minLength": 1
+          },
+          "beneficio": {
+            "type": "string",
+            "minLength": 1
+          },
+          "problema_correspondente": {
+            "type": "string",
+            "minLength": 1
+          },
+          "suporte": {
+            "type": "string",
+            "minLength": 1
+          },
+          "propostas": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "componente",
+          "funcao",
+          "beneficio",
+          "problema_correspondente",
+          "suporte",
+          "propostas"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "metodologias": {
+      "type": "object",
+      "properties": {
+        "engenharia_reversa": {
+          "type": "object",
+          "properties": {
+            "estado": {
+              "enum": [
+                "concluida",
+                "pendente",
+                "nao_se_aplica_revisao"
+              ]
+            },
+            "descricao": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fontes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "estado",
+            "descricao",
+            "fontes"
+          ],
+          "additionalProperties": false
+        },
+        "combinacao": {
+          "type": "object",
+          "properties": {
+            "estado": {
+              "enum": [
+                "concluida",
+                "pendente",
+                "nao_se_aplica_revisao"
+              ]
+            },
+            "descricao": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fontes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "estado",
+            "descricao",
+            "fontes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "engenharia_reversa",
+        "combinacao"
+      ],
+      "additionalProperties": false
+    },
+    "propostas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "titulo": {
+            "type": "string",
+            "minLength": 1
+          },
+          "origem": {
+            "enum": [
+              "engenharia_reversa",
+              "combinacao",
+              "ambas"
+            ]
+          },
+          "situacao": {
+            "enum": [
+              "candidata",
+              "precisa_desenvolver",
+              "descartada"
+            ]
+          },
+          "mp": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mf": {
+            "type": "string",
+            "minLength": 1
+          },
+          "ms": {
+            "type": "string",
+            "minLength": 1
+          },
+          "produto": {
+            "type": "string",
+            "minLength": 1
+          },
+          "beneficio": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fontes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "criterios": {
+            "type": "object",
+            "properties": {
+              "posicionamento": {
+                "$ref": "#/$defs/criterio"
+              },
+              "prova": {
+                "$ref": "#/$defs/criterio"
+              },
+              "tendencia_conteudo": {
+                "$ref": "#/$defs/criterio"
+              },
+              "tendencia_consumo": {
+                "$ref": "#/$defs/criterio"
+              },
+              "marketing_interno": {
+                "$ref": "#/$defs/criterio"
+              },
+              "marketing_externo": {
+                "$ref": "#/$defs/criterio"
+              },
+              "hipotese_fundamentada": {
+                "$ref": "#/$defs/criterio"
+              }
+            },
+            "required": [
+              "posicionamento",
+              "prova",
+              "tendencia_conteudo",
+              "tendencia_consumo",
+              "marketing_interno",
+              "marketing_externo",
+              "hipotese_fundamentada"
+            ],
+            "additionalProperties": false
+          },
+          "score_mp": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 7
+          },
+          "score_ms": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 7
+          },
+          "congruencia": {
+            "type": "object",
+            "properties": {
+              "mp_para_mf": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ms_realiza_mf": {
+                "type": "string",
+                "minLength": 1
+              },
+              "produto": {
+                "type": "string",
+                "minLength": 1
+              },
+              "compreensao": {
+                "type": "string",
+                "minLength": 1
+              },
+              "origem_e_relacoes_novas": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "mp_para_mf",
+              "ms_realiza_mf",
+              "produto",
+              "compreensao",
+              "origem_e_relacoes_novas"
+            ],
+            "additionalProperties": false
+          },
+          "pontos_de_contato": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "chave": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "achado": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "categoria": {
+                  "enum": [
+                    "fato",
+                    "crenca",
+                    "senso_comum",
+                    "paradoxo",
+                    "noticia",
+                    "comportamento",
+                    "topico_popular"
+                  ]
+                },
+                "publico": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "presenca_ou_consumo": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "natureza": {
+                  "enum": [
+                    "observado",
+                    "relato",
+                    "inferencia",
+                    "hipotese"
+                  ]
+                },
+                "relacao": {
+                  "enum": [
+                    "problema",
+                    "funcao",
+                    "solucao",
+                    "a_investigar"
+                  ]
+                },
+                "conexao": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "fontes": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "required": [
+                "chave",
+                "achado",
+                "categoria",
+                "publico",
+                "presenca_ou_consumo",
+                "natureza",
+                "relacao",
+                "conexao",
+                "fontes"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "tipo_tese": {
+            "enum": [
+              "causa_raiz",
+              "nova_oportunidade",
+              "causa_raiz_com_solucao_superior",
+              "nova_oportunidade_com_solucao_superior"
+            ]
+          },
+          "contexto_tese": {
+            "type": "object",
+            "properties": {
+              "conviccao_publico": {
+                "type": "boolean"
+              },
+              "vantagem": {
+                "type": "string"
+              },
+              "uso_superioridade": {
+                "enum": [
+                  "presente",
+                  "ausente",
+                  "nao_verificado"
+                ]
+              },
+              "referencias": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "justificativa": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "conviccao_publico",
+              "vantagem",
+              "uso_superioridade",
+              "referencias",
+              "justificativa"
+            ],
+            "additionalProperties": false
+          },
+          "justificativa_situacao": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lacunas": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "cadeia": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "topico_central",
+              "base",
+              "ponto_de_contato",
+              "pontos_de_contato_da_causa",
+              "mp",
+              "oportunidade",
+              "mf",
+              "ms",
+              "logica_causal"
+            ],
+            "properties": {
+              "topico_central": {
+                "type": "string",
+                "minLength": 1
+              },
+              "base": {
+                "enum": [
+                  "problema",
+                  "oportunidade"
+                ]
+              },
+              "ponto_de_contato": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "direcao",
+                  "origem"
+                ],
+                "properties": {
+                  "direcao": {
+                    "type": "string"
+                  },
+                  "origem": {
+                    "enum": [
+                      "cultura",
+                      "obvio",
+                      "pendente"
+                    ]
+                  }
+                }
+              },
+              "pontos_de_contato_da_causa": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "mp": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "nucleo",
+                  "forma_causa",
+                  "cadeia_causal",
+                  "pontos_falhos"
+                ],
+                "properties": {
+                  "nucleo": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "forma_causa": {
+                    "enum": [
+                      "unica",
+                      "sequencial"
+                    ]
+                  },
+                  "cadeia_causal": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "pontos_falhos": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "solucao",
+                        "por_que_falha"
+                      ],
+                      "properties": {
+                        "solucao": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "por_que_falha": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "oportunidade": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "additionalProperties": false,
+                "required": [
+                  "contexto",
+                  "acontecimento",
+                  "oportunidade",
+                  "por_que_alternativas_perdem_forca"
+                ],
+                "properties": {
+                  "contexto": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "acontecimento": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "oportunidade": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "por_que_alternativas_perdem_forca": {
+                    "type": "string"
+                  }
+                }
+              },
+              "mf": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "acoes",
+                  "razao_da_ordem",
+                  "cadeia_causal"
+                ],
+                "properties": {
+                  "acoes": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "razao_da_ordem": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "cadeia_causal": {
+                    "type": "string"
+                  }
+                }
+              },
+              "ms": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "nucleo",
+                  "categoria",
+                  "etapas",
+                  "vantagens"
+                ],
+                "properties": {
+                  "nucleo": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "categoria": {
+                    "type": "string"
+                  },
+                  "etapas": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "etapa",
+                        "acao_da_funcao",
+                        "o_que_a_pessoa_faz"
+                      ],
+                      "properties": {
+                        "etapa": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "acao_da_funcao": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "o_que_a_pessoa_faz": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "vantagens": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "logica_causal": {
+                "type": "string"
+              },
+              "prova_principal": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "fraqueza": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "description": "1.4.0: a cadeia nos campos da ontologia (009, 031 a 035). Base problema exige mp; base oportunidade exige oportunidade.",
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "base": {
+                      "const": "problema"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "mp": {
+                      "type": "object"
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "base": {
+                      "const": "oportunidade"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "oportunidade": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "titulo",
+          "origem",
+          "situacao",
+          "mp",
+          "mf",
+          "ms",
+          "produto",
+          "beneficio",
+          "fontes",
+          "criterios",
+          "score_mp",
+          "score_ms",
+          "congruencia",
+          "pontos_de_contato",
+          "tipo_tese",
+          "contexto_tese",
+          "justificativa_situacao",
+          "lacunas",
+          "cadeia"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "tipo_tese": {
+                  "enum": [
+                    "causa_raiz_com_solucao_superior",
+                    "nova_oportunidade_com_solucao_superior"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "contexto_tese": {
+                  "properties": {
+                    "conviccao_publico": {
+                      "const": true
+                    },
+                    "vantagem": {
+                      "minLength": 1
+                    },
+                    "uso_superioridade": {
+                      "const": "presente"
+                    },
+                    "referencias": {
+                      "minItems": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "comparacao": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "propostas": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 2
+          },
+          "preferida": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          },
+          "ganhos_perdas": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "propostas",
+          "preferida",
+          "ganhos_perdas"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "recomendacao": {
+      "type": "object",
+      "properties": {
+        "proposta_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "justificativa": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "proposta_id",
+        "justificativa"
+      ],
+      "additionalProperties": false
+    },
+    "decisao": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "aguardando_escolha",
+            "aprovado"
+          ]
+        },
+        "proposta_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "origem": {
+          "enum": [
+            "usuario",
+            "sem_escolha"
+          ]
+        },
+        "registro_aprovacao": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "status",
+        "proposta_id",
+        "origem",
+        "registro_aprovacao"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "aprovado"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "proposta_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "origem": {
+                "const": "usuario"
+              },
+              "registro_aprovacao": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "proposta_id": {
+                "type": "null"
+              },
+              "origem": {
+                "const": "sem_escolha"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "justificativa_quantidade": {
+      "type": "string"
+    },
+    "lacunas": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "caminho": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ideias_existentes",
+        "topicos_centrais",
+        "categorias_de_solucao",
+        "molde"
+      ],
+      "description": "1.4.0: o caminho até o mecanismo (SKILL.md, seção 4, passo 1).",
+      "properties": {
+        "ideias_existentes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "ideia",
+              "tipo",
+              "fonte"
+            ],
+            "properties": {
+              "ideia": {
+                "type": "string",
+                "minLength": 1
+              },
+              "tipo": {
+                "enum": [
+                  "causa",
+                  "solucao",
+                  "acontecimento",
+                  "oportunidade"
+                ]
+              },
+              "fonte": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "topicos_centrais": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "topico",
+              "sustentacao",
+              "escolhido_pelo_usuario"
+            ],
+            "properties": {
+              "topico": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sustentacao": {
+                "type": "string"
+              },
+              "escolhido_pelo_usuario": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              }
+            }
+          }
+        },
+        "categorias_de_solucao": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "categoria",
+              "exemplos",
+              "fonte"
+            ],
+            "properties": {
+              "categoria": {
+                "type": "string",
+                "minLength": 1
+              },
+              "exemplos": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "fonte": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "molde": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "estado",
+    "escopo",
+    "publico",
+    "entradas",
+    "funcoes_exploradas",
+    "metodologias",
+    "propostas",
+    "comparacao",
+    "recomendacao",
+    "decisao",
+    "justificativa_quantidade",
+    "lacunas",
+    "caminho"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Propostas de mecanismo 1.2.0",
+  "$defs": {
+    "ponto": {
+      "type": "object",
+      "properties": {
+        "ponto": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "enum": [
+            0,
+            1,
+            null
+          ]
+        },
+        "justificativa": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fontes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "ponto",
+        "justificativa",
+        "fontes"
+      ],
+      "additionalProperties": false
+    },
+    "criterio": {
+      "type": "object",
+      "properties": {
+        "mp": {
+          "$ref": "#/$defs/ponto"
+        },
+        "ms": {
+          "$ref": "#/$defs/ponto"
+        }
+      },
+      "required": [
+        "mp",
+        "ms"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "estado": {
+            "const": "completa_no_escopo"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "propostas": {
+            "minItems": 1
+          },
+          "publico": {
+            "properties": {
+              "status": {
+                "const": "definida"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "escopo": {
+            "const": "formulacao"
+          },
+          "estado": {
+            "const": "completa_no_escopo"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "metodologias": {
+            "properties": {
+              "engenharia_reversa": {
+                "properties": {
+                  "estado": {
+                    "const": "concluida"
+                  }
+                }
+              },
+              "combinacao": {
+                "properties": {
+                  "estado": {
+                    "const": "concluida"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "anyOf": [
+          {
+            "properties": {
+              "propostas": {
+                "minItems": 6,
+                "maxItems": 8
+              }
+            }
+          },
+          {
+            "properties": {
+              "justificativa_quantidade": {
+                "minLength": 1
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

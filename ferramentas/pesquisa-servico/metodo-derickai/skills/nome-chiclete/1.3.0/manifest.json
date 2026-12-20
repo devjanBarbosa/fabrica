@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "nome-chiclete",
+  "name": "nome-chiclete",
+  "version": "1.3.0",
+  "mode": "vsl",
+  "state": "candidate",
+  "description": "Use quando o usuário pedir nomes chiclete, nomes de mecanismo, batismos curiosos/memoráveis ou quando mecanismos e Big Idea já estiverem aprovados e o próximo passo for naming. Não use antes de o mecanismo existir, não transforme promessa/benefício em nome por conveniência e não aplique regras rígidas antigas como par obrigatório MP+MS ou nome obrigatório em toda VSL.",
+  "procedure": {
+    "path": "SKILL.md",
+    "sha256": "1015e03a45fe137757bf5387465ddc7d1ee1a9632510b101e484d033416675e7"
+  },
+  "output_schema": "schemas/saida.schema.json",
+  "resources": [
+    {
+      "path": "referencias/metodo-completo.md",
+      "required": true,
+      "sha256": "aa5f7bd563eb49d3b3989b49a76ee62d1b9147f708b98e54da70b6c645e2a682"
+    },
+    {
+      "path": "referencias/mesa-moldes-e-filtros.md",
+      "required": false,
+      "sha256": "855820f027d3bceccd01c77a0c18e8792364a9a9f9f5779872b5e6c5be160f71"
+    },
+    {
+      "path": "schemas/saida.schema.json",
+      "required": false,
+      "sha256": "10b90598a24858a51069aba10dafcd87300d5299dadb18b5888a61dc9747dedf"
+    },
+    {
+      "path": "exemplos/exemplo-comentado.md",
+      "required": false,
+      "sha256": "d37395adf9efa940fe8469f1a2adc253fd7da6e0d22a12652c09e5e08c162606"
+    },
+    {
+      "path": "integracao/dependencias.md",
+      "required": false,
+      "sha256": "4c01446b45bab1da069ee8e941c92da98465af46b38673c6bdf6945ed9f49172"
+    },
+    {
+      "path": "ALINHAMENTO.md",
+      "required": false,
+      "sha256": "06dd098a38d28be152190ae3f2d2e5f543d556733087b91c0e844fee60b0d6a1"
+    }
+  ],
+  "templates": [
+    {
+      "path": "templates/entrega.md",
+      "sha256": "ac7b2eb3700eb4cca5beb5e555afbaf82fe29f3548505e6171f7279ea42756f8"
+    }
+  ],
+  "capabilities": {
+    "required": [
+      "listar_arquivos",
+      "ler_arquivo",
+      "buscar_web",
+      "consultar_google_trends",
+      "listar_tendencias_google",
+      "consultar_repertorio",
+      "ler_do_repertorio",
+      "salvar_artefato",
+      "salvar_resultado_estruturado",
+      "atualizar_tarefa"
+    ],
+    "optional": [
+      {
+        "id": "consultar_metodo",
+        "on_unavailable": "block",
+        "reason": "As peças do método (conceitos e o checklist) são leitura obrigatória antes de concluir; o app registra a ferramenta quando o recurso skills_alinhadas está ligado."
+      }
+    ]
+  },
+  "metodo": [
+    "conceitos/026-big-idea",
+    "conceitos/027-sticky-name#1",
+    "conceitos/027-sticky-name#2",
+    "conceitos/033-opportunity-mechanism",
+    "conceitos/035-solution-mechanism",
+    "conceitos/038-sticky-name-core-type",
+    "conceitos/039-sticky-name-modifier-type",
+    "app/contexto/checklist-entrega"
+  ],
+  "origin": {
+    "source_skill": "skills/pessoal-58deff70/DerickAI-Skills06-11-v1.1.0/08-nome-chiclete/SKILL.md",
+    "source_version": "1.1.0",
+    "source_sha256": "4d39ff4a42be70569f66dd8875d10d136d612a5c6765f35bb66b05aae0802a4e",
+    "adaptation": "base 1.1.0 dos membros; alinhamento à ontologia (A1 a A11) e fusão com o padrão ouro e as correções do caso de saúde (F1 a F6), no ALINHAMENTO.md",
+    "arquivos_alterados": [
+      "SKILL.md",
+      "referencias/metodo-completo.md",
+      "templates/entrega.md",
+      "schemas/saida.schema.json",
+      "exemplos/exemplo-comentado.md",
+      "integracao/dependencias.md"
+    ],
+    "arquivos_novos": [
+      "referencias/mesa-moldes-e-filtros.md",
+      "ALINHAMENTO.md",
+      "manifest.json"
+    ]
+  }
+}

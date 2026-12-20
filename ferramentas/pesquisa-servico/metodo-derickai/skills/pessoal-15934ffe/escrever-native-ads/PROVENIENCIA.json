@@ -1,0 +1,17 @@
+[
+  {
+    "source": "skills/escrever-native-ads/SKILL.md",
+    "package": "escrever-native-ads/originais/skill-fonte.md",
+    "sha256": "cad22bda94af3d9defcf8e724d44cd4d29bffbea014c7dc42b2ed2e6b83f4e25"
+  },
+  {
+    "source": "skills/escrever-native-ads/escrita-long-form-native-ads.md",
+    "package": "escrever-native-ads/referencias/escrita-long-form-native-ads.md",
+    "sha256": "ecd1f89a0d8e49612c370bd3c0c08e4b4ea05abb3805580cd47d754e4a9cba68"
+  },
+  {
+    "source": "conhecimento/03-dtc/00-regras-dtc.md",
+    "package": "escrever-native-ads/referencias/regras-dtc.md",
+    "sha256": "6a76933e40351ab75fc3d704b79350a972acd4b7e5e8f44363802fdd44926a31"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MecanismoVSL",
+  "type": "object",
+  "required": ["mp", "mf", "ms", "tipo_tese", "congruencia", "status"],
+  "properties": {
+    "status": {"type": "string"},
+    "mp": {"type": "string"},
+    "mf": {"type": "string"},
+    "ms": {"type": "string"},
+    "tipo_tese": {"enum": ["causa_raiz", "solucao_superior", "nova_oportunidade"]},
+    "direcao_engenharia": {"type": "string"},
+    "score_mp": {"type": ["integer", "null"], "minimum": 0, "maximum": 7},
+    "score_ms": {"type": ["integer", "null"], "minimum": 0, "maximum": 7},
+    "criterios": {"type": "object"},
+    "evidencias": {"type": "array", "items": {"type": "object"}},
+    "congruencia": {
+      "type": "object",
+      "properties": {
+        "mp_para_mf": {"type": "string"},
+        "mf_para_ms": {"type": "string"},
+        "produto": {"type": "string"}
+      }
+    },
+    "alternativas": {"type": "array", "maxItems": 2, "items": {"type": "object"}},
+    "lacunas": {"type": "array", "items": {"type": "string"}}
+  }
+}

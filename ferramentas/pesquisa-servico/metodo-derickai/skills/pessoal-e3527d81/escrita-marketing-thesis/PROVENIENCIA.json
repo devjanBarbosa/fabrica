@@ -1,0 +1,77 @@
+[
+  {
+    "source": "skills/escrita-marketing-thesis/SKILL.md",
+    "package": "originais/skill-fonte.md",
+    "sha256": "e5fb8a54e64d72ac5454c773ed23b79412860931b8a09dfc7cf79654ea70f2a7"
+  },
+  {
+    "source": "conhecimento/02-etapas/marketing-thesis.md",
+    "package": "referencias/marketing-thesis.md",
+    "sha256": "780f64f64e5d3fac47d68dc84457dc0e2e934f18a25208ff6f0999bf6330c568"
+  },
+  {
+    "source": "conhecimento/02-etapas/briefing-tese-template.md",
+    "package": "referencias/briefing-tese-template.md",
+    "sha256": "33163414872cad5bebe194f1c8f0598037d1c15e676042e73613a5eaa6d87b4b"
+  },
+  {
+    "source": "conhecimento/30-glossario-conceitos-tecnicas.md",
+    "package": "referencias/30-glossario-conceitos-tecnicas.md",
+    "sha256": "6d69df7133d40eee3fa13a1bbab151c08a52349c1d513561ae996ac49d3e9c7f"
+  },
+  {
+    "source": "conhecimento/02-etapas/contratos-dos-blocos.md",
+    "package": "referencias/contratos-dos-blocos.md",
+    "sha256": "8e7d6be0d14e681b5004221c398b543fc6d9a8bf75490334efb5616cda161c1c"
+  },
+  {
+    "source": "conhecimento/00-visao.md",
+    "package": "referencias/00-visao.md",
+    "sha256": "226a4c1ab4a1d9acd75e5a56ed0df0e340dec65e69cf62416d6cd368ff74c7c4"
+  },
+  {
+    "source": "conhecimento/40-genealogia-do-copywriting.md",
+    "package": "referencias/40-genealogia-do-copywriting.md",
+    "sha256": "f36823d4f4d76a824031deff5a6c75e78dbd04a301431fc39067b4c7412a0b25"
+  },
+  {
+    "source": "conhecimento/02-etapas/metodo-de-escrita.md",
+    "package": "referencias/metodo-de-escrita.md",
+    "sha256": "bb782b64ac67de6a147196e655edf147d1aed40648be4427aae1305f8f85c872"
+  },
+  {
+    "source": "corpus/dissecacoes/EX-001-tese-criterio-dominante-mmo-cdr.md",
+    "package": "referencias/exemplos/EX-001-tese-criterio-dominante-mmo-cdr.md",
+    "sha256": "662dd17eba13dbceb6137a9a3f26b63543491ae0abd6149484f2030d83b1e959"
+  },
+  {
+    "source": "corpus/dissecacoes/DX-001-neurosalt-t1-neuropatia-us.md",
+    "package": "referencias/exemplos/DX-001-neurosalt-t1-neuropatia-us.md",
+    "sha256": "9bbf2440fc0f7fb24eb1ee3132b74f9b48ec102536beba5b9d030f84c59f192a"
+  },
+  {
+    "source": "corpus/dissecacoes/DX-002-jellyburn-t2-weightloss-us.md",
+    "package": "referencias/exemplos/DX-002-jellyburn-t2-weightloss-us.md",
+    "sha256": "717f63b78f4fe833d00b744605514cf6628f6fee810ca6782d98294be5a05a13"
+  },
+  {
+    "source": "conhecimento/21-repertorio/00-protocolo-e-indice-mestre.md",
+    "package": "referencias/21-repertorio/00-protocolo-e-indice-mestre.md",
+    "sha256": "d3b8a63fe278f61d1e1a880ab0c1a5b6f9b4f50e5e427ebf7f20e23aa3e9a930"
+  },
+  {
+    "source": "conhecimento/21-repertorio/10-catalogos-por-componente.md",
+    "package": "referencias/21-repertorio/10-catalogos-por-componente.md",
+    "sha256": "9cb9abcd7b5cbe83a3d0ef3a520f71f4d68ec23c9c7888909ce07e9df1184b04"
+  },
+  {
+    "source": "conhecimento/21-repertorio/20-diferenciais-por-eixo.md",
+    "package": "referencias/21-repertorio/20-diferenciais-por-eixo.md",
+    "sha256": "52f3b16d3a7f3afc9edd61da72f148b7fab2e5e111050134b0f83d98f3505d02"
+  },
+  {
+    "source": "corpus/vsls/COPY_-_Ac_ai__Trick.md",
+    "package": "referencias/exemplos/COPY_-_Ac_ai__Trick.md",
+    "sha256": "7ed1f6df40dfbaef8f1e7610f93c5e4efe9dc6d1490c52b078af0aebbf1de18d"
+  }
+]
